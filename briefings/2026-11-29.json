@@ -1,0 +1,491 @@
+{
+  "id": "4930ba68fe8b",
+  "generated_at": "2026-11-29T16:07:15.688866Z",
+  "period_start": "2026-11-28T16:07:15.688866Z",
+  "period_end": "2026-11-29T16:07:15.688866Z",
+  "topics": [
+    "ai",
+    "economy",
+    "markets",
+    "technology"
+  ],
+  "mode": "deterministic_fallback",
+  "mode_label": "Deterministic fallback (no LLM): extractive summaries and template text",
+  "executive_summary": "Between 2026-11-28 16:07 UTC and 2026-11-29 16:07 UTC, 16 unique articles from 3 publishers were reviewed. Headline tone measured by a rule-based baseline: 6 positive, 6 neutral, 4 negative (mean score -0.02). The most recurring theme was \"artificial intelligence\".",
+  "key_developments": [
+    {
+      "text": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
+      "published_at": "2026-11-29T15:47:03Z"
+    },
+    {
+      "text": "This US small business hasn\u2019t laid off anyone in over 75 years. Will AI break the streak? | Gene Marks",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/global/commentisfree/2026/nov/29/gund-company-layoffs-ai"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-11-29T15:00:11Z"
+    },
+    {
+      "text": "\u2018Big bang\u2019 reform of UK electricity prices needed to revive industry, firms say",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/business/2026/nov/29/big-bang-reform-electricity-pricing-reindustrialisation-drive-uk-manufacturers"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May inform views on growth, inflation or policy; it is not an economic forecast.",
+      "published_at": "2026-11-29T14:00:12Z"
+    },
+    {
+      "text": "\u2018I watch YouTube for six hours then go home\u2019: the \u2018quiet quitters\u2019 skiving off work \u2013 but still getting paid",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/lifeandstyle/2026/nov/29/i-watch-youtube-for-six-hours-then-go-home-the-quiet-quitters-skiving-off-work-but-still-getting-paid"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
+      "published_at": "2026-11-29T14:00:10Z"
+    },
+    {
+      "text": "Economic boost of UK-EU reset may be half the figure forecast, Deutsche Bank says",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/politics/2026/nov/29/uk-eu-reset-half-economic-benefit-claimed-deutsche-bank"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May inform views on growth, inflation or policy; it is not an economic forecast.",
+      "published_at": "2026-11-29T13:16:20Z"
+    },
+    {
+      "text": "The Jensen Huang saga shows how Trump\u2019s crony capitalism endangers America | Robert Reich",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/commentisfree/2026/nov/29/jensen-huang-trump-crony-capitalism"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May influence investor sentiment; this briefing makes no price or return predictions.",
+      "published_at": "2026-11-29T13:00:11Z"
+    },
+    {
+      "text": "I\u2019ve joined the Muse mafia: but Meta\u2019s new AI assistant is basically a protection racket | Emily Bell",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-11-29T13:00:11Z"
+    },
+    {
+      "text": "As anxious workers battle insecurity, UK labour market risks entering the deep freeze | Heather Stewart",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/business/2026/nov/29/anxious-workers-financial-insecurity-uk-labour-market-risks-entering-deep-freeze"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May influence investor sentiment; this briefing makes no price or return predictions.",
+      "published_at": "2026-11-29T11:26:44Z"
+    }
+  ],
+  "emerging_themes": [
+    {
+      "name": "artificial intelligence",
+      "article_count": 5,
+      "publishers": [
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
+        "https://nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html",
+        "https://theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions",
+        "https://nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html",
+        "https://theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos"
+      ],
+      "avg_sentiment": 0.095,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "people",
+      "article_count": 6,
+      "publishers": [
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
+        "https://theguardian.com/global/commentisfree/2026/nov/29/gund-company-layoffs-ai",
+        "https://theguardian.com/politics/2026/nov/29/uk-eu-reset-half-economic-benefit-claimed-deutsche-bank",
+        "https://theguardian.com/business/2026/nov/29/anxious-workers-financial-insecurity-uk-labour-market-risks-entering-deep-freeze",
+        "https://theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality"
+      ],
+      "avg_sentiment": 0.055,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "companies",
+      "article_count": 4,
+      "publishers": [
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/global/commentisfree/2026/nov/29/gund-company-layoffs-ai",
+        "https://cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
+        "https://nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html",
+        "https://theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos"
+      ],
+      "avg_sentiment": -0.036,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "market",
+      "article_count": 4,
+      "publishers": [
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/commentisfree/2026/nov/29/jensen-huang-trump-crony-capitalism",
+        "https://theguardian.com/business/2026/nov/29/anxious-workers-financial-insecurity-uk-labour-market-risks-entering-deep-freeze",
+        "https://theguardian.com/us-news/2026/nov/29/trump-nvidia-corruption-concerns-jensen-huang",
+        "https://nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html"
+      ],
+      "avg_sentiment": -0.195,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "there",
+      "article_count": 4,
+      "publishers": [
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/lifeandstyle/2026/nov/29/i-watch-youtube-for-six-hours-then-go-home-the-quiet-quitters-skiving-off-work-but-still-getting-paid",
+        "https://theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
+        "https://nytimes.com/2026/11/28/business/black-friday-shopping.html",
+        "https://theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos"
+      ],
+      "avg_sentiment": 0.265,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "work",
+      "article_count": 4,
+      "publishers": [
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
+        "https://theguardian.com/lifeandstyle/2026/nov/29/i-watch-youtube-for-six-hours-then-go-home-the-quiet-quitters-skiving-off-work-but-still-getting-paid",
+        "https://theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket",
+        "https://nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html"
+      ],
+      "avg_sentiment": -0.191,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    }
+  ],
+  "sentiment": {
+    "engine": "lexicon-baseline-v1 (rule-based, VADER-inspired)",
+    "positive": 6,
+    "neutral": 6,
+    "negative": 4,
+    "mean_score": -0.022,
+    "disclaimer": "Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations."
+  },
+  "risks": [
+    "The Guardian reported a negative-toned story: Senior minister warns of risk of more cyber-attacks amid DWP hack fallout (https://theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack)",
+    "The Guardian reported a negative-toned story: Trump\u2019s Nvidia intervention shows disdain for voters\u2019 corruption concerns (https://theguardian.com/us-news/2026/nov/29/trump-nvidia-corruption-concerns-jensen-huang)",
+    "The Guardian reported a negative-toned story: The Jensen Huang saga shows how Trump\u2019s crony capitalism endangers America | Robert Reich (https://theguardian.com/commentisfree/2026/nov/29/jensen-huang-trump-crony-capitalism)"
+  ],
+  "uncertainties": [
+    "Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.",
+    "Themes reflect recurring terms in this retrieval window only, not full market coverage."
+  ],
+  "sources": [
+    {
+      "id": "bdb6691200d38716",
+      "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
+      "summary": "Lucy Powell refuses to speculate on whether Russia may be behind attack as millions remain unable to access services Department for Work and Pensions confirms cyber-attack on its systems UK politics live \u2013 latest updates Cyber-attacks on UK government departments could become more frequent, a cabinet minister has said, as millions of people remain unable to access online pensions and benefits services. Lucy Powell, the education secretary, refused to speculate on whether Russia could be behind t",
+      "published_at": "2026-11-29T15:47:03Z",
+      "collected_at": "2026-11-29T16:07:15.688866Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "technology"
+      ],
+      "sentiment_score": -0.765,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "acfbc43863831bc2",
+      "title": "This US small business hasn\u2019t laid off anyone in over 75 years. Will AI break the streak? | Gene Marks",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/global/commentisfree/2026/nov/29/gund-company-layoffs-ai",
+      "summary": "It seems inevitable that AI will force companies like Gund\u2019s in St Louis to cut staff. But tech replaces jobs, not people The Gund Company, a St Louis manufacturer that has gone more than 75 years without laying off an employee, according to a recent Wall Street Journal story . It\u2019s a heartwarming tale about how management\u2019s commitment to their people and their dedication to doing what\u2019s right by their employees can create a sustainable, profitable organization. The company\u2019s success in retainin",
+      "published_at": "2026-11-29T15:00:11Z",
+      "collected_at": "2026-11-29T16:07:15.688866Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "ai",
+        "technology",
+        "markets",
+        "economy"
+      ],
+      "sentiment_score": 0.1531,
+      "sentiment_label": "positive",
+      "suspicious": false
+    },
+    {
+      "id": "2ea9c8a78f90449b",
+      "title": "\u2018Big bang\u2019 reform of UK electricity prices needed to revive industry, firms say",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/2026/nov/29/big-bang-reform-electricity-pricing-reindustrialisation-drive-uk-manufacturers",
+      "summary": "Lobby group Made UK says bringing down cost will be one of first tests of Burnham\u2019s reindustrialisation drive in 10-year plan Britain\u2019s manufacturers are calling for a \u201cbig bang\u201d reform of electricity prices, claiming it would reduce inflation and increase economic growth, as well as cutting bills for industry. Modelling commissioned by the lobby group Make UK suggests that moving policy costs, including the cost of the electricity grid, off bills and on to general taxation would knock \u00a3350 off ",
+      "published_at": "2026-11-29T14:00:12Z",
+      "collected_at": "2026-11-29T16:07:15.688866Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "economy"
+      ],
+      "sentiment_score": 0.1531,
+      "sentiment_label": "positive",
+      "suspicious": false
+    },
+    {
+      "id": "6a76e29e045d8f14",
+      "title": "\u2018I watch YouTube for six hours then go home\u2019: the \u2018quiet quitters\u2019 skiving off work \u2013 but still getting paid",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/lifeandstyle/2026/nov/29/i-watch-youtube-for-six-hours-then-go-home-the-quiet-quitters-skiving-off-work-but-still-getting-paid",
+      "summary": "Some do it to punish their bosses, others because their jobs are no longer rewarding. A few just want more time for household chores. But how do the growing number of slackers get away with it? And what about the poor mugs left working even harder? \u2018Tomorrow\u2019s going to be a great day,\u201d my friend Nina announced, scrolling through her Google calendar app. We were having an after-work drink and the statement almost made me choke on my merlot. If there\u2019s one thing everyone knows about Nina, an offic",
+      "published_at": "2026-11-29T14:00:10Z",
+      "collected_at": "2026-11-29T16:07:15.688866Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "technology",
+        "economy"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "21552b13f5105878",
+      "title": "Economic boost of UK-EU reset may be half the figure forecast, Deutsche Bank says",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/politics/2026/nov/29/uk-eu-reset-half-economic-benefit-claimed-deutsche-bank",
+      "summary": "Bank analysis suggests two elements of Andy Burnham\u2019s deal will add 0.16% to GDP by 2040 compared with government claim of 0.34% Andy Burnham\u2019s EU reset deal is likely to generate about half the economic benefit the government claims, according to a leading City bank. After a landmark agreement with Brussels this month, the prime minister said the reset would cut costs for businesses, keep prices down for households and create opportunities for young people worth as much as \u00a317bn a year. Continu",
+      "published_at": "2026-11-29T13:16:20Z",
+      "collected_at": "2026-11-29T16:07:15.688866Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "economy"
+      ],
+      "sentiment_score": 0.128,
+      "sentiment_label": "positive",
+      "suspicious": false
+    },
+    {
+      "id": "b416dd8eb162641b",
+      "title": "The Jensen Huang saga shows how Trump\u2019s crony capitalism endangers America | Robert Reich",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/commentisfree/2026/nov/29/jensen-huang-trump-crony-capitalism",
+      "summary": "Apparently it\u2019s fine for a rich, powerful tycoon to risk national security as long as he\u2019s propping up the stock market I caused indigestion in rightwing media circles recently when I suggested that, because Elon Musk\u2019s Starlink and StarShield monopolies have given him the power to decide the fate of Ukraine, they should be nationalized . US foreign policy and national security shouldn\u2019t depend on the whims of one rich, powerful tycoon. Fox News berated me for threatening the \u201cfree market\u201d. The ",
+      "published_at": "2026-11-29T13:00:11Z",
+      "collected_at": "2026-11-29T16:07:15.688866Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "markets"
+      ],
+      "sentiment_score": -0.4939,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "a4e190eff0d1b6b1",
+      "title": "I\u2019ve joined the Muse mafia: but Meta\u2019s new AI assistant is basically a protection racket | Emily Bell",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket",
+      "summary": "The application clearly has good uses, but in truth it is being sold to protect us from the world AI itself created I am not using AI to write this article. But without AI this article would not have been written. My AI agent, Muse , sent me an alert that the Guardian opinion desk had been in touch to ask me to write about Muse, Meta\u2019s Hail Mary pass into the agentic AI endzone. Without the staggeringly wasteful surveillance work of an AI agent constantly sorting through my unnavigable emails, I",
+      "published_at": "2026-11-29T13:00:11Z",
+      "collected_at": "2026-11-29T16:07:15.688866Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "672e6fd5bfb58a6c",
+      "title": "As anxious workers battle insecurity, UK labour market risks entering the deep freeze | Heather Stewart",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/2026/nov/29/anxious-workers-financial-insecurity-uk-labour-market-risks-entering-deep-freeze",
+      "summary": "Impact of rising energy prices and mortgage rates could eventually be felt in wider economy as people become less productive and more fearful of change Last week\u2019s bleak news of a 26% rise in the energy price cap in January, announced as a cold snap swept Britain, will have sparked anxiety in many households. Even with John Healey\u2019s \u00a3100 rebate, many consumers will fret about the costs of the chilly months ahead \u2013 particularly with mortgage rates set to rise. Continue reading...",
+      "published_at": "2026-11-29T11:26:44Z",
+      "collected_at": "2026-11-29T16:07:15.688866Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "markets",
+        "economy"
+      ],
+      "sentiment_score": 0.34,
+      "sentiment_label": "positive",
+      "suspicious": false
+    },
+    {
+      "id": "bdb6691200d38716",
+      "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
+      "summary": "Lucy Powell refuses to speculate on whether Russia may be behind attack as millions remain unable to access services Department for Work and Pensions confirms cyber-attack on its systems UK politics live \u2013 latest updates Cyber-attacks on UK government departments could become more frequent, a cabinet minister has said, as millions of people remain unable to access online pensions and benefits services. Lucy Powell, the education secretary, refused to speculate on whether Russia could be behind t",
+      "published_at": "2026-11-29T15:47:03Z",
+      "collected_at": "2026-11-29T16:07:15.688866Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    },
+    {
+      "id": "a4e190eff0d1b6b1",
+      "title": "I\u2019ve joined the Muse mafia: but Meta\u2019s new AI assistant is basically a protection racket | Emily Bell",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket",
+      "summary": "The application clearly has good uses, but in truth it is being sold to protect us from the world AI itself created I am not using AI to write this article. But without AI this article would not have been written. My AI agent, Muse , sent me an alert that the Guardian opinion desk had been in touch to ask me to write about Muse, Meta\u2019s Hail Mary pass into the agentic AI endzone. Without the staggeringly wasteful surveillance work of an AI agent constantly sorting through my unnavigable emails, I",
+      "published_at": "2026-11-29T13:00:11Z",
+      "collected_at": "2026-11-29T16:07:15.688866Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    },
+    {
+      "id": "672e6fd5bfb58a6c",
+      "title": "As anxious workers battle insecurity, UK labour market risks entering the deep freeze | Heather Stewart",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/2026/nov/29/anxious-workers-financial-insecurity-uk-labour-market-risks-entering-deep-freeze",
+      "summary": "Impact of rising energy prices and mortgage rates could eventually be felt in wider economy as people become less productive and more fearful of change Last week\u2019s bleak news of a 26% rise in the energy price cap in January, announced as a cold snap swept Britain, will have sparked anxiety in many households. Even with John Healey\u2019s \u00a3100 rebate, many consumers will fret about the costs of the chilly months ahead \u2013 particularly with mortgage rates set to rise. Continue reading...",
+      "published_at": "2026-11-29T11:26:44Z",
+      "collected_at": "2026-11-29T16:07:15.688866Z",
+      "feed_name": "The Guardian / Economics",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    }
+  ],
+  "validation": {
+    "passed": true,
+    "checks": [
+      {
+        "claim": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack"
+        ]
+      },
+      {
+        "claim": "This US small business hasn\u2019t laid off anyone in over 75 years. Will AI break the streak? | Gene Marks",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/global/commentisfree/2026/nov/29/gund-company-layoffs-ai"
+        ]
+      },
+      {
+        "claim": "\u2018Big bang\u2019 reform of UK electricity prices needed to revive industry, firms say",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/business/2026/nov/29/big-bang-reform-electricity-pricing-reindustrialisation-drive-uk-manufacturers"
+        ]
+      },
+      {
+        "claim": "\u2018I watch YouTube for six hours then go home\u2019: the \u2018quiet quitters\u2019 skiving off work \u2013 but still getting paid",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/lifeandstyle/2026/nov/29/i-watch-youtube-for-six-hours-then-go-home-the-quiet-quitters-skiving-off-work-but-still-getting-paid"
+        ]
+      },
+      {
+        "claim": "Economic boost of UK-EU reset may be half the figure forecast, Deutsche Bank says",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/politics/2026/nov/29/uk-eu-reset-half-economic-benefit-claimed-deutsche-bank"
+        ]
+      },
+      {
+        "claim": "The Jensen Huang saga shows how Trump\u2019s crony capitalism endangers America | Robert Reich",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/commentisfree/2026/nov/29/jensen-huang-trump-crony-capitalism"
+        ]
+      },
+      {
+        "claim": "I\u2019ve joined the Muse mafia: but Meta\u2019s new AI assistant is basically a protection racket | Emily Bell",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket"
+        ]
+      },
+      {
+        "claim": "As anxious workers battle insecurity, UK labour market risks entering the deep freeze | Heather Stewart",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/business/2026/nov/29/anxious-workers-financial-insecurity-uk-labour-market-risks-entering-deep-freeze"
+        ]
+      }
+    ],
+    "flags": [],
+    "revisions": 0,
+    "unsupported_removed": 0
+  },
+  "markdown": "# Market Intelligence Briefing - 2026-11-29\n\n**Reporting period:** 2026-11-28 16:07 UTC to 2026-11-29 16:07 UTC  \n**Topics:** ai, economy, markets, technology  \n**Generation mode:** Deterministic fallback (no LLM): extractive summaries and template text\n\n## Executive summary\n\nBetween 2026-11-28 16:07 UTC and 2026-11-29 16:07 UTC, 16 unique articles from 3 publishers were reviewed. Headline tone measured by a rule-based baseline: 6 positive, 6 neutral, 4 negative (mean score -0.02). The most recurring theme was \"artificial intelligence\".\n\n## Key developments\n\n1. **Senior minister warns of risk of more cyber-attacks amid DWP hack fallout** - _The Guardian; 2026-11-29 15:47 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack)\n2. **This US small business hasn\u2019t laid off anyone in over 75 years. Will AI break the streak? | Gene Marks** - _The Guardian; 2026-11-29 15:00 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://theguardian.com/global/commentisfree/2026/nov/29/gund-company-layoffs-ai)\n3. **\u2018Big bang\u2019 reform of UK electricity prices needed to revive industry, firms say** - _The Guardian; 2026-11-29 14:00 UTC; single-source, attributed_  \n   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  \n   Sources: [1](https://theguardian.com/business/2026/nov/29/big-bang-reform-electricity-pricing-reindustrialisation-drive-uk-manufacturers)\n4. **\u2018I watch YouTube for six hours then go home\u2019: the \u2018quiet quitters\u2019 skiving off work \u2013 but still getting paid** - _The Guardian; 2026-11-29 14:00 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://theguardian.com/lifeandstyle/2026/nov/29/i-watch-youtube-for-six-hours-then-go-home-the-quiet-quitters-skiving-off-work-but-still-getting-paid)\n5. **Economic boost of UK-EU reset may be half the figure forecast, Deutsche Bank says** - _The Guardian; 2026-11-29 13:16 UTC; single-source, attributed_  \n   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  \n   Sources: [1](https://theguardian.com/politics/2026/nov/29/uk-eu-reset-half-economic-benefit-claimed-deutsche-bank)\n6. **The Jensen Huang saga shows how Trump\u2019s crony capitalism endangers America | Robert Reich** - _The Guardian; 2026-11-29 13:00 UTC; single-source, attributed_  \n   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  \n   Sources: [1](https://theguardian.com/commentisfree/2026/nov/29/jensen-huang-trump-crony-capitalism)\n7. **I\u2019ve joined the Muse mafia: but Meta\u2019s new AI assistant is basically a protection racket | Emily Bell** - _The Guardian; 2026-11-29 13:00 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket)\n8. **As anxious workers battle insecurity, UK labour market risks entering the deep freeze | Heather Stewart** - _The Guardian; 2026-11-29 11:26 UTC; single-source, attributed_  \n   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  \n   Sources: [1](https://theguardian.com/business/2026/nov/29/anxious-workers-financial-insecurity-uk-labour-market-risks-entering-deep-freeze)\n\n## Emerging themes\n\n- **artificial intelligence** - 5 articles, 2 publisher(s), avg sentiment +0.10\n- **people** - 6 articles, 1 publisher(s), avg sentiment +0.06\n- **companies** - 4 articles, 3 publisher(s), avg sentiment -0.04\n- **market** - 4 articles, 2 publisher(s), avg sentiment -0.20\n- **there** - 4 articles, 2 publisher(s), avg sentiment +0.27\n- **work** - 4 articles, 2 publisher(s), avg sentiment -0.19\n\n## Sentiment overview\n\nEngine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 6 / Neutral 6 / Negative 4; mean -0.02.\n\n_Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations._\n\n## Risks\n\n- The Guardian reported a negative-toned story: Senior minister warns of risk of more cyber-attacks amid DWP hack fallout (https://theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack)\n- The Guardian reported a negative-toned story: Trump\u2019s Nvidia intervention shows disdain for voters\u2019 corruption concerns (https://theguardian.com/us-news/2026/nov/29/trump-nvidia-corruption-concerns-jensen-huang)\n- The Guardian reported a negative-toned story: The Jensen Huang saga shows how Trump\u2019s crony capitalism endangers America | Robert Reich (https://theguardian.com/commentisfree/2026/nov/29/jensen-huang-trump-crony-capitalism)\n\n## Uncertainties\n\n- Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.\n- Themes reflect recurring terms in this retrieval window only, not full market coverage.\n\n## Verification summary\n\nPassed: True; revisions: 0; unsupported claims removed: 0.\n\n## Source references\n\n- The Guardian - [Senior minister warns of risk of more cyber-attacks amid DWP hack fallout](https://theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack) (2026-11-29 15:47 UTC; collected 2026-11-29 16:07 UTC)\n- The Guardian - [This US small business hasn\u2019t laid off anyone in over 75 years. Will AI break the streak? | Gene Marks](https://theguardian.com/global/commentisfree/2026/nov/29/gund-company-layoffs-ai) (2026-11-29 15:00 UTC; collected 2026-11-29 16:07 UTC)\n- The Guardian - [\u2018Big bang\u2019 reform of UK electricity prices needed to revive industry, firms say](https://theguardian.com/business/2026/nov/29/big-bang-reform-electricity-pricing-reindustrialisation-drive-uk-manufacturers) (2026-11-29 14:00 UTC; collected 2026-11-29 16:07 UTC)\n- The Guardian - [\u2018I watch YouTube for six hours then go home\u2019: the \u2018quiet quitters\u2019 skiving off work \u2013 but still getting paid](https://theguardian.com/lifeandstyle/2026/nov/29/i-watch-youtube-for-six-hours-then-go-home-the-quiet-quitters-skiving-off-work-but-still-getting-paid) (2026-11-29 14:00 UTC; collected 2026-11-29 16:07 UTC)\n- The Guardian - [Economic boost of UK-EU reset may be half the figure forecast, Deutsche Bank says](https://theguardian.com/politics/2026/nov/29/uk-eu-reset-half-economic-benefit-claimed-deutsche-bank) (2026-11-29 13:16 UTC; collected 2026-11-29 16:07 UTC)\n- The Guardian - [The Jensen Huang saga shows how Trump\u2019s crony capitalism endangers America | Robert Reich](https://theguardian.com/commentisfree/2026/nov/29/jensen-huang-trump-crony-capitalism) (2026-11-29 13:00 UTC; collected 2026-11-29 16:07 UTC)\n- The Guardian - [I\u2019ve joined the Muse mafia: but Meta\u2019s new AI assistant is basically a protection racket | Emily Bell](https://theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket) (2026-11-29 13:00 UTC; collected 2026-11-29 16:07 UTC)\n- The Guardian - [As anxious workers battle insecurity, UK labour market risks entering the deep freeze | Heather Stewart](https://theguardian.com/business/2026/nov/29/anxious-workers-financial-insecurity-uk-labour-market-risks-entering-deep-freeze) (2026-11-29 11:26 UTC; collected 2026-11-29 16:07 UTC)\n- The Guardian - [Senior minister warns of risk of more cyber-attacks amid DWP hack fallout](https://theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack) (2026-11-29 15:47 UTC; collected 2026-11-29 16:07 UTC)\n- The Guardian - [I\u2019ve joined the Muse mafia: but Meta\u2019s new AI assistant is basically a protection racket | Emily Bell](https://theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket) (2026-11-29 13:00 UTC; collected 2026-11-29 16:07 UTC)\n- The Guardian - [As anxious workers battle insecurity, UK labour market risks entering the deep freeze | Heather Stewart](https://theguardian.com/business/2026/nov/29/anxious-workers-financial-insecurity-uk-labour-market-risks-entering-deep-freeze) (2026-11-29 11:26 UTC; collected 2026-11-29 16:07 UTC)\n\n---\nHeadlines and links belong to their publishers; this report quotes only headlines and short extracts. Not investment advice.",
+  "email_draft": "Subject: Daily Market Intelligence Briefing - 2026-11-29\n\n[DRAFT - NOT SENT. Review before sending.]\n\nHello,\n\nBetween 2026-11-28 16:07 UTC and 2026-11-29 16:07 UTC, 16 unique articles from 3 publishers were reviewed. Headline tone measured by a rule-based baseline: 6 positive, 6 neutral, 4 negative (mean score -0.02). The most recurring theme was \"artificial intelligence\".\n\nKey developments:\n- Senior minister warns of risk of more cyber-attacks amid DWP hack fallout (The Guardian) https://theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack\n- This US small business hasn\u2019t laid off anyone in over 75 years. Will AI break the streak? | Gene Marks (The Guardian) https://theguardian.com/global/commentisfree/2026/nov/29/gund-company-layoffs-ai\n- \u2018Big bang\u2019 reform of UK electricity prices needed to revive industry, firms say (The Guardian) https://theguardian.com/business/2026/nov/29/big-bang-reform-electricity-pricing-reindustrialisation-drive-uk-manufacturers\n- \u2018I watch YouTube for six hours then go home\u2019: the \u2018quiet quitters\u2019 skiving off work \u2013 but still getting paid (The Guardian) https://theguardian.com/lifeandstyle/2026/nov/29/i-watch-youtube-for-six-hours-then-go-home-the-quiet-quitters-skiving-off-work-but-still-getting-paid\n- Economic boost of UK-EU reset may be half the figure forecast, Deutsche Bank says (The Guardian) https://theguardian.com/politics/2026/nov/29/uk-eu-reset-half-economic-benefit-claimed-deutsche-bank\n\nSentiment signals are analytical, not forecasts. Mode: Deterministic fallback (no LLM): extractive summaries and template text.\n\nRegards",
+  "is_sample": false
+}
