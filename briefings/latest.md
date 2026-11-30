@@ -1,60 +1,60 @@
-# Market Intelligence Briefing - 2026-11-29
+# Market Intelligence Briefing - 2026-11-30
 
-**Reporting period:** 2026-11-28 16:07 UTC to 2026-11-29 16:07 UTC  
+**Reporting period:** 2026-11-29 20:04 UTC to 2026-11-30 20:04 UTC  
 **Topics:** ai, economy, markets, technology  
 **Generation mode:** Deterministic fallback (no LLM): extractive summaries and template text
 
 ## Executive summary
 
-Between 2026-11-28 16:07 UTC and 2026-11-29 16:07 UTC, 16 unique articles from 3 publishers were reviewed. Headline tone measured by a rule-based baseline: 6 positive, 6 neutral, 4 negative (mean score -0.02). The most recurring theme was "artificial intelligence".
+Between 2026-11-29 20:04 UTC and 2026-11-30 20:04 UTC, 47 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 8 positive, 29 neutral, 10 negative (mean score -0.03). The most recurring theme was "jensen huang".
 
 ## Key developments
 
-1. **Senior minister warns of risk of more cyber-attacks amid DWP hack fallout** - _The Guardian; 2026-11-29 15:47 UTC; single-source, attributed_  
-   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  
-   Sources: [1](https://theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack)
-2. **This US small business hasn’t laid off anyone in over 75 years. Will AI break the streak? | Gene Marks** - _The Guardian; 2026-11-29 15:00 UTC; single-source, attributed_  
+1. **House intelligence panel leadership dropped from Huang interview** - _CNBC; 2026-11-30 19:54 UTC; single-source, attributed_  
    Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  
-   Sources: [1](https://theguardian.com/global/commentisfree/2026/nov/29/gund-company-layoffs-ai)
-3. **‘Big bang’ reform of UK electricity prices needed to revive industry, firms say** - _The Guardian; 2026-11-29 14:00 UTC; single-source, attributed_  
-   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  
-   Sources: [1](https://theguardian.com/business/2026/nov/29/big-bang-reform-electricity-pricing-reindustrialisation-drive-uk-manufacturers)
-4. **‘I watch YouTube for six hours then go home’: the ‘quiet quitters’ skiving off work – but still getting paid** - _The Guardian; 2026-11-29 14:00 UTC; single-source, attributed_  
-   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  
-   Sources: [1](https://theguardian.com/lifeandstyle/2026/nov/29/i-watch-youtube-for-six-hours-then-go-home-the-quiet-quitters-skiving-off-work-but-still-getting-paid)
-5. **Economic boost of UK-EU reset may be half the figure forecast, Deutsche Bank says** - _The Guardian; 2026-11-29 13:16 UTC; single-source, attributed_  
-   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  
-   Sources: [1](https://theguardian.com/politics/2026/nov/29/uk-eu-reset-half-economic-benefit-claimed-deutsche-bank)
-6. **The Jensen Huang saga shows how Trump’s crony capitalism endangers America | Robert Reich** - _The Guardian; 2026-11-29 13:00 UTC; single-source, attributed_  
-   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  
-   Sources: [1](https://theguardian.com/commentisfree/2026/nov/29/jensen-huang-trump-crony-capitalism)
-7. **I’ve joined the Muse mafia: but Meta’s new AI assistant is basically a protection racket | Emily Bell** - _The Guardian; 2026-11-29 13:00 UTC; single-source, attributed_  
+   Sources: [1](https://cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html)
+2. **Delia Smith joins campaign against £1.2bn Norfolk datacentre** - _The Guardian; 2026-11-30 19:48 UTC; single-source, attributed_  
    Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  
-   Sources: [1](https://theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket)
-8. **As anxious workers battle insecurity, UK labour market risks entering the deep freeze | Heather Stewart** - _The Guardian; 2026-11-29 11:26 UTC; single-source, attributed_  
+   Sources: [1](https://theguardian.com/uk-news/2026/nov/30/delia-smith-campaign-against-norfolk-datacentre-ai-risks)
+3. **Burnham calls for global action on AI to avoid ‘significant harm’** - _The Guardian; 2026-11-30 19:44 UTC; single-source, attributed_  
+   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  
+   Sources: [1](https://theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm)
+4. **Wall St. Faces Third Losing Month After A.I. Trade Unravels** - _NYT; 2026-11-30 19:44 UTC; single-source, attributed_  
    Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  
-   Sources: [1](https://theguardian.com/business/2026/nov/29/anxious-workers-financial-insecurity-uk-labour-market-risks-entering-deep-freeze)
+   Sources: [1](https://nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html)
+5. **The 250 very best Cyber Monday deals and sales – vetted by Guardian US** - _The Guardian; 2026-11-30 19:43 UTC; single-source, attributed_  
+   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  
+   Sources: [1](https://theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals)
+6. **‘I Am Not a Doomer’: Mark Cuban on Health Care, A.I. and Texas Politics** - _NYT; 2026-11-30 19:35 UTC; single-source, attributed_  
+   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  
+   Sources: [1](https://nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html)
+7. **Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs** - _CNBC; 2026-11-30 19:31 UTC; single-source, attributed_  
+   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  
+   Sources: [1](https://cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html)
+8. **What is Anthropic’s encryption breakthrough and how will it affect data security?** - _The Guardian; 2026-11-30 19:13 UTC; single-source, attributed_  
+   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  
+   Sources: [1](https://theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer)
 
 ## Emerging themes
 
-- **artificial intelligence** - 5 articles, 2 publisher(s), avg sentiment +0.10
-- **people** - 6 articles, 1 publisher(s), avg sentiment +0.06
-- **companies** - 4 articles, 3 publisher(s), avg sentiment -0.04
-- **market** - 4 articles, 2 publisher(s), avg sentiment -0.20
-- **there** - 4 articles, 2 publisher(s), avg sentiment +0.27
-- **work** - 4 articles, 2 publisher(s), avg sentiment -0.19
+- **jensen huang** - 8 articles, 5 publisher(s), avg sentiment +0.05
+- **nvidia** - 8 articles, 4 publisher(s), avg sentiment +0.05
+- **company** - 7 articles, 3 publisher(s), avg sentiment -0.14
+- **andy burnham** - 4 articles, 1 publisher(s), avg sentiment -0.20
+- **delays model** - 4 articles, 2 publisher(s), avg sentiment -0.12
+- **anthropic** - 6 articles, 3 publisher(s), avg sentiment +0.04
 
 ## Sentiment overview
 
-Engine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 6 / Neutral 6 / Negative 4; mean -0.02.
+Engine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 8 / Neutral 29 / Negative 10; mean -0.03.
 
 _Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations._
 
 ## Risks
 
-- The Guardian reported a negative-toned story: Senior minister warns of risk of more cyber-attacks amid DWP hack fallout (https://theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack)
-- The Guardian reported a negative-toned story: Trump’s Nvidia intervention shows disdain for voters’ corruption concerns (https://theguardian.com/us-news/2026/nov/29/trump-nvidia-corruption-concerns-jensen-huang)
-- The Guardian reported a negative-toned story: The Jensen Huang saga shows how Trump’s crony capitalism endangers America | Robert Reich (https://theguardian.com/commentisfree/2026/nov/29/jensen-huang-trump-crony-capitalism)
+- The Guardian reported a negative-toned story: Benefits recipients warned about fraud risk amid DWP hack (https://theguardian.com/society/2026/nov/30/benefits-recipients-warned-about-risk-amid-dwp-hack)
+- The Guardian reported a negative-toned story: DWP hack was enabled by AI, Andy Burnham tells MPs (https://theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham)
+- The Guardian reported a negative-toned story: Vistry shares plunge as housebuilder seeks £500m cash injection (https://theguardian.com/business/2026/nov/30/vistry-shares-housebuilder-cash-injection-ftse-250-loss)
 
 ## Uncertainties
 
@@ -67,17 +67,15 @@ Passed: True; revisions: 0; unsupported claims removed: 0.
 
 ## Source references
 
-- The Guardian - [Senior minister warns of risk of more cyber-attacks amid DWP hack fallout](https://theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack) (2026-11-29 15:47 UTC; collected 2026-11-29 16:07 UTC)
-- The Guardian - [This US small business hasn’t laid off anyone in over 75 years. Will AI break the streak? | Gene Marks](https://theguardian.com/global/commentisfree/2026/nov/29/gund-company-layoffs-ai) (2026-11-29 15:00 UTC; collected 2026-11-29 16:07 UTC)
-- The Guardian - [‘Big bang’ reform of UK electricity prices needed to revive industry, firms say](https://theguardian.com/business/2026/nov/29/big-bang-reform-electricity-pricing-reindustrialisation-drive-uk-manufacturers) (2026-11-29 14:00 UTC; collected 2026-11-29 16:07 UTC)
-- The Guardian - [‘I watch YouTube for six hours then go home’: the ‘quiet quitters’ skiving off work – but still getting paid](https://theguardian.com/lifeandstyle/2026/nov/29/i-watch-youtube-for-six-hours-then-go-home-the-quiet-quitters-skiving-off-work-but-still-getting-paid) (2026-11-29 14:00 UTC; collected 2026-11-29 16:07 UTC)
-- The Guardian - [Economic boost of UK-EU reset may be half the figure forecast, Deutsche Bank says](https://theguardian.com/politics/2026/nov/29/uk-eu-reset-half-economic-benefit-claimed-deutsche-bank) (2026-11-29 13:16 UTC; collected 2026-11-29 16:07 UTC)
-- The Guardian - [The Jensen Huang saga shows how Trump’s crony capitalism endangers America | Robert Reich](https://theguardian.com/commentisfree/2026/nov/29/jensen-huang-trump-crony-capitalism) (2026-11-29 13:00 UTC; collected 2026-11-29 16:07 UTC)
-- The Guardian - [I’ve joined the Muse mafia: but Meta’s new AI assistant is basically a protection racket | Emily Bell](https://theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket) (2026-11-29 13:00 UTC; collected 2026-11-29 16:07 UTC)
-- The Guardian - [As anxious workers battle insecurity, UK labour market risks entering the deep freeze | Heather Stewart](https://theguardian.com/business/2026/nov/29/anxious-workers-financial-insecurity-uk-labour-market-risks-entering-deep-freeze) (2026-11-29 11:26 UTC; collected 2026-11-29 16:07 UTC)
-- The Guardian - [Senior minister warns of risk of more cyber-attacks amid DWP hack fallout](https://theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack) (2026-11-29 15:47 UTC; collected 2026-11-29 16:07 UTC)
-- The Guardian - [I’ve joined the Muse mafia: but Meta’s new AI assistant is basically a protection racket | Emily Bell](https://theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket) (2026-11-29 13:00 UTC; collected 2026-11-29 16:07 UTC)
-- The Guardian - [As anxious workers battle insecurity, UK labour market risks entering the deep freeze | Heather Stewart](https://theguardian.com/business/2026/nov/29/anxious-workers-financial-insecurity-uk-labour-market-risks-entering-deep-freeze) (2026-11-29 11:26 UTC; collected 2026-11-29 16:07 UTC)
+- CNBC - [House intelligence panel leadership dropped from Huang interview](https://cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html) (2026-11-30 19:54 UTC; collected 2026-11-30 20:04 UTC)
+- The Guardian - [Delia Smith joins campaign against £1.2bn Norfolk datacentre](https://theguardian.com/uk-news/2026/nov/30/delia-smith-campaign-against-norfolk-datacentre-ai-risks) (2026-11-30 19:48 UTC; collected 2026-11-30 20:04 UTC)
+- The Guardian - [Burnham calls for global action on AI to avoid ‘significant harm’](https://theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm) (2026-11-30 19:44 UTC; collected 2026-11-30 20:04 UTC)
+- NYT - [Wall St. Faces Third Losing Month After A.I. Trade Unravels](https://nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html) (2026-11-30 19:44 UTC; collected 2026-11-30 20:04 UTC)
+- The Guardian - [The 250 very best Cyber Monday deals and sales – vetted by Guardian US](https://theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals) (2026-11-30 19:43 UTC; collected 2026-11-30 20:04 UTC)
+- NYT - [‘I Am Not a Doomer’: Mark Cuban on Health Care, A.I. and Texas Politics](https://nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html) (2026-11-30 19:35 UTC; collected 2026-11-30 20:04 UTC)
+- CNBC - [Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs](https://cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html) (2026-11-30 19:31 UTC; collected 2026-11-30 20:04 UTC)
+- The Guardian - [What is Anthropic’s encryption breakthrough and how will it affect data security?](https://theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer) (2026-11-30 19:13 UTC; collected 2026-11-30 20:04 UTC)
+- The Guardian - [Burnham calls for global action on AI to avoid ‘significant harm’](https://theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm) (2026-11-30 19:44 UTC; collected 2026-11-30 20:04 UTC)
 
 ---
 Headlines and links belong to their publishers; this report quotes only headlines and short extracts. Not investment advice.

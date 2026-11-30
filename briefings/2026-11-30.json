@@ -1,0 +1,467 @@
+{
+  "id": "4befc82fb984",
+  "generated_at": "2026-11-30T20:04:17.647962Z",
+  "period_start": "2026-11-29T20:04:17.647962Z",
+  "period_end": "2026-11-30T20:04:17.647962Z",
+  "topics": [
+    "ai",
+    "economy",
+    "markets",
+    "technology"
+  ],
+  "mode": "deterministic_fallback",
+  "mode_label": "Deterministic fallback (no LLM): extractive summaries and template text",
+  "executive_summary": "Between 2026-11-29 20:04 UTC and 2026-11-30 20:04 UTC, 47 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 8 positive, 29 neutral, 10 negative (mean score -0.03). The most recurring theme was \"jensen huang\".",
+  "key_developments": [
+    {
+      "text": "House intelligence panel leadership dropped from Huang interview",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-11-30T19:54:08Z"
+    },
+    {
+      "text": "Delia Smith joins campaign against \u00a31.2bn Norfolk datacentre",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/uk-news/2026/nov/30/delia-smith-campaign-against-norfolk-datacentre-ai-risks"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-11-30T19:48:14Z"
+    },
+    {
+      "text": "Burnham calls for global action on AI to avoid \u2018significant harm\u2019",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-11-30T19:44:56Z"
+    },
+    {
+      "text": "Wall St. Faces Third Losing Month After A.I. Trade Unravels",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May influence investor sentiment; this briefing makes no price or return predictions.",
+      "published_at": "2026-11-30T19:44:01Z"
+    },
+    {
+      "text": "The 250 very best Cyber Monday deals and sales \u2013 vetted by Guardian US",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
+      "published_at": "2026-11-30T19:43:59Z"
+    },
+    {
+      "text": "\u2018I Am Not a Doomer\u2019: Mark Cuban on Health Care, A.I. and Texas Politics",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-11-30T19:35:04Z"
+    },
+    {
+      "text": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-11-30T19:31:33Z"
+    },
+    {
+      "text": "What is Anthropic\u2019s encryption breakthrough and how will it affect data security?",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-11-30T19:13:30Z"
+    }
+  ],
+  "emerging_themes": [
+    {
+      "name": "jensen huang",
+      "article_count": 8,
+      "publishers": [
+        "Ars Technica",
+        "BBC",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
+        "https://cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
+        "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties",
+        "https://nytimes.com/2026/11/30/business/dealbook/jensen-huang-washington-hearings.html",
+        "https://cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
+      ],
+      "avg_sentiment": 0.053,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "nvidia",
+      "article_count": 8,
+      "publishers": [
+        "Ars Technica",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
+        "https://cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
+        "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties",
+        "https://nytimes.com/2026/11/30/business/dealbook/jensen-huang-washington-hearings.html",
+        "https://nytimes.com/2026/11/30/business/nvidia-compliance-officer-chips.html"
+      ],
+      "avg_sentiment": 0.053,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "company",
+      "article_count": 7,
+      "publishers": [
+        "BBC",
+        "CNBC",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
+        "https://theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+        "https://theguardian.com/business/live/2026/nov/30/stock-markets-worst-month-since-march-tech-stocks-nasdaq-ftse100-latest-news-updates",
+        "https://theguardian.com/business/2026/nov/30/vistry-shares-housebuilder-cash-injection-ftse-250-loss",
+        "https://theguardian.com/us-news/ng-interactive/2026/nov/30/amazon-dark-patterns-price-fixing-lawsuits"
+      ],
+      "avg_sentiment": -0.143,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "andy burnham",
+      "article_count": 4,
+      "publishers": [
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/politics/2026/nov/30/andy-burnham-liaison-committee-ai-apocalypse",
+        "https://theguardian.com/commentisfree/2026/nov/30/rosebank-andy-burnham-backlash",
+        "https://theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham",
+        "https://theguardian.com/politics/2026/nov/30/burnham-must-prioritise-ai-protect-british-people-jobs-liz-kendall"
+      ],
+      "avg_sentiment": -0.204,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "delays model",
+      "article_count": 4,
+      "publishers": [
+        "Ars Technica",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm",
+        "https://theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+        "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns",
+        "https://theguardian.com/business/live/2026/nov/30/stock-markets-worst-month-since-march-tech-stocks-nasdaq-ftse100-latest-news-updates"
+      ],
+      "avg_sentiment": -0.121,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "anthropic",
+      "article_count": 6,
+      "publishers": [
+        "Ars Technica",
+        "CNBC",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm",
+        "https://cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+        "https://theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer",
+        "https://theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+        "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns"
+      ],
+      "avg_sentiment": 0.044,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    }
+  ],
+  "sentiment": {
+    "engine": "lexicon-baseline-v1 (rule-based, VADER-inspired)",
+    "positive": 8,
+    "neutral": 29,
+    "negative": 10,
+    "mean_score": -0.025,
+    "disclaimer": "Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations."
+  },
+  "risks": [
+    "The Guardian reported a negative-toned story: Benefits recipients warned about fraud risk amid DWP hack (https://theguardian.com/society/2026/nov/30/benefits-recipients-warned-about-risk-amid-dwp-hack)",
+    "The Guardian reported a negative-toned story: DWP hack was enabled by AI, Andy Burnham tells MPs (https://theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham)",
+    "The Guardian reported a negative-toned story: Vistry shares plunge as housebuilder seeks \u00a3500m cash injection (https://theguardian.com/business/2026/nov/30/vistry-shares-housebuilder-cash-injection-ftse-250-loss)"
+  ],
+  "uncertainties": [
+    "Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.",
+    "Themes reflect recurring terms in this retrieval window only, not full market coverage."
+  ],
+  "sources": [
+    {
+      "id": "e56db06c933bf043",
+      "title": "House intelligence panel leadership dropped from Huang interview",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
+      "summary": "Nvidia CEO Jensen Huang and company general counsel Tim Teter are due for transcribed interviews before House panels this week.",
+      "published_at": "2026-11-30T19:54:08Z",
+      "collected_at": "2026-11-30T20:04:17.647962Z",
+      "feed_name": "CNBC / Technology",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "41e0074e063a3778",
+      "title": "Delia Smith joins campaign against \u00a31.2bn Norfolk datacentre",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/uk-news/2026/nov/30/delia-smith-campaign-against-norfolk-datacentre-ai-risks",
+      "summary": "Writer and broadcaster speaks out against environmental impacts of such developments and risks of AI She may have taught the nation to boil an egg, but now Delia Smith is hoping she can turn down the heat on climate change. The veteran food writer and broadcaster has joined campaigners in a fight against a \u00a31.2bn datacentre in Norfolk. If approved, construction would begin on the Norwich Apex datacentre in autumn 2027, about half a mile from the nearby Marston Marsh nature reserve. Activists say",
+      "published_at": "2026-11-30T19:48:14Z",
+      "collected_at": "2026-11-30T20:04:17.647962Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": 0.0772,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "69f516168c91de12",
+      "title": "Burnham calls for global action on AI to avoid \u2018significant harm\u2019",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm",
+      "summary": "PM says UK\u2019s G20 presidency should be \u2018a line in the sand\u2019, as Anthropic delays its next model for security checks AI is reaching a tipping point where it could soon create \u201csignificant harm\u201d, the prime minister has warned, after his own advisers predicted the technology is set to outstrip human control. It also emerged on Monday that a cyber-attack which brought down parts of the UK welfare system was AI-enabled. Signalling a new urgency from Downing Street to tackle risks from fast-advancing A",
+      "published_at": "2026-11-30T19:44:56Z",
+      "collected_at": "2026-11-30T20:04:17.647962Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": -0.25,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "73e66e908c15bd97",
+      "title": "Wall St. Faces Third Losing Month After A.I. Trade Unravels",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html",
+      "summary": "The S&P 500 is on track for its worst monthly performance since March, despite a rally in the last week.",
+      "published_at": "2026-11-30T19:44:01Z",
+      "collected_at": "2026-11-30T20:04:17.647962Z",
+      "feed_name": "NYT / Business",
+      "topics": [
+        "markets",
+        "economy"
+      ],
+      "sentiment_score": -0.0258,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "a7e7ec8c341542bf",
+      "title": "The 250 very best Cyber Monday deals and sales \u2013 vetted by Guardian US",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals",
+      "summary": "You\u2019ll find countless deals on Cyber Monday, but our editors have narrowed the list down to the very few actually worth your time The best Cyber Monday streaming deals Over Black Friday weekend, our editors and product reviewers vetted an endless sea of deals to help you save on holiday gifts , TV streaming , winter gear , household supplies , plastic-free kitchen gear and much more . Cyber Monday brings its own raft of sales, and while some will inevitably get extended (like Black Friday, it is",
+      "published_at": "2026-11-30T19:43:59Z",
+      "collected_at": "2026-11-30T20:04:17.647962Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "ec0b6ff36051ce87",
+      "title": "\u2018I Am Not a Doomer\u2019: Mark Cuban on Health Care, A.I. and Texas Politics",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html",
+      "summary": "The Dallas-based billionaire\u2019s latest venture is aimed at lowering the cost of medicine, and he is willing to work with Republicans, Democrats and artificial intelligence to get it done.",
+      "published_at": "2026-11-30T19:35:04Z",
+      "collected_at": "2026-11-30T20:04:17.647962Z",
+      "feed_name": "NYT / Business",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "bef9fb626dc4b963",
+      "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+      "summary": "Anthropic CEO Dario Amodei published an essay outlining five principles that could serve as a basis for potential AI legislation.",
+      "published_at": "2026-11-30T19:31:33Z",
+      "collected_at": "2026-11-30T20:04:17.647962Z",
+      "feed_name": "CNBC / Technology",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "3f8f1e64fb864b24",
+      "title": "What is Anthropic\u2019s encryption breakthrough and how will it affect data security?",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer",
+      "summary": "Claude maker appears to have developed algorithm that can break a widely used standard for post-quantum cryptography Anthropic to announce it has cracked advanced data protection encryption For days, rumours have circulated that leading AI companies were sitting on a \u201cbombshell\u201d revelation about encryption, the process that keeps sensitive electronic information safe from prying eyes. Now, new details have emerged around a startling breakthrough in mathematics, and thus cryptography, by the comp",
+      "published_at": "2026-11-30T19:13:30Z",
+      "collected_at": "2026-11-30T20:04:17.647962Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": 0.7506,
+      "sentiment_label": "positive",
+      "suspicious": false
+    },
+    {
+      "id": "69f516168c91de12",
+      "title": "Burnham calls for global action on AI to avoid \u2018significant harm\u2019",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm",
+      "summary": "PM says UK\u2019s G20 presidency should be \u2018a line in the sand\u2019, as Anthropic delays its next model for security checks AI is reaching a tipping point where it could soon create \u201csignificant harm\u201d, the prime minister has warned, after his own advisers predicted the technology is set to outstrip human control. It also emerged on Monday that a cyber-attack which brought down parts of the UK welfare system was AI-enabled. Signalling a new urgency from Downing Street to tackle risks from fast-advancing A",
+      "published_at": "2026-11-30T19:44:56Z",
+      "collected_at": "2026-11-30T20:04:17.647962Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    }
+  ],
+  "validation": {
+    "passed": true,
+    "checks": [
+      {
+        "claim": "House intelligence panel leadership dropped from Huang interview",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html"
+        ]
+      },
+      {
+        "claim": "Delia Smith joins campaign against \u00a31.2bn Norfolk datacentre",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/uk-news/2026/nov/30/delia-smith-campaign-against-norfolk-datacentre-ai-risks"
+        ]
+      },
+      {
+        "claim": "Burnham calls for global action on AI to avoid \u2018significant harm\u2019",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm"
+        ]
+      },
+      {
+        "claim": "Wall St. Faces Third Losing Month After A.I. Trade Unravels",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html"
+        ]
+      },
+      {
+        "claim": "The 250 very best Cyber Monday deals and sales \u2013 vetted by Guardian US",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals"
+        ]
+      },
+      {
+        "claim": "\u2018I Am Not a Doomer\u2019: Mark Cuban on Health Care, A.I. and Texas Politics",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html"
+        ]
+      },
+      {
+        "claim": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
+        ]
+      },
+      {
+        "claim": "What is Anthropic\u2019s encryption breakthrough and how will it affect data security?",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer"
+        ]
+      }
+    ],
+    "flags": [],
+    "revisions": 0,
+    "unsupported_removed": 0
+  },
+  "markdown": "# Market Intelligence Briefing - 2026-11-30\n\n**Reporting period:** 2026-11-29 20:04 UTC to 2026-11-30 20:04 UTC  \n**Topics:** ai, economy, markets, technology  \n**Generation mode:** Deterministic fallback (no LLM): extractive summaries and template text\n\n## Executive summary\n\nBetween 2026-11-29 20:04 UTC and 2026-11-30 20:04 UTC, 47 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 8 positive, 29 neutral, 10 negative (mean score -0.03). The most recurring theme was \"jensen huang\".\n\n## Key developments\n\n1. **House intelligence panel leadership dropped from Huang interview** - _CNBC; 2026-11-30 19:54 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html)\n2. **Delia Smith joins campaign against \u00a31.2bn Norfolk datacentre** - _The Guardian; 2026-11-30 19:48 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://theguardian.com/uk-news/2026/nov/30/delia-smith-campaign-against-norfolk-datacentre-ai-risks)\n3. **Burnham calls for global action on AI to avoid \u2018significant harm\u2019** - _The Guardian; 2026-11-30 19:44 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm)\n4. **Wall St. Faces Third Losing Month After A.I. Trade Unravels** - _NYT; 2026-11-30 19:44 UTC; single-source, attributed_  \n   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  \n   Sources: [1](https://nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html)\n5. **The 250 very best Cyber Monday deals and sales \u2013 vetted by Guardian US** - _The Guardian; 2026-11-30 19:43 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals)\n6. **\u2018I Am Not a Doomer\u2019: Mark Cuban on Health Care, A.I. and Texas Politics** - _NYT; 2026-11-30 19:35 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html)\n7. **Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs** - _CNBC; 2026-11-30 19:31 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html)\n8. **What is Anthropic\u2019s encryption breakthrough and how will it affect data security?** - _The Guardian; 2026-11-30 19:13 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer)\n\n## Emerging themes\n\n- **jensen huang** - 8 articles, 5 publisher(s), avg sentiment +0.05\n- **nvidia** - 8 articles, 4 publisher(s), avg sentiment +0.05\n- **company** - 7 articles, 3 publisher(s), avg sentiment -0.14\n- **andy burnham** - 4 articles, 1 publisher(s), avg sentiment -0.20\n- **delays model** - 4 articles, 2 publisher(s), avg sentiment -0.12\n- **anthropic** - 6 articles, 3 publisher(s), avg sentiment +0.04\n\n## Sentiment overview\n\nEngine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 8 / Neutral 29 / Negative 10; mean -0.03.\n\n_Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations._\n\n## Risks\n\n- The Guardian reported a negative-toned story: Benefits recipients warned about fraud risk amid DWP hack (https://theguardian.com/society/2026/nov/30/benefits-recipients-warned-about-risk-amid-dwp-hack)\n- The Guardian reported a negative-toned story: DWP hack was enabled by AI, Andy Burnham tells MPs (https://theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham)\n- The Guardian reported a negative-toned story: Vistry shares plunge as housebuilder seeks \u00a3500m cash injection (https://theguardian.com/business/2026/nov/30/vistry-shares-housebuilder-cash-injection-ftse-250-loss)\n\n## Uncertainties\n\n- Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.\n- Themes reflect recurring terms in this retrieval window only, not full market coverage.\n\n## Verification summary\n\nPassed: True; revisions: 0; unsupported claims removed: 0.\n\n## Source references\n\n- CNBC - [House intelligence panel leadership dropped from Huang interview](https://cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html) (2026-11-30 19:54 UTC; collected 2026-11-30 20:04 UTC)\n- The Guardian - [Delia Smith joins campaign against \u00a31.2bn Norfolk datacentre](https://theguardian.com/uk-news/2026/nov/30/delia-smith-campaign-against-norfolk-datacentre-ai-risks) (2026-11-30 19:48 UTC; collected 2026-11-30 20:04 UTC)\n- The Guardian - [Burnham calls for global action on AI to avoid \u2018significant harm\u2019](https://theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm) (2026-11-30 19:44 UTC; collected 2026-11-30 20:04 UTC)\n- NYT - [Wall St. Faces Third Losing Month After A.I. Trade Unravels](https://nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html) (2026-11-30 19:44 UTC; collected 2026-11-30 20:04 UTC)\n- The Guardian - [The 250 very best Cyber Monday deals and sales \u2013 vetted by Guardian US](https://theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals) (2026-11-30 19:43 UTC; collected 2026-11-30 20:04 UTC)\n- NYT - [\u2018I Am Not a Doomer\u2019: Mark Cuban on Health Care, A.I. and Texas Politics](https://nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html) (2026-11-30 19:35 UTC; collected 2026-11-30 20:04 UTC)\n- CNBC - [Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs](https://cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html) (2026-11-30 19:31 UTC; collected 2026-11-30 20:04 UTC)\n- The Guardian - [What is Anthropic\u2019s encryption breakthrough and how will it affect data security?](https://theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer) (2026-11-30 19:13 UTC; collected 2026-11-30 20:04 UTC)\n- The Guardian - [Burnham calls for global action on AI to avoid \u2018significant harm\u2019](https://theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm) (2026-11-30 19:44 UTC; collected 2026-11-30 20:04 UTC)\n\n---\nHeadlines and links belong to their publishers; this report quotes only headlines and short extracts. Not investment advice.",
+  "email_draft": "Subject: Daily Market Intelligence Briefing - 2026-11-30\n\n[DRAFT - NOT SENT. Review before sending.]\n\nHello,\n\nBetween 2026-11-29 20:04 UTC and 2026-11-30 20:04 UTC, 47 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 8 positive, 29 neutral, 10 negative (mean score -0.03). The most recurring theme was \"jensen huang\".\n\nKey developments:\n- House intelligence panel leadership dropped from Huang interview (CNBC) https://cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html\n- Delia Smith joins campaign against \u00a31.2bn Norfolk datacentre (The Guardian) https://theguardian.com/uk-news/2026/nov/30/delia-smith-campaign-against-norfolk-datacentre-ai-risks\n- Burnham calls for global action on AI to avoid \u2018significant harm\u2019 (The Guardian) https://theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm\n- Wall St. Faces Third Losing Month After A.I. Trade Unravels (NYT) https://nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html\n- The 250 very best Cyber Monday deals and sales \u2013 vetted by Guardian US (The Guardian) https://theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals\n\nSentiment signals are analytical, not forecasts. Mode: Deterministic fallback (no LLM): extractive summaries and template text.\n\nRegards",
+  "is_sample": false
+}
