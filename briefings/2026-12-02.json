@@ -1,0 +1,490 @@
+{
+  "id": "69e7c3bc23fc",
+  "generated_at": "2026-12-02T04:12:17.738488Z",
+  "period_start": "2026-12-01T04:12:17.738488Z",
+  "period_end": "2026-12-02T04:12:17.738488Z",
+  "topics": [
+    "ai",
+    "economy",
+    "markets",
+    "technology"
+  ],
+  "mode": "deterministic_fallback",
+  "mode_label": "Deterministic fallback (no LLM): extractive summaries and template text",
+  "executive_summary": "Between 2026-12-01 04:12 UTC and 2026-12-02 04:12 UTC, 58 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 9 positive, 36 neutral, 13 negative (mean score -0.08). The most recurring theme was \"nvidia\".",
+  "key_developments": [
+    {
+      "text": "Nvidia\u2019s Jensen Huang Tells Congress He Doesn\u2019t Think He Revealed Secrets During Affair",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-02T03:52:12Z"
+    },
+    {
+      "text": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-02T03:01:51Z"
+    },
+    {
+      "text": "US parents sue Google to \u2018eliminate\u2019 Gemini AI technology from schools",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-02T02:38:36Z"
+    },
+    {
+      "text": "Senate banking chair \u2018prepared to compel\u2019 Lutnick to testify on Nvidia after he backs out",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-02T02:28:42Z"
+    },
+    {
+      "text": "OpenAI\u2019s Nonprofit Becomes Largest U.S. Charity, With $167 Billion",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-02T01:45:42Z"
+    },
+    {
+      "text": "Top Republican accuses Jensen Huang of \u2018wilful blindness\u2019 after Nvidia CEO appears before House members",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-02T01:35:43Z"
+    },
+    {
+      "text": "Warren Buffett Remembered by Bill Gates, Tim Cook and More Business Leaders",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/01/business/warren-buffett-death-reaction.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May influence investor sentiment; this briefing makes no price or return predictions.",
+      "published_at": "2026-12-02T01:29:14Z"
+    },
+    {
+      "text": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/01/business/warren-buffett-dead.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May influence investor sentiment; this briefing makes no price or return predictions.",
+      "published_at": "2026-12-02T01:04:04Z"
+    }
+  ],
+  "emerging_themes": [
+    {
+      "name": "nvidia",
+      "article_count": 17,
+      "publishers": [
+        "Ars Technica",
+        "BBC",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html",
+        "https://nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html",
+        "https://cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
+        "https://theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+        "https://theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls"
+      ],
+      "avg_sentiment": -0.031,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "jensen huang",
+      "article_count": 9,
+      "publishers": [
+        "Ars Technica",
+        "BBC",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html",
+        "https://theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+        "https://theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls",
+        "https://nytimes.com/video/business/100000011316084/how-nvidias-ai-chips-were-smuggled-into-china.html",
+        "https://bbc.co.uk/news/articles/cj5y12ge4rd3o?at_campaign=rss&at_medium=RSS"
+      ],
+      "avg_sentiment": -0.142,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "china",
+      "article_count": 10,
+      "publishers": [
+        "BBC",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html",
+        "https://theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+        "https://theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls",
+        "https://nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html",
+        "https://nytimes.com/video/business/100000011316084/how-nvidias-ai-chips-were-smuggled-into-china.html"
+      ],
+      "avg_sentiment": -0.179,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "tech",
+      "article_count": 7,
+      "publishers": [
+        "Ars Technica",
+        "BBC",
+        "CNBC",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
+        "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight",
+        "https://bbc.co.uk/sounds/play/w3ct8jyy?at_campaign=rss&at_medium=RSS",
+        "https://theguardian.com/commentisfree/2026/dec/01/the-guardian-view-on-superintelligence-is-ai-becoming-too-big-to-slow-down",
+        "https://cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
+      ],
+      "avg_sentiment": -0.105,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "artificial intelligence",
+      "article_count": 4,
+      "publishers": [
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools",
+        "https://nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html",
+        "https://cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
+        "https://theguardian.com/film/2026/dec/01/david-fincher-ai-further-mis-adventures-of-cliff-booth"
+      ],
+      "avg_sentiment": -0.21,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "anthropic",
+      "article_count": 6,
+      "publishers": [
+        "BBC",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/commentisfree/2026/dec/01/the-guardian-view-on-superintelligence-is-ai-becoming-too-big-to-slow-down",
+        "https://nytimes.com/2026/12/01/science/ai-encryption-anthorpic-crack-code.html",
+        "https://cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
+        "https://nytimes.com/2026/12/01/business/dealbook/anthropic-ai-government-guardrails.html",
+        "https://cnbc.com/2026/12/01/investors-await-huangs-hearing-with-stock-futures-cautiously-higher.html"
+      ],
+      "avg_sentiment": -0.04,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    }
+  ],
+  "sentiment": {
+    "engine": "lexicon-baseline-v1 (rule-based, VADER-inspired)",
+    "positive": 9,
+    "neutral": 36,
+    "negative": 13,
+    "mean_score": -0.076,
+    "disclaimer": "Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations."
+  },
+  "risks": [
+    "The Guardian reported a negative-toned story: Ford to end car production in Germany after nearly a century (https://theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs)",
+    "The Guardian reported a negative-toned story: US parents sue Google to \u2018eliminate\u2019 Gemini AI technology from schools (https://theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools)",
+    "CNBC reported a negative-toned story: Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains (https://cnbc.com/2026/12/01/crypto-may-have-grown-up-but-the-trump-token-crash-shows-a-wild-west-flavor-remains-.html)"
+  ],
+  "uncertainties": [
+    "Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.",
+    "Themes reflect recurring terms in this retrieval window only, not full market coverage."
+  ],
+  "sources": [
+    {
+      "id": "bee3dbef28ded982",
+      "title": "Nvidia\u2019s Jensen Huang Tells Congress He Doesn\u2019t Think He Revealed Secrets During Affair",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html",
+      "summary": "Members of Congress emerged from a lengthy interview with the Nvidia chief saying he failed to answer key questions and was willfully blind about his conduct.",
+      "published_at": "2026-12-02T03:52:12Z",
+      "collected_at": "2026-12-02T04:12:17.738488Z",
+      "feed_name": "NYT / Technology",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "bb9d5a282df22bca",
+      "title": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html",
+      "summary": "The Silicon Valley A.I. chip maker favored business as usual over U.S. policies designed to limit China, according to an examination by The New York Times.",
+      "published_at": "2026-12-02T03:01:51Z",
+      "collected_at": "2026-12-02T04:12:17.738488Z",
+      "feed_name": "NYT / Business",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": -0.5106,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "15622530fe0b1e52",
+      "title": "US parents sue Google to \u2018eliminate\u2019 Gemini AI technology from schools",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools",
+      "summary": "Federal, class-action suit from parents across eight states seeks no financial damages and calls for an investigation Google is facing a growing backlash over its push to embed artificial intelligence tools into schools, including a class-action lawsuit from parents of school-aged children and lawmakers calling for an investigation of the company. Parents from eight states filed a lawsuit Tuesday in federal court in Marshall, Texas, seeking no financial damages but an order to \u201celiminate\u201d Google",
+      "published_at": "2026-12-02T02:38:36Z",
+      "collected_at": "2026-12-02T04:12:17.738488Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": -0.8402,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "5df289b83f4d2555",
+      "title": "Senate banking chair \u2018prepared to compel\u2019 Lutnick to testify on Nvidia after he backs out",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
+      "summary": "Lutnick has come under scrutiny over his handling of Nvidia, which is embroiled in controversy over CEO Jensen Huang's relations with a Megaspeed executive.",
+      "published_at": "2026-12-02T02:28:42Z",
+      "collected_at": "2026-12-02T04:12:17.738488Z",
+      "feed_name": "CNBC / Technology",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "e7c0de89a009ff12",
+      "title": "OpenAI\u2019s Nonprofit Becomes Largest U.S. Charity, With $167 Billion",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html",
+      "summary": "A tax filing revealed the most recent value of the OpenAI Foundation\u2019s assets, including its stake in the artificial intelligence lab.",
+      "published_at": "2026-12-02T01:45:42Z",
+      "collected_at": "2026-12-02T04:12:17.738488Z",
+      "feed_name": "NYT / Technology",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "15efcdc814e48193",
+      "title": "Top Republican accuses Jensen Huang of \u2018wilful blindness\u2019 after Nvidia CEO appears before House members",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+      "summary": "Revelations of romantic affair with Alice Huang raise concerns that China may have intercepted Nvidia chips A top Republican lawmaker accused Nvidia chief Jensen Huang of \u201cwilful blindness\u201d to national security concerns, after the CEO of Nvidia appeared before two congressional committees in closed-door sessions on Tuesday in a marathon questioning that lasted nearly 12 hours. During the testimony Huang told lawmakers he does not believe he gave confidential or sensitive information to a woman w",
+      "published_at": "2026-12-02T01:35:43Z",
+      "collected_at": "2026-12-02T04:12:17.738488Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": -0.5267,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "b4b14191ce3367fc",
+      "title": "Warren Buffett Remembered by Bill Gates, Tim Cook and More Business Leaders",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/01/business/warren-buffett-death-reaction.html",
+      "summary": "Warren Buffett was celebrated for providing a homespun model to generations of business leaders and investors.",
+      "published_at": "2026-12-02T01:29:14Z",
+      "collected_at": "2026-12-02T04:12:17.738488Z",
+      "feed_name": "NYT / Business",
+      "topics": [
+        "markets"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "aa48d5e96763bede",
+      "title": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/01/business/warren-buffett-dead.html",
+      "summary": "One of the richest men in the world, Mr. Buffett was admired by Main Street and Wall Street alike for his financial acumen and practical investment philosophies.",
+      "published_at": "2026-12-02T01:04:04Z",
+      "collected_at": "2026-12-02T04:12:17.738488Z",
+      "feed_name": "NYT / Business",
+      "topics": [
+        "markets"
+      ],
+      "sentiment_score": 0.2263,
+      "sentiment_label": "positive",
+      "suspicious": false
+    },
+    {
+      "id": "bb9d5a282df22bca",
+      "title": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html",
+      "summary": "The Silicon Valley A.I. chip maker favored business as usual over U.S. policies designed to limit China, according to an examination by The New York Times.",
+      "published_at": "2026-12-02T03:01:51Z",
+      "collected_at": "2026-12-02T04:12:17.738488Z",
+      "feed_name": "NYT / Technology",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    },
+    {
+      "id": "15efcdc814e48193",
+      "title": "Top Republican accuses Jensen Huang of \u2018wilful blindness\u2019 after Nvidia CEO appears before House members",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+      "summary": "Revelations of romantic affair with Alice Huang raise concerns that China may have intercepted Nvidia chips A top Republican lawmaker accused Nvidia chief Jensen Huang of \u201cwilful blindness\u201d to national security concerns, after the CEO of Nvidia appeared before two congressional committees in closed-door sessions on Tuesday in a marathon questioning that lasted nearly 12 hours. During the testimony Huang told lawmakers he does not believe he gave confidential or sensitive information to a woman w",
+      "published_at": "2026-12-02T01:35:43Z",
+      "collected_at": "2026-12-02T04:12:17.738488Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    }
+  ],
+  "validation": {
+    "passed": true,
+    "checks": [
+      {
+        "claim": "Nvidia\u2019s Jensen Huang Tells Congress He Doesn\u2019t Think He Revealed Secrets During Affair",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html"
+        ]
+      },
+      {
+        "claim": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html"
+        ]
+      },
+      {
+        "claim": "US parents sue Google to \u2018eliminate\u2019 Gemini AI technology from schools",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools"
+        ]
+      },
+      {
+        "claim": "Senate banking chair \u2018prepared to compel\u2019 Lutnick to testify on Nvidia after he backs out",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html"
+        ]
+      },
+      {
+        "claim": "OpenAI\u2019s Nonprofit Becomes Largest U.S. Charity, With $167 Billion",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html"
+        ]
+      },
+      {
+        "claim": "Top Republican accuses Jensen Huang of \u2018wilful blindness\u2019 after Nvidia CEO appears before House members",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair"
+        ]
+      },
+      {
+        "claim": "Warren Buffett Remembered by Bill Gates, Tim Cook and More Business Leaders",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/01/business/warren-buffett-death-reaction.html"
+        ]
+      },
+      {
+        "claim": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/01/business/warren-buffett-dead.html"
+        ]
+      }
+    ],
+    "flags": [],
+    "revisions": 0,
+    "unsupported_removed": 0
+  },
+  "markdown": "# Market Intelligence Briefing - 2026-12-02\n\n**Reporting period:** 2026-12-01 04:12 UTC to 2026-12-02 04:12 UTC  \n**Topics:** ai, economy, markets, technology  \n**Generation mode:** Deterministic fallback (no LLM): extractive summaries and template text\n\n## Executive summary\n\nBetween 2026-12-01 04:12 UTC and 2026-12-02 04:12 UTC, 58 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 9 positive, 36 neutral, 13 negative (mean score -0.08). The most recurring theme was \"nvidia\".\n\n## Key developments\n\n1. **Nvidia\u2019s Jensen Huang Tells Congress He Doesn\u2019t Think He Revealed Secrets During Affair** - _NYT; 2026-12-02 03:52 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html)\n2. **Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose** - _NYT; 2026-12-02 03:01 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html)\n3. **US parents sue Google to \u2018eliminate\u2019 Gemini AI technology from schools** - _The Guardian; 2026-12-02 02:38 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools)\n4. **Senate banking chair \u2018prepared to compel\u2019 Lutnick to testify on Nvidia after he backs out** - _CNBC; 2026-12-02 02:28 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html)\n5. **OpenAI\u2019s Nonprofit Becomes Largest U.S. Charity, With $167 Billion** - _NYT; 2026-12-02 01:45 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html)\n6. **Top Republican accuses Jensen Huang of \u2018wilful blindness\u2019 after Nvidia CEO appears before House members** - _The Guardian; 2026-12-02 01:35 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair)\n7. **Warren Buffett Remembered by Bill Gates, Tim Cook and More Business Leaders** - _NYT; 2026-12-02 01:29 UTC; single-source, attributed_  \n   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  \n   Sources: [1](https://nytimes.com/2026/12/01/business/warren-buffett-death-reaction.html)\n8. **Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96** - _NYT; 2026-12-02 01:04 UTC; single-source, attributed_  \n   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  \n   Sources: [1](https://nytimes.com/2026/12/01/business/warren-buffett-dead.html)\n\n## Emerging themes\n\n- **nvidia** - 17 articles, 5 publisher(s), avg sentiment -0.03\n- **jensen huang** - 9 articles, 5 publisher(s), avg sentiment -0.14\n- **china** - 10 articles, 4 publisher(s), avg sentiment -0.18\n- **tech** - 7 articles, 4 publisher(s), avg sentiment -0.10\n- **artificial intelligence** - 4 articles, 3 publisher(s), avg sentiment -0.21\n- **anthropic** - 6 articles, 4 publisher(s), avg sentiment -0.04\n\n## Sentiment overview\n\nEngine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 9 / Neutral 36 / Negative 13; mean -0.08.\n\n_Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations._\n\n## Risks\n\n- The Guardian reported a negative-toned story: Ford to end car production in Germany after nearly a century (https://theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs)\n- The Guardian reported a negative-toned story: US parents sue Google to \u2018eliminate\u2019 Gemini AI technology from schools (https://theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools)\n- CNBC reported a negative-toned story: Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains (https://cnbc.com/2026/12/01/crypto-may-have-grown-up-but-the-trump-token-crash-shows-a-wild-west-flavor-remains-.html)\n\n## Uncertainties\n\n- Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.\n- Themes reflect recurring terms in this retrieval window only, not full market coverage.\n\n## Verification summary\n\nPassed: True; revisions: 0; unsupported claims removed: 0.\n\n## Source references\n\n- NYT - [Nvidia\u2019s Jensen Huang Tells Congress He Doesn\u2019t Think He Revealed Secrets During Affair](https://nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html) (2026-12-02 03:52 UTC; collected 2026-12-02 04:12 UTC)\n- NYT - [Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose](https://nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html) (2026-12-02 03:01 UTC; collected 2026-12-02 04:12 UTC)\n- The Guardian - [US parents sue Google to \u2018eliminate\u2019 Gemini AI technology from schools](https://theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools) (2026-12-02 02:38 UTC; collected 2026-12-02 04:12 UTC)\n- CNBC - [Senate banking chair \u2018prepared to compel\u2019 Lutnick to testify on Nvidia after he backs out](https://cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html) (2026-12-02 02:28 UTC; collected 2026-12-02 04:12 UTC)\n- NYT - [OpenAI\u2019s Nonprofit Becomes Largest U.S. Charity, With $167 Billion](https://nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html) (2026-12-02 01:45 UTC; collected 2026-12-02 04:12 UTC)\n- The Guardian - [Top Republican accuses Jensen Huang of \u2018wilful blindness\u2019 after Nvidia CEO appears before House members](https://theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair) (2026-12-02 01:35 UTC; collected 2026-12-02 04:12 UTC)\n- NYT - [Warren Buffett Remembered by Bill Gates, Tim Cook and More Business Leaders](https://nytimes.com/2026/12/01/business/warren-buffett-death-reaction.html) (2026-12-02 01:29 UTC; collected 2026-12-02 04:12 UTC)\n- NYT - [Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96](https://nytimes.com/2026/12/01/business/warren-buffett-dead.html) (2026-12-02 01:04 UTC; collected 2026-12-02 04:12 UTC)\n- NYT - [Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose](https://nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html) (2026-12-02 03:01 UTC; collected 2026-12-02 04:12 UTC)\n- The Guardian - [Top Republican accuses Jensen Huang of \u2018wilful blindness\u2019 after Nvidia CEO appears before House members](https://theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair) (2026-12-02 01:35 UTC; collected 2026-12-02 04:12 UTC)\n\n---\nHeadlines and links belong to their publishers; this report quotes only headlines and short extracts. Not investment advice.",
+  "email_draft": "Subject: Daily Market Intelligence Briefing - 2026-12-02\n\n[DRAFT - NOT SENT. Review before sending.]\n\nHello,\n\nBetween 2026-12-01 04:12 UTC and 2026-12-02 04:12 UTC, 58 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 9 positive, 36 neutral, 13 negative (mean score -0.08). The most recurring theme was \"nvidia\".\n\nKey developments:\n- Nvidia\u2019s Jensen Huang Tells Congress He Doesn\u2019t Think He Revealed Secrets During Affair (NYT) https://nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html\n- Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose (NYT) https://nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html\n- US parents sue Google to \u2018eliminate\u2019 Gemini AI technology from schools (The Guardian) https://theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools\n- Senate banking chair \u2018prepared to compel\u2019 Lutnick to testify on Nvidia after he backs out (CNBC) https://cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html\n- OpenAI\u2019s Nonprofit Becomes Largest U.S. Charity, With $167 Billion (NYT) https://nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html\n\nSentiment signals are analytical, not forecasts. Mode: Deterministic fallback (no LLM): extractive summaries and template text.\n\nRegards",
+  "is_sample": false
+}
