@@ -1,0 +1,491 @@
+{
+  "id": "c928ac523b05",
+  "generated_at": "2026-12-04T15:45:46.274408Z",
+  "period_start": "2026-12-03T15:45:46.274408Z",
+  "period_end": "2026-12-04T15:45:46.274408Z",
+  "topics": [
+    "ai",
+    "economy",
+    "markets",
+    "technology"
+  ],
+  "mode": "deterministic_fallback",
+  "mode_label": "Deterministic fallback (no LLM): extractive summaries and template text",
+  "executive_summary": "Between 2026-12-03 15:45 UTC and 2026-12-04 15:45 UTC, 60 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 10 positive, 35 neutral, 15 negative (mean score -0.03). The most recurring theme was \"jensen huang\".",
+  "key_developments": [
+    {
+      "text": "UK\u2019s FTSE 100 share index hits record high; US economy sheds jobs in November \u2013 business live",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-04T15:23:33Z"
+    },
+    {
+      "text": "Declining Payrolls and Falling Unemployment? Get Used to It.",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May inform views on growth, inflation or policy; it is not an economic forecast.",
+      "published_at": "2026-12-04T15:13:09Z"
+    },
+    {
+      "text": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May influence investor sentiment; this briefing makes no price or return predictions.",
+      "published_at": "2026-12-04T15:10:47Z"
+    },
+    {
+      "text": "The Public Interrogation of Jensen Huang",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-04T15:08:50Z"
+    },
+    {
+      "text": "Taiwan Chip Giant\u2019s U.S. Factory In Spotlight Amid Global A.I. Contest",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
+      "published_at": "2026-12-04T15:08:25Z"
+    },
+    {
+      "text": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_campaign=rss&at_medium=RSS"
+      ],
+      "publishers": [
+        "BBC"
+      ],
+      "important": true,
+      "why_it_matters": "May inform views on growth, inflation or policy; it is not an economic forecast.",
+      "published_at": "2026-12-04T14:59:42Z"
+    },
+    {
+      "text": "Should You Buy Nvidia Shares? Other Stocks Offer a More Stable Return.",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-04T14:50:36Z"
+    },
+    {
+      "text": "The cyber industry\u2019s 'open secret': AI attacks are overwhelming the firms meant to stop them",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-04T13:58:13Z"
+    }
+  ],
+  "emerging_themes": [
+    {
+      "name": "jensen huang",
+      "article_count": 18,
+      "publishers": [
+        "BBC",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
+        "https://cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+        "https://theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
+        "https://theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation",
+        "https://nytimes.com/2026/12/04/business/dealbook/congress-nvidia-huang-testimony.html"
+      ],
+      "avg_sentiment": -0.03,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "nvidia",
+      "article_count": 23,
+      "publishers": [
+        "BBC",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
+        "https://nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html",
+        "https://cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+        "https://theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
+        "https://theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation"
+      ],
+      "avg_sentiment": -0.007,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "ceo",
+      "article_count": 11,
+      "publishers": [
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+        "https://theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
+        "https://theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation",
+        "https://theguardian.com/technology/2026/dec/04/jensen-huang-hearing-republicans-trump",
+        "https://theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power"
+      ],
+      "avg_sentiment": -0.023,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "economy",
+      "article_count": 9,
+      "publishers": [
+        "BBC",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
+        "https://bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_campaign=rss&at_medium=RSS",
+        "https://cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+        "https://theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
+        "https://theguardian.com/business/2026/dec/04/us-consumer-spending-economy"
+      ],
+      "avg_sentiment": -0.192,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "company",
+      "article_count": 8,
+      "publishers": [
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
+        "https://theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
+        "https://nytimes.com/2026/12/04/business/dealbook/congress-nvidia-huang-testimony.html",
+        "https://theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+        "https://nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html"
+      ],
+      "avg_sentiment": 0.032,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "security",
+      "article_count": 6,
+      "publishers": [
+        "BBC",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://bbc.co.uk/news/articles/cmrrgn7k29wdo?at_campaign=rss&at_medium=RSS",
+        "https://nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html",
+        "https://cnbc.com/2026/12/03/ai-quantum-encryption-security.html",
+        "https://theguardian.com/commentisfree/2026/dec/04/rosebank-oil-nation-uk-economy-north-sea",
+        "https://cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html"
+      ],
+      "avg_sentiment": -0.095,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    }
+  ],
+  "sentiment": {
+    "engine": "lexicon-baseline-v1 (rule-based, VADER-inspired)",
+    "positive": 10,
+    "neutral": 35,
+    "negative": 15,
+    "mean_score": -0.032,
+    "disclaimer": "Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations."
+  },
+  "risks": [
+    "The Guardian reported a negative-toned story: World\u2019s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns (https://theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd)",
+    "NYT reported a negative-toned story: Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption (https://nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html)",
+    "CNBC reported a negative-toned story: Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness (https://cnbc.com/2026/12/04/openai-revenue-target-wsj.html)"
+  ],
+  "uncertainties": [
+    "Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.",
+    "Themes reflect recurring terms in this retrieval window only, not full market coverage."
+  ],
+  "sources": [
+    {
+      "id": "522522069453fa96",
+      "title": "UK\u2019s FTSE 100 share index hits record high; US economy sheds jobs in November \u2013 business live",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
+      "summary": "London\u2019s blue-chip share index has hit a new peak, as investors seek out \u2018old economy\u2019 stocks London\u2019s FTSE 100 breaks through 11,000-point barrier for first time World\u2019s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns Carmakers sold a record share of electric vehicles in November, with overall new car sales passing the two million mark for the first time at this point in the year since 2019, my colleague Jasper Jolly reports . Battery electric vehicle",
+      "published_at": "2026-12-04T15:23:33Z",
+      "collected_at": "2026-12-04T15:45:46.274408Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "ai",
+        "technology",
+        "markets",
+        "economy"
+      ],
+      "sentiment_score": -0.4215,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "ebe13386fa5f93ee",
+      "title": "Declining Payrolls and Falling Unemployment? Get Used to It.",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html",
+      "summary": "Changes in the trajectory of the U.S. population are affecting the shape of the work force.",
+      "published_at": "2026-12-04T15:13:09Z",
+      "collected_at": "2026-12-04T15:45:46.274408Z",
+      "feed_name": "NYT / Business",
+      "topics": [
+        "economy"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "ae479ee5b670608c",
+      "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+      "summary": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
+      "published_at": "2026-12-04T15:10:47Z",
+      "collected_at": "2026-12-04T15:45:46.274408Z",
+      "feed_name": "CNBC / Technology",
+      "topics": [
+        "markets"
+      ],
+      "sentiment_score": -0.4215,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "fbf2623795c665e3",
+      "title": "The Public Interrogation of Jensen Huang",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
+      "summary": "Huang, the reinstated chief executive of Nvidia, faced about three hours of fierce questioning. Here\u2019s what happened.",
+      "published_at": "2026-12-04T15:08:50Z",
+      "collected_at": "2026-12-04T15:45:46.274408Z",
+      "feed_name": "NYT / Business",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "aedd515c018f898f",
+      "title": "Taiwan Chip Giant\u2019s U.S. Factory In Spotlight Amid Global A.I. Contest",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
+      "summary": "President Trump plans to visit the Arizona manufacturing complex of Taiwan Semiconductor Manufacturing Company, the world\u2019s leading producer of advanced chips, on Friday.",
+      "published_at": "2026-12-04T15:08:25Z",
+      "collected_at": "2026-12-04T15:45:46.274408Z",
+      "feed_name": "NYT / Technology",
+      "topics": [
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "f304326a7e2909ad",
+      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+      "publisher": "BBC",
+      "url": "https://bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_campaign=rss&at_medium=RSS",
+      "summary": "Economists had expected the economy to add 90,000 in the month.",
+      "published_at": "2026-12-04T14:59:42Z",
+      "collected_at": "2026-12-04T15:45:46.274408Z",
+      "feed_name": "BBC / Business",
+      "topics": [
+        "economy"
+      ],
+      "sentiment_score": -0.34,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "96f3919119ab6f47",
+      "title": "Should You Buy Nvidia Shares? Other Stocks Offer a More Stable Return.",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html",
+      "summary": "The allure of \u201cgrowth\u201d companies like Nvidia has dimmed while Steady Eddy \u201cvalue\u201d stocks like Procter & Gamble have been gaining, our columnist says.",
+      "published_at": "2026-12-04T14:50:36Z",
+      "collected_at": "2026-12-04T15:45:46.274408Z",
+      "feed_name": "NYT / Business",
+      "topics": [
+        "ai",
+        "markets",
+        "economy"
+      ],
+      "sentiment_score": 0.3818,
+      "sentiment_label": "positive",
+      "suspicious": false
+    },
+    {
+      "id": "32467c0c96d37edb",
+      "title": "The cyber industry\u2019s 'open secret': AI attacks are overwhelming the firms meant to stop them",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+      "summary": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic\u2019s research has added urgency to post-quantum migration",
+      "published_at": "2026-12-04T13:58:13Z",
+      "collected_at": "2026-12-04T15:45:46.274408Z",
+      "feed_name": "CNBC / Technology",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "522522069453fa96",
+      "title": "UK\u2019s FTSE 100 share index hits record high; US economy sheds jobs in November \u2013 business live",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
+      "summary": "London\u2019s blue-chip share index has hit a new peak, as investors seek out \u2018old economy\u2019 stocks London\u2019s FTSE 100 breaks through 11,000-point barrier for first time World\u2019s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns Carmakers sold a record share of electric vehicles in November, with overall new car sales passing the two million mark for the first time at this point in the year since 2019, my colleague Jasper Jolly reports . Battery electric vehicle",
+      "published_at": "2026-12-04T15:23:33Z",
+      "collected_at": "2026-12-04T15:45:46.274408Z",
+      "feed_name": "The Guardian / Economics",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    },
+    {
+      "id": "fbf2623795c665e3",
+      "title": "The Public Interrogation of Jensen Huang",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
+      "summary": "Huang, the reinstated chief executive of Nvidia, faced about three hours of fierce questioning. Here\u2019s what happened.",
+      "published_at": "2026-12-04T15:08:50Z",
+      "collected_at": "2026-12-04T15:45:46.274408Z",
+      "feed_name": "NYT / Technology",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    }
+  ],
+  "validation": {
+    "passed": true,
+    "checks": [
+      {
+        "claim": "UK\u2019s FTSE 100 share index hits record high; US economy sheds jobs in November \u2013 business live",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates"
+        ]
+      },
+      {
+        "claim": "Declining Payrolls and Falling Unemployment? Get Used to It.",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html"
+        ]
+      },
+      {
+        "claim": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html"
+        ]
+      },
+      {
+        "claim": "The Public Interrogation of Jensen Huang",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html"
+        ]
+      },
+      {
+        "claim": "Taiwan Chip Giant\u2019s U.S. Factory In Spotlight Amid Global A.I. Contest",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html"
+        ]
+      },
+      {
+        "claim": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_campaign=rss&at_medium=RSS"
+        ]
+      },
+      {
+        "claim": "Should You Buy Nvidia Shares? Other Stocks Offer a More Stable Return.",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html"
+        ]
+      },
+      {
+        "claim": "The cyber industry\u2019s 'open secret': AI attacks are overwhelming the firms meant to stop them",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html"
+        ]
+      }
+    ],
+    "flags": [],
+    "revisions": 0,
+    "unsupported_removed": 0
+  },
+  "markdown": "# Market Intelligence Briefing - 2026-12-04\n\n**Reporting period:** 2026-12-03 15:45 UTC to 2026-12-04 15:45 UTC  \n**Topics:** ai, economy, markets, technology  \n**Generation mode:** Deterministic fallback (no LLM): extractive summaries and template text\n\n## Executive summary\n\nBetween 2026-12-03 15:45 UTC and 2026-12-04 15:45 UTC, 60 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 10 positive, 35 neutral, 15 negative (mean score -0.03). The most recurring theme was \"jensen huang\".\n\n## Key developments\n\n1. **UK\u2019s FTSE 100 share index hits record high; US economy sheds jobs in November \u2013 business live** - _The Guardian; 2026-12-04 15:23 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates)\n2. **Declining Payrolls and Falling Unemployment? Get Used to It.** - _NYT; 2026-12-04 15:13 UTC; single-source, attributed_  \n   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  \n   Sources: [1](https://nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html)\n3. **Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever** - _CNBC; 2026-12-04 15:10 UTC; single-source, attributed_  \n   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  \n   Sources: [1](https://cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html)\n4. **The Public Interrogation of Jensen Huang** - _NYT; 2026-12-04 15:08 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html)\n5. **Taiwan Chip Giant\u2019s U.S. Factory In Spotlight Amid Global A.I. Contest** - _NYT; 2026-12-04 15:08 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html)\n6. **Surprise 6,000 fall in US jobs in November ahead of Fed rate decision** - _BBC; 2026-12-04 14:59 UTC; single-source, attributed_  \n   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  \n   Sources: [1](https://bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_campaign=rss&at_medium=RSS)\n7. **Should You Buy Nvidia Shares? Other Stocks Offer a More Stable Return.** - _NYT; 2026-12-04 14:50 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html)\n8. **The cyber industry\u2019s 'open secret': AI attacks are overwhelming the firms meant to stop them** - _CNBC; 2026-12-04 13:58 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html)\n\n## Emerging themes\n\n- **jensen huang** - 18 articles, 4 publisher(s), avg sentiment -0.03\n- **nvidia** - 23 articles, 4 publisher(s), avg sentiment -0.01\n- **ceo** - 11 articles, 3 publisher(s), avg sentiment -0.02\n- **economy** - 9 articles, 4 publisher(s), avg sentiment -0.19\n- **company** - 8 articles, 3 publisher(s), avg sentiment +0.03\n- **security** - 6 articles, 4 publisher(s), avg sentiment -0.10\n\n## Sentiment overview\n\nEngine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 10 / Neutral 35 / Negative 15; mean -0.03.\n\n_Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations._\n\n## Risks\n\n- The Guardian reported a negative-toned story: World\u2019s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns (https://theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd)\n- NYT reported a negative-toned story: Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption (https://nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html)\n- CNBC reported a negative-toned story: Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness (https://cnbc.com/2026/12/04/openai-revenue-target-wsj.html)\n\n## Uncertainties\n\n- Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.\n- Themes reflect recurring terms in this retrieval window only, not full market coverage.\n\n## Verification summary\n\nPassed: True; revisions: 0; unsupported claims removed: 0.\n\n## Source references\n\n- The Guardian - [UK\u2019s FTSE 100 share index hits record high; US economy sheds jobs in November \u2013 business live](https://theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates) (2026-12-04 15:23 UTC; collected 2026-12-04 15:45 UTC)\n- NYT - [Declining Payrolls and Falling Unemployment? Get Used to It.](https://nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html) (2026-12-04 15:13 UTC; collected 2026-12-04 15:45 UTC)\n- CNBC - [Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever](https://cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html) (2026-12-04 15:10 UTC; collected 2026-12-04 15:45 UTC)\n- NYT - [The Public Interrogation of Jensen Huang](https://nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html) (2026-12-04 15:08 UTC; collected 2026-12-04 15:45 UTC)\n- NYT - [Taiwan Chip Giant\u2019s U.S. Factory In Spotlight Amid Global A.I. Contest](https://nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html) (2026-12-04 15:08 UTC; collected 2026-12-04 15:45 UTC)\n- BBC - [Surprise 6,000 fall in US jobs in November ahead of Fed rate decision](https://bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_campaign=rss&at_medium=RSS) (2026-12-04 14:59 UTC; collected 2026-12-04 15:45 UTC)\n- NYT - [Should You Buy Nvidia Shares? Other Stocks Offer a More Stable Return.](https://nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html) (2026-12-04 14:50 UTC; collected 2026-12-04 15:45 UTC)\n- CNBC - [The cyber industry\u2019s 'open secret': AI attacks are overwhelming the firms meant to stop them](https://cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html) (2026-12-04 13:58 UTC; collected 2026-12-04 15:45 UTC)\n- The Guardian - [UK\u2019s FTSE 100 share index hits record high; US economy sheds jobs in November \u2013 business live](https://theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates) (2026-12-04 15:23 UTC; collected 2026-12-04 15:45 UTC)\n- NYT - [The Public Interrogation of Jensen Huang](https://nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html) (2026-12-04 15:08 UTC; collected 2026-12-04 15:45 UTC)\n\n---\nHeadlines and links belong to their publishers; this report quotes only headlines and short extracts. Not investment advice.",
+  "email_draft": "Subject: Daily Market Intelligence Briefing - 2026-12-04\n\n[DRAFT - NOT SENT. Review before sending.]\n\nHello,\n\nBetween 2026-12-03 15:45 UTC and 2026-12-04 15:45 UTC, 60 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 10 positive, 35 neutral, 15 negative (mean score -0.03). The most recurring theme was \"jensen huang\".\n\nKey developments:\n- UK\u2019s FTSE 100 share index hits record high; US economy sheds jobs in November \u2013 business live (The Guardian) https://theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates\n- Declining Payrolls and Falling Unemployment? Get Used to It. (NYT) https://nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html\n- Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever (CNBC) https://cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html\n- The Public Interrogation of Jensen Huang (NYT) https://nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html\n- Taiwan Chip Giant\u2019s U.S. Factory In Spotlight Amid Global A.I. Contest (NYT) https://nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html\n\nSentiment signals are analytical, not forecasts. Mode: Deterministic fallback (no LLM): extractive summaries and template text.\n\nRegards",
+  "is_sample": false
+}

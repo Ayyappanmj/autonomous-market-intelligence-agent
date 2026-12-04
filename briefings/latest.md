@@ -1,60 +1,60 @@
-# Market Intelligence Briefing - 2026-12-03
+# Market Intelligence Briefing - 2026-12-04
 
-**Reporting period:** 2026-12-02 08:50 UTC to 2026-12-03 08:50 UTC  
+**Reporting period:** 2026-12-03 15:45 UTC to 2026-12-04 15:45 UTC  
 **Topics:** ai, economy, markets, technology  
 **Generation mode:** Deterministic fallback (no LLM): extractive summaries and template text
 
 ## Executive summary
 
-Between 2026-12-02 08:50 UTC and 2026-12-03 08:50 UTC, 53 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 11 positive, 31 neutral, 11 negative (mean score -0.00). The most recurring theme was "nvidia".
+Between 2026-12-03 15:45 UTC and 2026-12-04 15:45 UTC, 60 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 10 positive, 35 neutral, 15 negative (mean score -0.03). The most recurring theme was "jensen huang".
 
 ## Key developments
 
-1. **Asian shares rise after FTSE 100 hits record high; US tech giants urge switch to advanced encryption – business live** - _The Guardian; 2026-12-03 08:22 UTC; single-source, attributed_  
+1. **UK’s FTSE 100 share index hits record high; US economy sheds jobs in November – business live** - _The Guardian; 2026-12-04 15:23 UTC; single-source, attributed_  
    Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  
-   Sources: [1](https://theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates)
-2. **Tech companies issue urgent call for advanced security over AI threat** - _BBC; 2026-12-03 08:15 UTC; single-source, attributed_  
-   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  
-   Sources: [1](https://bbc.co.uk/news/articles/cm9w9xrkqk5no?at_campaign=rss&at_medium=RSS)
-3. **A silent crash is rocking the housing market. Next year, it will get much louder | Aditya Chakrabortty** - _The Guardian; 2026-12-03 07:00 UTC; single-source, attributed_  
+   Sources: [1](https://theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates)
+2. **Declining Payrolls and Falling Unemployment? Get Used to It.** - _NYT; 2026-12-04 15:13 UTC; single-source, attributed_  
+   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  
+   Sources: [1](https://nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html)
+3. **Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever** - _CNBC; 2026-12-04 15:10 UTC; single-source, attributed_  
    Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  
-   Sources: [1](https://theguardian.com/commentisfree/2026/dec/03/silent-crash-rocking-housing-market-next-year-louder)
-4. **US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing** - _BBC; 2026-12-03 05:14 UTC; single-source, attributed_  
+   Sources: [1](https://cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html)
+4. **The Public Interrogation of Jensen Huang** - _NYT; 2026-12-04 15:08 UTC; single-source, attributed_  
    Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  
-   Sources: [1](https://bbc.co.uk/news/articles/cw1l0r63np6qo?at_campaign=rss&at_medium=RSS)
-5. **'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing** - _CNBC; 2026-12-03 03:51 UTC; single-source, attributed_  
+   Sources: [1](https://nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html)
+5. **Taiwan Chip Giant’s U.S. Factory In Spotlight Amid Global A.I. Contest** - _NYT; 2026-12-04 15:08 UTC; single-source, attributed_  
    Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  
-   Sources: [1](https://cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html)
-6. **To Pay Off Debt, Trump Media Turns to Staunch Ally: Crypto Companies** - _NYT; 2026-12-03 03:11 UTC; single-source, attributed_  
-   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  
-   Sources: [1](https://nytimes.com/2026/12/02/business/trump-media-loans-coinbaise-blockchain.html)
-7. **China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas** - _The Guardian; 2026-12-03 03:00 UTC; single-source, attributed_  
+   Sources: [1](https://nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html)
+6. **Surprise 6,000 fall in US jobs in November ahead of Fed rate decision** - _BBC; 2026-12-04 14:59 UTC; single-source, attributed_  
+   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  
+   Sources: [1](https://bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_campaign=rss&at_medium=RSS)
+7. **Should You Buy Nvidia Shares? Other Stocks Offer a More Stable Return.** - _NYT; 2026-12-04 14:50 UTC; single-source, attributed_  
    Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  
-   Sources: [1](https://theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas)
-8. **Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms** - _CNBC; 2026-12-03 02:44 UTC; single-source, attributed_  
+   Sources: [1](https://nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html)
+8. **The cyber industry’s 'open secret': AI attacks are overwhelming the firms meant to stop them** - _CNBC; 2026-12-04 13:58 UTC; single-source, attributed_  
    Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  
-   Sources: [1](https://cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html)
+   Sources: [1](https://cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html)
 
 ## Emerging themes
 
-- **nvidia** - 16 articles, 4 publisher(s), avg sentiment +0.05
-- **jensen huang** - 10 articles, 3 publisher(s), avg sentiment -0.01
-- **warren buffett** - 8 articles, 3 publisher(s), avg sentiment +0.07
-- **company** - 8 articles, 3 publisher(s), avg sentiment -0.14
-- **china** - 7 articles, 3 publisher(s), avg sentiment +0.05
-- **wednesday** - 6 articles, 2 publisher(s), avg sentiment -0.28
+- **jensen huang** - 18 articles, 4 publisher(s), avg sentiment -0.03
+- **nvidia** - 23 articles, 4 publisher(s), avg sentiment -0.01
+- **ceo** - 11 articles, 3 publisher(s), avg sentiment -0.02
+- **economy** - 9 articles, 4 publisher(s), avg sentiment -0.19
+- **company** - 8 articles, 3 publisher(s), avg sentiment +0.03
+- **security** - 6 articles, 4 publisher(s), avg sentiment -0.10
 
 ## Sentiment overview
 
-Engine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 11 / Neutral 31 / Negative 11; mean -0.00.
+Engine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 10 / Neutral 35 / Negative 15; mean -0.03.
 
 _Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations._
 
 ## Risks
 
-- The Guardian reported a negative-toned story: Builder Berkeley warns of market challenges as UK house hunters struggle to afford homes (https://theguardian.com/business/2026/dec/02/builder-berkeley-market-challenges-uk-house-hunters-struggle-to-afford-homes)
-- The Guardian reported a negative-toned story: Universal credit online platform available again after DWP hack (https://theguardian.com/technology/2026/dec/02/universal-credit-online-platform-dwp-hack-ai-cyber-attack)
-- The Guardian reported a negative-toned story: Business Insider to cut a quarter of staff as AI disrupts website traffic (https://theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai)
+- The Guardian reported a negative-toned story: World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns (https://theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd)
+- NYT reported a negative-toned story: Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption (https://nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html)
+- CNBC reported a negative-toned story: Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness (https://cnbc.com/2026/12/04/openai-revenue-target-wsj.html)
 
 ## Uncertainties
 
@@ -67,17 +67,16 @@ Passed: True; revisions: 0; unsupported claims removed: 0.
 
 ## Source references
 
-- The Guardian - [Asian shares rise after FTSE 100 hits record high; US tech giants urge switch to advanced encryption – business live](https://theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates) (2026-12-03 08:22 UTC; collected 2026-12-03 08:50 UTC)
-- BBC - [Tech companies issue urgent call for advanced security over AI threat](https://bbc.co.uk/news/articles/cm9w9xrkqk5no?at_campaign=rss&at_medium=RSS) (2026-12-03 08:15 UTC; collected 2026-12-03 08:50 UTC)
-- The Guardian - [A silent crash is rocking the housing market. Next year, it will get much louder | Aditya Chakrabortty](https://theguardian.com/commentisfree/2026/dec/03/silent-crash-rocking-housing-market-next-year-louder) (2026-12-03 07:00 UTC; collected 2026-12-03 08:50 UTC)
-- BBC - [US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing](https://bbc.co.uk/news/articles/cw1l0r63np6qo?at_campaign=rss&at_medium=RSS) (2026-12-03 05:14 UTC; collected 2026-12-03 08:50 UTC)
-- CNBC - ['I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing](https://cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html) (2026-12-03 03:51 UTC; collected 2026-12-03 08:50 UTC)
-- NYT - [To Pay Off Debt, Trump Media Turns to Staunch Ally: Crypto Companies](https://nytimes.com/2026/12/02/business/trump-media-loans-coinbaise-blockchain.html) (2026-12-03 03:11 UTC; collected 2026-12-03 08:50 UTC)
-- The Guardian - [China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas](https://theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas) (2026-12-03 03:00 UTC; collected 2026-12-03 08:50 UTC)
-- CNBC - [Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms](https://cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html) (2026-12-03 02:44 UTC; collected 2026-12-03 08:50 UTC)
-- BBC - [Tech companies issue urgent call for advanced security over AI threat](https://bbc.co.uk/news/articles/cm9w9xrkqk5no?at_campaign=rss&at_medium=RSS) (2026-12-03 08:15 UTC; collected 2026-12-03 08:50 UTC)
-- The Guardian - [A silent crash is rocking the housing market. Next year, it will get much louder | Aditya Chakrabortty](https://theguardian.com/commentisfree/2026/dec/03/silent-crash-rocking-housing-market-next-year-louder) (2026-12-03 07:00 UTC; collected 2026-12-03 08:50 UTC)
-- BBC - [US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing](https://bbc.co.uk/news/articles/cw1l0r63np6qo?at_campaign=rss&at_medium=RSS) (2026-12-03 05:14 UTC; collected 2026-12-03 08:50 UTC)
+- The Guardian - [UK’s FTSE 100 share index hits record high; US economy sheds jobs in November – business live](https://theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates) (2026-12-04 15:23 UTC; collected 2026-12-04 15:45 UTC)
+- NYT - [Declining Payrolls and Falling Unemployment? Get Used to It.](https://nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html) (2026-12-04 15:13 UTC; collected 2026-12-04 15:45 UTC)
+- CNBC - [Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever](https://cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html) (2026-12-04 15:10 UTC; collected 2026-12-04 15:45 UTC)
+- NYT - [The Public Interrogation of Jensen Huang](https://nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html) (2026-12-04 15:08 UTC; collected 2026-12-04 15:45 UTC)
+- NYT - [Taiwan Chip Giant’s U.S. Factory In Spotlight Amid Global A.I. Contest](https://nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html) (2026-12-04 15:08 UTC; collected 2026-12-04 15:45 UTC)
+- BBC - [Surprise 6,000 fall in US jobs in November ahead of Fed rate decision](https://bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_campaign=rss&at_medium=RSS) (2026-12-04 14:59 UTC; collected 2026-12-04 15:45 UTC)
+- NYT - [Should You Buy Nvidia Shares? Other Stocks Offer a More Stable Return.](https://nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html) (2026-12-04 14:50 UTC; collected 2026-12-04 15:45 UTC)
+- CNBC - [The cyber industry’s 'open secret': AI attacks are overwhelming the firms meant to stop them](https://cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html) (2026-12-04 13:58 UTC; collected 2026-12-04 15:45 UTC)
+- The Guardian - [UK’s FTSE 100 share index hits record high; US economy sheds jobs in November – business live](https://theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates) (2026-12-04 15:23 UTC; collected 2026-12-04 15:45 UTC)
+- NYT - [The Public Interrogation of Jensen Huang](https://nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html) (2026-12-04 15:08 UTC; collected 2026-12-04 15:45 UTC)
 
 ---
 Headlines and links belong to their publishers; this report quotes only headlines and short extracts. Not investment advice.
