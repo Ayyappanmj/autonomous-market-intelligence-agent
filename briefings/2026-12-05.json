@@ -1,0 +1,460 @@
+{
+  "id": "4c3d3a68473d",
+  "generated_at": "2026-12-05T16:14:47.241359Z",
+  "period_start": "2026-12-04T16:14:47.241359Z",
+  "period_end": "2026-12-05T16:14:47.241359Z",
+  "topics": [
+    "ai",
+    "economy",
+    "markets",
+    "technology"
+  ],
+  "mode": "deterministic_fallback",
+  "mode_label": "Deterministic fallback (no LLM): extractive summaries and template text",
+  "executive_summary": "Between 2026-12-04 16:14 UTC and 2026-12-05 16:14 UTC, 60 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 2 positive, 38 neutral, 20 negative (mean score -0.14). The most recurring theme was \"nvidia\".",
+  "key_developments": [
+    {
+      "text": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-05T15:23:35Z"
+    },
+    {
+      "text": "\u2018Unified across the political spectrum\u2019: protesters march in London to demand AI regulation",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-05T15:20:27Z"
+    },
+    {
+      "text": "AI notetakers are spreading at work. The legal risks are growing",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-05T14:00:01Z"
+    },
+    {
+      "text": "Nvidia CEO Huang told House lawmakers he couldn\u2019t recall key details about Megaspeed, closed-hearing transcripts show",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-05T13:52:30Z"
+    },
+    {
+      "text": "Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-05T13:49:59Z"
+    },
+    {
+      "text": "MI6 chief warns of \u2018catastrophic risks\u2019 of AI and Russian use of cognitive warfare",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-05T13:49:14Z"
+    },
+    {
+      "text": "Nvidia C.E.O. Said He Met With Alice Huang After Trump\u2019s May Visit to China",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-05T13:08:28Z"
+    },
+    {
+      "text": "M.L.B. Is in Another Painful Lockout. This Time Wall Street Is a Player.",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May influence investor sentiment; this briefing makes no price or return predictions.",
+      "published_at": "2026-12-05T13:00:07Z"
+    }
+  ],
+  "emerging_themes": [
+    {
+      "name": "nvidia",
+      "article_count": 21,
+      "publishers": [
+        "Ars Technica",
+        "BBC",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+        "https://nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
+        "https://theguardian.com/us-news/2026/dec/05/jensen-huang-trump-men-consequences",
+        "https://nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html",
+        "https://bbc.co.uk/news/articles/cm4gn0k3yl1do?at_campaign=rss&at_medium=RSS"
+      ],
+      "avg_sentiment": -0.073,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "jensen huang",
+      "article_count": 13,
+      "publishers": [
+        "Ars Technica",
+        "BBC",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
+        "https://cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
+        "https://theguardian.com/us-news/2026/dec/05/jensen-huang-trump-men-consequences",
+        "https://nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html",
+        "https://bbc.co.uk/news/articles/cm4gn0k3yl1do?at_campaign=rss&at_medium=RSS"
+      ],
+      "avg_sentiment": -0.019,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "artificial intelligence",
+      "article_count": 9,
+      "publishers": [
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+        "https://theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+        "https://nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
+        "https://theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+        "https://theguardian.com/us-news/2026/dec/05/jensen-huang-trump-men-consequences"
+      ],
+      "avg_sentiment": -0.276,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "tech",
+      "article_count": 8,
+      "publishers": [
+        "Ars Technica",
+        "BBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://bbc.co.uk/iplayer/episode/m0035ckw?at_campaign=rss&at_medium=RSS",
+        "https://bbc.co.uk/news/articles/cqgm340l8x41o?at_campaign=rss&at_medium=RSS",
+        "https://nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html",
+        "https://bbc.co.uk/news/articles/cq4gnw481y3mo?at_campaign=rss&at_medium=RSS",
+        "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge"
+      ],
+      "avg_sentiment": -0.161,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "chinese",
+      "article_count": 7,
+      "publishers": [
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
+        "https://theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
+        "https://nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
+        "https://theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released",
+        "https://cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html"
+      ],
+      "avg_sentiment": -0.064,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "company",
+      "article_count": 7,
+      "publishers": [
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released",
+        "https://nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html",
+        "https://nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html",
+        "https://theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
+        "https://nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html"
+      ],
+      "avg_sentiment": -0.12,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    }
+  ],
+  "sentiment": {
+    "engine": "lexicon-baseline-v1 (rule-based, VADER-inspired)",
+    "positive": 2,
+    "neutral": 38,
+    "negative": 20,
+    "mean_score": -0.14,
+    "disclaimer": "Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations."
+  },
+  "risks": [
+    "CNBC reported a negative-toned story: Bitcoin trades below $41,000, cut in half in one month from AI encryption fears (https://cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html)",
+    "CNBC reported a negative-toned story: Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption (https://cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html)",
+    "The Guardian reported a negative-toned story: \u2018It\u2019s just an empty tax\u2019: small retailers reel from Trump tariffs as holiday season heats up (https://theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs)"
+  ],
+  "uncertainties": [
+    "Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.",
+    "Themes reflect recurring terms in this retrieval window only, not full market coverage."
+  ],
+  "sources": [
+    {
+      "id": "b9207054bcd4b392",
+      "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+      "summary": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
+      "published_at": "2026-12-05T15:23:35Z",
+      "collected_at": "2026-12-05T16:14:47.241359Z",
+      "feed_name": "CNBC / Technology",
+      "topics": [
+        "ai",
+        "markets"
+      ],
+      "sentiment_score": -0.8176,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "d08cd67e4946001a",
+      "title": "\u2018Unified across the political spectrum\u2019: protesters march in London to demand AI regulation",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+      "summary": "Campaign group Pull the Plug calls for \u2018people-led\u2019 legislation as others seek moratorium on new datacentres A rave in London or a packed-out working men\u2019s club in Manchester may seem like an unusual setting to strategise around the existential threat of artificial intelligence, but for thousands of people across the country, unassuming local gatherings are where disparate groups are coming together to pressure the government to act on AI. Rather than darts or raffles, pubs and community centres",
+      "published_at": "2026-12-05T15:20:27Z",
+      "collected_at": "2026-12-05T16:14:47.241359Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "04816ca28502ef7e",
+      "title": "AI notetakers are spreading at work. The legal risks are growing",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html",
+      "summary": "AI from Otter, Zoom and Granola make it easy to record and transcribe work meetings. Consent, privacy, biometric and employment-law risk may be underestimated.",
+      "published_at": "2026-12-05T14:00:01Z",
+      "collected_at": "2026-12-05T16:14:47.241359Z",
+      "feed_name": "CNBC / Technology",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": -0.1531,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "04de57169571bcfc",
+      "title": "Nvidia CEO Huang told House lawmakers he couldn\u2019t recall key details about Megaspeed, closed-hearing transcripts show",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+      "summary": "During his testimony, Huang told House lawmakers \"I do not recall\" nearly 140 times, and \"I don't know,\" more than 120 times, according to the transcript.",
+      "published_at": "2026-12-05T13:52:30Z",
+      "collected_at": "2026-12-05T16:14:47.241359Z",
+      "feed_name": "CNBC / Technology",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "48f6de469116e758",
+      "title": "Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
+      "summary": "The orders are a windfall for sellers, but some suspect their books are being used to train artificial intelligence models they see as a threat to their livelihoods.",
+      "published_at": "2026-12-05T13:49:59Z",
+      "collected_at": "2026-12-05T16:14:47.241359Z",
+      "feed_name": "NYT / Technology",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "98d56398deaddeda",
+      "title": "MI6 chief warns of \u2018catastrophic risks\u2019 of AI and Russian use of cognitive warfare",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+      "summary": "Blaise Metreweli says use of artificial intelligence is bringing frontline \u2018ever closer to home\u2019 and calls for humans to retain agency Why has MI6 chief issued warnings about Russian AI cyber-attacks? The head of Britain\u2019s foreign intelligence agency has warned of the \u201cpotentially catastrophic risks\u201d of AI, including greater Russian use of cognitive warfare. Blaise Metreweli said war was \u201cspreading into new dimensions\u201d, including \u201cinto space and below ground\u201d. She added: \u201cThe frontline has edged",
+      "published_at": "2026-12-05T13:49:14Z",
+      "collected_at": "2026-12-05T16:14:47.241359Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": -0.6808,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "eec2cce3ae97b0d6",
+      "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump\u2019s May Visit to China",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
+      "summary": "In a closed-door session, Jensen Huang also told House members that he met with a woman linked to Chinese intelligence after he joined President Trump on a trip to China in May.",
+      "published_at": "2026-12-05T13:08:28Z",
+      "collected_at": "2026-12-05T16:14:47.241359Z",
+      "feed_name": "NYT / Technology",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "d7985e9f1c602b47",
+      "title": "M.L.B. Is in Another Painful Lockout. This Time Wall Street Is a Player.",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html",
+      "summary": "Team owners have different incentives.",
+      "published_at": "2026-12-05T13:00:07Z",
+      "collected_at": "2026-12-05T16:14:47.241359Z",
+      "feed_name": "NYT / Business",
+      "topics": [
+        "markets"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    }
+  ],
+  "validation": {
+    "passed": true,
+    "checks": [
+      {
+        "claim": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"
+        ]
+      },
+      {
+        "claim": "\u2018Unified across the political spectrum\u2019: protesters march in London to demand AI regulation",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation"
+        ]
+      },
+      {
+        "claim": "AI notetakers are spreading at work. The legal risks are growing",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html"
+        ]
+      },
+      {
+        "claim": "Nvidia CEO Huang told House lawmakers he couldn\u2019t recall key details about Megaspeed, closed-hearing transcripts show",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html"
+        ]
+      },
+      {
+        "claim": "Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html"
+        ]
+      },
+      {
+        "claim": "MI6 chief warns of \u2018catastrophic risks\u2019 of AI and Russian use of cognitive warfare",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning"
+        ]
+      },
+      {
+        "claim": "Nvidia C.E.O. Said He Met With Alice Huang After Trump\u2019s May Visit to China",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html"
+        ]
+      },
+      {
+        "claim": "M.L.B. Is in Another Painful Lockout. This Time Wall Street Is a Player.",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html"
+        ]
+      }
+    ],
+    "flags": [],
+    "revisions": 0,
+    "unsupported_removed": 0
+  },
+  "markdown": "# Market Intelligence Briefing - 2026-12-05\n\n**Reporting period:** 2026-12-04 16:14 UTC to 2026-12-05 16:14 UTC  \n**Topics:** ai, economy, markets, technology  \n**Generation mode:** Deterministic fallback (no LLM): extractive summaries and template text\n\n## Executive summary\n\nBetween 2026-12-04 16:14 UTC and 2026-12-05 16:14 UTC, 60 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 2 positive, 38 neutral, 20 negative (mean score -0.14). The most recurring theme was \"nvidia\".\n\n## Key developments\n\n1. **Bitcoin trades below $41,000, cut in half in one month from AI encryption fears** - _CNBC; 2026-12-05 15:23 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html)\n2. **\u2018Unified across the political spectrum\u2019: protesters march in London to demand AI regulation** - _The Guardian; 2026-12-05 15:20 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation)\n3. **AI notetakers are spreading at work. The legal risks are growing** - _CNBC; 2026-12-05 14:00 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html)\n4. **Nvidia CEO Huang told House lawmakers he couldn\u2019t recall key details about Megaspeed, closed-hearing transcripts show** - _CNBC; 2026-12-05 13:52 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html)\n5. **Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training** - _NYT; 2026-12-05 13:49 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html)\n6. **MI6 chief warns of \u2018catastrophic risks\u2019 of AI and Russian use of cognitive warfare** - _The Guardian; 2026-12-05 13:49 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning)\n7. **Nvidia C.E.O. Said He Met With Alice Huang After Trump\u2019s May Visit to China** - _NYT; 2026-12-05 13:08 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html)\n8. **M.L.B. Is in Another Painful Lockout. This Time Wall Street Is a Player.** - _NYT; 2026-12-05 13:00 UTC; single-source, attributed_  \n   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  \n   Sources: [1](https://nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html)\n\n## Emerging themes\n\n- **nvidia** - 21 articles, 5 publisher(s), avg sentiment -0.07\n- **jensen huang** - 13 articles, 5 publisher(s), avg sentiment -0.02\n- **artificial intelligence** - 9 articles, 3 publisher(s), avg sentiment -0.28\n- **tech** - 8 articles, 4 publisher(s), avg sentiment -0.16\n- **chinese** - 7 articles, 3 publisher(s), avg sentiment -0.06\n- **company** - 7 articles, 3 publisher(s), avg sentiment -0.12\n\n## Sentiment overview\n\nEngine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 2 / Neutral 38 / Negative 20; mean -0.14.\n\n_Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations._\n\n## Risks\n\n- CNBC reported a negative-toned story: Bitcoin trades below $41,000, cut in half in one month from AI encryption fears (https://cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html)\n- CNBC reported a negative-toned story: Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption (https://cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html)\n- The Guardian reported a negative-toned story: \u2018It\u2019s just an empty tax\u2019: small retailers reel from Trump tariffs as holiday season heats up (https://theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs)\n\n## Uncertainties\n\n- Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.\n- Themes reflect recurring terms in this retrieval window only, not full market coverage.\n\n## Verification summary\n\nPassed: True; revisions: 0; unsupported claims removed: 0.\n\n## Source references\n\n- CNBC - [Bitcoin trades below $41,000, cut in half in one month from AI encryption fears](https://cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html) (2026-12-05 15:23 UTC; collected 2026-12-05 16:14 UTC)\n- The Guardian - [\u2018Unified across the political spectrum\u2019: protesters march in London to demand AI regulation](https://theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation) (2026-12-05 15:20 UTC; collected 2026-12-05 16:14 UTC)\n- CNBC - [AI notetakers are spreading at work. The legal risks are growing](https://cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html) (2026-12-05 14:00 UTC; collected 2026-12-05 16:14 UTC)\n- CNBC - [Nvidia CEO Huang told House lawmakers he couldn\u2019t recall key details about Megaspeed, closed-hearing transcripts show](https://cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html) (2026-12-05 13:52 UTC; collected 2026-12-05 16:14 UTC)\n- NYT - [Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training](https://nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html) (2026-12-05 13:49 UTC; collected 2026-12-05 16:14 UTC)\n- The Guardian - [MI6 chief warns of \u2018catastrophic risks\u2019 of AI and Russian use of cognitive warfare](https://theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning) (2026-12-05 13:49 UTC; collected 2026-12-05 16:14 UTC)\n- NYT - [Nvidia C.E.O. Said He Met With Alice Huang After Trump\u2019s May Visit to China](https://nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html) (2026-12-05 13:08 UTC; collected 2026-12-05 16:14 UTC)\n- NYT - [M.L.B. Is in Another Painful Lockout. This Time Wall Street Is a Player.](https://nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html) (2026-12-05 13:00 UTC; collected 2026-12-05 16:14 UTC)\n\n---\nHeadlines and links belong to their publishers; this report quotes only headlines and short extracts. Not investment advice.",
+  "email_draft": "Subject: Daily Market Intelligence Briefing - 2026-12-05\n\n[DRAFT - NOT SENT. Review before sending.]\n\nHello,\n\nBetween 2026-12-04 16:14 UTC and 2026-12-05 16:14 UTC, 60 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 2 positive, 38 neutral, 20 negative (mean score -0.14). The most recurring theme was \"nvidia\".\n\nKey developments:\n- Bitcoin trades below $41,000, cut in half in one month from AI encryption fears (CNBC) https://cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html\n- \u2018Unified across the political spectrum\u2019: protesters march in London to demand AI regulation (The Guardian) https://theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation\n- AI notetakers are spreading at work. The legal risks are growing (CNBC) https://cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html\n- Nvidia CEO Huang told House lawmakers he couldn\u2019t recall key details about Megaspeed, closed-hearing transcripts show (CNBC) https://cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html\n- Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training (NYT) https://nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html\n\nSentiment signals are analytical, not forecasts. Mode: Deterministic fallback (no LLM): extractive summaries and template text.\n\nRegards",
+  "is_sample": false
+}
