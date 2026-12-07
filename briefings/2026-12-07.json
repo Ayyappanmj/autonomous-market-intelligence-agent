@@ -1,0 +1,479 @@
+{
+  "id": "f334c24e07cd",
+  "generated_at": "2026-12-07T20:39:16.748222Z",
+  "period_start": "2026-12-06T20:39:16.748222Z",
+  "period_end": "2026-12-07T20:39:16.748222Z",
+  "topics": [
+    "ai",
+    "economy",
+    "markets",
+    "technology"
+  ],
+  "mode": "deterministic_fallback",
+  "mode_label": "Deterministic fallback (no LLM): extractive summaries and template text",
+  "executive_summary": "Between 2026-12-06 20:39 UTC and 2026-12-07 20:39 UTC, 29 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 2 positive, 15 neutral, 12 negative (mean score -0.22). The most recurring theme was \"nvidia\".",
+  "key_developments": [
+    {
+      "text": "Micron has become a battleground stock. Here's what's dividing bulls and bears",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/investingclub/2026/12/07/micron-has-become-a-battleground-stock-whats-dividing-bulls-and-bears.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-07T20:05:24Z"
+    },
+    {
+      "text": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-07T19:41:33Z"
+    },
+    {
+      "text": "AMD is under scrutiny over China, but analysts say it\u2019s not another Nvidia",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-07T19:34:51Z"
+    },
+    {
+      "text": "The Public Interrogation of Jensen Huang",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-07T18:44:32Z"
+    },
+    {
+      "text": "Elon Musk\u2019s Tesla and SpaceX end merger talks",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
+      "published_at": "2026-12-07T18:08:42Z"
+    },
+    {
+      "text": "How China Exploited a Loophole to Access Nvidia Chips and American Money",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-07T18:07:03Z"
+    },
+    {
+      "text": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing"
+      ],
+      "publishers": [
+        "Ars Technica"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-07T17:52:54Z"
+    },
+    {
+      "text": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_campaign=rss&at_medium=RSS"
+      ],
+      "publishers": [
+        "BBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-07T17:49:22Z"
+    }
+  ],
+  "emerging_themes": [
+    {
+      "name": "nvidia",
+      "article_count": 8,
+      "publishers": [
+        "BBC",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
+        "https://cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
+        "https://nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
+        "https://nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
+        "https://bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_campaign=rss&at_medium=RSS"
+      ],
+      "avg_sentiment": -0.198,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "jensen huang",
+      "article_count": 4,
+      "publishers": [
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
+        "https://nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
+        "https://nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
+        "https://theguardian.com/business/live/2026/dec/07/uk-housing-market-subdued-prices-rise-lloyds-stock-markets-ftse-pound-latest-news-updates"
+      ],
+      "avg_sentiment": -0.189,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "shares",
+      "article_count": 6,
+      "publishers": [
+        "BBC",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_campaign=rss&at_medium=RSS",
+        "https://nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
+        "https://theguardian.com/business/live/2026/dec/07/uk-housing-market-subdued-prices-rise-lloyds-stock-markets-ftse-pound-latest-news-updates",
+        "https://theguardian.com/business/2026/dec/07/uk-treasury-scrap-paper-shares-investors-certificates-markets",
+        "https://cnbc.com/2026/12/07/spacex-shares-trump-accounts.html"
+      ],
+      "avg_sentiment": -0.133,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "continue reading",
+      "article_count": 3,
+      "publishers": [
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+        "https://theguardian.com/business/2026/dec/07/uk-treasury-scrap-paper-shares-investors-certificates-markets",
+        "https://theguardian.com/business/2026/dec/07/biggest-uk-employers-jobs-market-slowdown-concerns-economy"
+      ],
+      "avg_sentiment": -0.323,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "financial",
+      "article_count": 4,
+      "publishers": [
+        "BBC",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_campaign=rss&at_medium=RSS",
+        "https://theguardian.com/business/2026/dec/07/uk-treasury-scrap-paper-shares-investors-certificates-markets",
+        "https://bbc.co.uk/news/articles/cm7025epy6n3o?at_campaign=rss&at_medium=RSS",
+        "https://theguardian.com/business/2026/dec/07/gen-z-dating-economy-inflation"
+      ],
+      "avg_sentiment": -0.238,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "biggest",
+      "article_count": 4,
+      "publishers": [
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+        "https://nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html",
+        "https://theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report",
+        "https://theguardian.com/business/2026/dec/07/biggest-uk-employers-jobs-market-slowdown-concerns-economy"
+      ],
+      "avg_sentiment": -0.103,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    }
+  ],
+  "sentiment": {
+    "engine": "lexicon-baseline-v1 (rule-based, VADER-inspired)",
+    "positive": 2,
+    "neutral": 15,
+    "negative": 12,
+    "mean_score": -0.216,
+    "disclaimer": "Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations."
+  },
+  "risks": [
+    "The Guardian reported a negative-toned story: Biggest UK employers warn of jobs market slowdown amid concerns over economy (https://theguardian.com/business/2026/dec/07/biggest-uk-employers-jobs-market-slowdown-concerns-economy)",
+    "The Guardian reported a negative-toned story: Gloom deepens in German car industry as orders slump (https://theguardian.com/business/2026/dec/07/german-car-industry-orders-slump-mercedes-35-hour-week)",
+    "The Guardian reported a negative-toned story: AI is raising concerns over digital security: tell us how you are responding (https://theguardian.com/technology/2026/dec/07/ai-is-raising-concerns-over-digital-security-tell-us-how-you-are-responding)"
+  ],
+  "uncertainties": [
+    "Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.",
+    "Themes reflect recurring terms in this retrieval window only, not full market coverage."
+  ],
+  "sources": [
+    {
+      "id": "3329611e3472fedb",
+      "title": "Micron has become a battleground stock. Here's what's dividing bulls and bears",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/investingclub/2026/12/07/micron-has-become-a-battleground-stock-whats-dividing-bulls-and-bears.html",
+      "summary": "Opposing analyst notes on Micron underscore Wall Street's deep divide over the staying power of the AI-fueled memory boom.",
+      "published_at": "2026-12-07T20:05:24Z",
+      "collected_at": "2026-12-07T20:39:16.748222Z",
+      "feed_name": "CNBC / Technology",
+      "topics": [
+        "ai",
+        "markets"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "d93c069cbf68eeb0",
+      "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
+      "summary": "The Trump administration's handling of export controls is a growing concern for Congress as it widens its investigations into Nvidia and Huang.",
+      "published_at": "2026-12-07T19:41:33Z",
+      "collected_at": "2026-12-07T20:39:16.748222Z",
+      "feed_name": "CNBC / Technology",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": -0.296,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "81de44e30c1e37f1",
+      "title": "AMD is under scrutiny over China, but analysts say it\u2019s not another Nvidia",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
+      "summary": "AMD faces questions over revenue from China, as Nvidia CEO Jensen Huang's testimony shines light on the complicated chip supply chain.",
+      "published_at": "2026-12-07T19:34:51Z",
+      "collected_at": "2026-12-07T20:39:16.748222Z",
+      "feed_name": "CNBC / Technology",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "fbf2623795c665e3",
+      "title": "The Public Interrogation of Jensen Huang",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
+      "summary": "Huang, the reinstated chief executive of Nvidia, faced about three hours of fierce questioning. Here\u2019s what happened.",
+      "published_at": "2026-12-07T18:44:32Z",
+      "collected_at": "2026-12-07T20:39:16.748222Z",
+      "feed_name": "NYT / Technology",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "bc4c28c632d9f928",
+      "title": "Elon Musk\u2019s Tesla and SpaceX end merger talks",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+      "summary": "Carmaker reveals valuation was a sticking point as it says tech companies were \u2018unable to reach agreement\u2019 The billionaire Elon Musk\u2019s Tesla and SpaceX ventures have abruptly abandoned talks about a mooted mega merger that would have created one of the world\u2019s biggest companies. In a filing to the US stock exchange on Monday, Tesla said both companies had been \u201cunable to reach agreement\u201d on the terms of a combination, which Musk had supported. Continue reading...",
+      "published_at": "2026-12-07T18:08:42Z",
+      "collected_at": "2026-12-07T20:39:16.748222Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "technology",
+        "markets"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "ed0f8c11cf2f6701",
+      "title": "How China Exploited a Loophole to Access Nvidia Chips and American Money",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
+      "summary": "Dozens of data center projects in Southeast Asia have deep ties to China, including many backed by billions in American investment, a Times analysis found.",
+      "published_at": "2026-12-07T18:07:03Z",
+      "collected_at": "2026-12-07T20:39:16.748222Z",
+      "feed_name": "NYT / Technology",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": 0.2263,
+      "sentiment_label": "positive",
+      "suspicious": false
+    },
+    {
+      "id": "1a185777888c2b3a",
+      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+      "publisher": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing",
+      "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
+      "published_at": "2026-12-07T17:52:54Z",
+      "collected_at": "2026-12-07T20:39:16.748222Z",
+      "feed_name": "Ars Technica / Main",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "e69ce0f7284c8dd4",
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "publisher": "BBC",
+      "url": "https://bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_campaign=rss&at_medium=RSS",
+      "summary": "The chipmaker said those weaknesses related to Huang's affair and other policy violations.",
+      "published_at": "2026-12-07T17:49:22Z",
+      "collected_at": "2026-12-07T20:39:16.748222Z",
+      "feed_name": "BBC / Business",
+      "topics": [
+        "ai",
+        "markets"
+      ],
+      "sentiment_score": -0.34,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "bc4c28c632d9f928",
+      "title": "Elon Musk\u2019s Tesla and SpaceX end merger talks",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+      "summary": "Carmaker reveals valuation was a sticking point as it says tech companies were \u2018unable to reach agreement\u2019 The billionaire Elon Musk\u2019s Tesla and SpaceX ventures have abruptly abandoned talks about a mooted mega merger that would have created one of the world\u2019s biggest companies. In a filing to the US stock exchange on Monday, Tesla said both companies had been \u201cunable to reach agreement\u201d on the terms of a combination, which Musk had supported. Continue reading...",
+      "published_at": "2026-12-07T18:08:42Z",
+      "collected_at": "2026-12-07T20:39:16.748222Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    },
+    {
+      "id": "e69ce0f7284c8dd4",
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "publisher": "BBC",
+      "url": "https://bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_campaign=rss&at_medium=RSS",
+      "summary": "The chipmaker said those weaknesses related to Huang's affair and other policy violations.",
+      "published_at": "2026-12-07T17:49:22Z",
+      "collected_at": "2026-12-07T20:39:16.748222Z",
+      "feed_name": "BBC / Technology",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    }
+  ],
+  "validation": {
+    "passed": true,
+    "checks": [
+      {
+        "claim": "Micron has become a battleground stock. Here's what's dividing bulls and bears",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://cnbc.com/investingclub/2026/12/07/micron-has-become-a-battleground-stock-whats-dividing-bulls-and-bears.html"
+        ]
+      },
+      {
+        "claim": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html"
+        ]
+      },
+      {
+        "claim": "AMD is under scrutiny over China, but analysts say it\u2019s not another Nvidia",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html"
+        ]
+      },
+      {
+        "claim": "The Public Interrogation of Jensen Huang",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html"
+        ]
+      },
+      {
+        "claim": "Elon Musk\u2019s Tesla and SpaceX end merger talks",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks"
+        ]
+      },
+      {
+        "claim": "How China Exploited a Loophole to Access Nvidia Chips and American Money",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html"
+        ]
+      },
+      {
+        "claim": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing"
+        ]
+      },
+      {
+        "claim": "Nvidia shares fall further as Huang's affair delays financial filing",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_campaign=rss&at_medium=RSS"
+        ]
+      }
+    ],
+    "flags": [],
+    "revisions": 0,
+    "unsupported_removed": 0
+  },
+  "markdown": "# Market Intelligence Briefing - 2026-12-07\n\n**Reporting period:** 2026-12-06 20:39 UTC to 2026-12-07 20:39 UTC  \n**Topics:** ai, economy, markets, technology  \n**Generation mode:** Deterministic fallback (no LLM): extractive summaries and template text\n\n## Executive summary\n\nBetween 2026-12-06 20:39 UTC and 2026-12-07 20:39 UTC, 29 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 2 positive, 15 neutral, 12 negative (mean score -0.22). The most recurring theme was \"nvidia\".\n\n## Key developments\n\n1. **Micron has become a battleground stock. Here's what's dividing bulls and bears** - _CNBC; 2026-12-07 20:05 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://cnbc.com/investingclub/2026/12/07/micron-has-become-a-battleground-stock-whats-dividing-bulls-and-bears.html)\n2. **Vance says Jensen Huang hearing shows Congress should strengthen export controls** - _CNBC; 2026-12-07 19:41 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html)\n3. **AMD is under scrutiny over China, but analysts say it\u2019s not another Nvidia** - _CNBC; 2026-12-07 19:34 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html)\n4. **The Public Interrogation of Jensen Huang** - _NYT; 2026-12-07 18:44 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html)\n5. **Elon Musk\u2019s Tesla and SpaceX end merger talks** - _The Guardian; 2026-12-07 18:08 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks)\n6. **How China Exploited a Loophole to Access Nvidia Chips and American Money** - _NYT; 2026-12-07 18:07 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html)\n7. **Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious** - _Ars Technica; 2026-12-07 17:52 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing)\n8. **Nvidia shares fall further as Huang's affair delays financial filing** - _BBC; 2026-12-07 17:49 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_campaign=rss&at_medium=RSS)\n\n## Emerging themes\n\n- **nvidia** - 8 articles, 4 publisher(s), avg sentiment -0.20\n- **jensen huang** - 4 articles, 3 publisher(s), avg sentiment -0.19\n- **shares** - 6 articles, 4 publisher(s), avg sentiment -0.13\n- **continue reading** - 3 articles, 1 publisher(s), avg sentiment -0.32\n- **financial** - 4 articles, 2 publisher(s), avg sentiment -0.24\n- **biggest** - 4 articles, 2 publisher(s), avg sentiment -0.10\n\n## Sentiment overview\n\nEngine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 2 / Neutral 15 / Negative 12; mean -0.22.\n\n_Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations._\n\n## Risks\n\n- The Guardian reported a negative-toned story: Biggest UK employers warn of jobs market slowdown amid concerns over economy (https://theguardian.com/business/2026/dec/07/biggest-uk-employers-jobs-market-slowdown-concerns-economy)\n- The Guardian reported a negative-toned story: Gloom deepens in German car industry as orders slump (https://theguardian.com/business/2026/dec/07/german-car-industry-orders-slump-mercedes-35-hour-week)\n- The Guardian reported a negative-toned story: AI is raising concerns over digital security: tell us how you are responding (https://theguardian.com/technology/2026/dec/07/ai-is-raising-concerns-over-digital-security-tell-us-how-you-are-responding)\n\n## Uncertainties\n\n- Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.\n- Themes reflect recurring terms in this retrieval window only, not full market coverage.\n\n## Verification summary\n\nPassed: True; revisions: 0; unsupported claims removed: 0.\n\n## Source references\n\n- CNBC - [Micron has become a battleground stock. Here's what's dividing bulls and bears](https://cnbc.com/investingclub/2026/12/07/micron-has-become-a-battleground-stock-whats-dividing-bulls-and-bears.html) (2026-12-07 20:05 UTC; collected 2026-12-07 20:39 UTC)\n- CNBC - [Vance says Jensen Huang hearing shows Congress should strengthen export controls](https://cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html) (2026-12-07 19:41 UTC; collected 2026-12-07 20:39 UTC)\n- CNBC - [AMD is under scrutiny over China, but analysts say it\u2019s not another Nvidia](https://cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html) (2026-12-07 19:34 UTC; collected 2026-12-07 20:39 UTC)\n- NYT - [The Public Interrogation of Jensen Huang](https://nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html) (2026-12-07 18:44 UTC; collected 2026-12-07 20:39 UTC)\n- The Guardian - [Elon Musk\u2019s Tesla and SpaceX end merger talks](https://theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks) (2026-12-07 18:08 UTC; collected 2026-12-07 20:39 UTC)\n- NYT - [How China Exploited a Loophole to Access Nvidia Chips and American Money](https://nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html) (2026-12-07 18:07 UTC; collected 2026-12-07 20:39 UTC)\n- Ars Technica - [Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious](https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing) (2026-12-07 17:52 UTC; collected 2026-12-07 20:39 UTC)\n- BBC - [Nvidia shares fall further as Huang's affair delays financial filing](https://bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_campaign=rss&at_medium=RSS) (2026-12-07 17:49 UTC; collected 2026-12-07 20:39 UTC)\n- The Guardian - [Elon Musk\u2019s Tesla and SpaceX end merger talks](https://theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks) (2026-12-07 18:08 UTC; collected 2026-12-07 20:39 UTC)\n- BBC - [Nvidia shares fall further as Huang's affair delays financial filing](https://bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_campaign=rss&at_medium=RSS) (2026-12-07 17:49 UTC; collected 2026-12-07 20:39 UTC)\n\n---\nHeadlines and links belong to their publishers; this report quotes only headlines and short extracts. Not investment advice.",
+  "email_draft": "Subject: Daily Market Intelligence Briefing - 2026-12-07\n\n[DRAFT - NOT SENT. Review before sending.]\n\nHello,\n\nBetween 2026-12-06 20:39 UTC and 2026-12-07 20:39 UTC, 29 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 2 positive, 15 neutral, 12 negative (mean score -0.22). The most recurring theme was \"nvidia\".\n\nKey developments:\n- Micron has become a battleground stock. Here's what's dividing bulls and bears (CNBC) https://cnbc.com/investingclub/2026/12/07/micron-has-become-a-battleground-stock-whats-dividing-bulls-and-bears.html\n- Vance says Jensen Huang hearing shows Congress should strengthen export controls (CNBC) https://cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html\n- AMD is under scrutiny over China, but analysts say it\u2019s not another Nvidia (CNBC) https://cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html\n- The Public Interrogation of Jensen Huang (NYT) https://nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html\n- Elon Musk\u2019s Tesla and SpaceX end merger talks (The Guardian) https://theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks\n\nSentiment signals are analytical, not forecasts. Mode: Deterministic fallback (no LLM): extractive summaries and template text.\n\nRegards",
+  "is_sample": false
+}
