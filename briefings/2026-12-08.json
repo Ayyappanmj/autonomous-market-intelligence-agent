@@ -1,0 +1,477 @@
+{
+  "id": "5fbf0859c51b",
+  "generated_at": "2026-12-08T19:24:44.097925Z",
+  "period_start": "2026-12-07T19:24:44.097925Z",
+  "period_end": "2026-12-08T19:24:44.097925Z",
+  "topics": [
+    "ai",
+    "economy",
+    "markets",
+    "technology"
+  ],
+  "mode": "deterministic_fallback",
+  "mode_label": "Deterministic fallback (no LLM): extractive summaries and template text",
+  "executive_summary": "Between 2026-12-07 19:24 UTC and 2026-12-08 19:24 UTC, 59 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 6 positive, 33 neutral, 20 negative (mean score -0.11). The most recurring theme was \"nvidia\".",
+  "key_developments": [
+    {
+      "text": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-08T19:15:10Z"
+    },
+    {
+      "text": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://bbc.co.uk/news/articles/cm3wg2131z7yo?at_campaign=rss&at_medium=RSS"
+      ],
+      "publishers": [
+        "BBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-08T18:58:15Z"
+    },
+    {
+      "text": "Anthropic restricts Claude AI models from being used to break cryptography",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-08T18:46:38Z"
+    },
+    {
+      "text": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-08T18:44:42Z"
+    },
+    {
+      "text": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-08T18:22:05Z"
+    },
+    {
+      "text": "Labour should be bolder than the Tories with stamp duty on shares \u2013 just abolish it | Nils Pratley",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/business/nils-pratley-on-finance/2026/dec/08/labour-should-be-bolder-than-the-tories-over-stamp-duty-on-shares-just-abolish-it"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May influence investor sentiment; this briefing makes no price or return predictions.",
+      "published_at": "2026-12-08T18:20:37Z"
+    },
+    {
+      "text": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says"
+      ],
+      "publishers": [
+        "Ars Technica"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-08T17:53:05Z"
+    },
+    {
+      "text": "World on borrowed time with AI safety, Microsoft warns",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://bbc.co.uk/news/articles/c5vg2zxnz743o?at_campaign=rss&at_medium=RSS"
+      ],
+      "publishers": [
+        "BBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-08T17:47:05Z"
+    }
+  ],
+  "emerging_themes": [
+    {
+      "name": "nvidia",
+      "article_count": 18,
+      "publishers": [
+        "BBC",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+        "https://bbc.co.uk/news/articles/cm3wg2131z7yo?at_campaign=rss&at_medium=RSS",
+        "https://cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+        "https://theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+        "https://nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html"
+      ],
+      "avg_sentiment": -0.097,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "china",
+      "article_count": 12,
+      "publishers": [
+        "BBC",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+        "https://bbc.co.uk/news/articles/cm3wg2131z7yo?at_campaign=rss&at_medium=RSS",
+        "https://cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+        "https://theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+        "https://nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html"
+      ],
+      "avg_sentiment": -0.004,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "company",
+      "article_count": 9,
+      "publishers": [
+        "BBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+        "https://nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
+        "https://nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html",
+        "https://theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+        "https://theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith"
+      ],
+      "avg_sentiment": -0.056,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "intelligence",
+      "article_count": 8,
+      "publishers": [
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+        "https://cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+        "https://nytimes.com/video/technology/100000011230977/ai-cameras-farming.html",
+        "https://theguardian.com/technology/2026/dec/08/nvidia-board-investor-lawsuit-jensen-huang",
+        "https://theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement"
+      ],
+      "avg_sentiment": -0.247,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "people",
+      "article_count": 7,
+      "publishers": [
+        "BBC",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+        "https://cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+        "https://nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
+        "https://theguardian.com/technology/2026/dec/08/ai-chatgpt-relationships-break-up-advice",
+        "https://bbc.co.uk/news/articles/ckn90q9y3geyo?at_campaign=rss&at_medium=RSS"
+      ],
+      "avg_sentiment": 0.032,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "tech",
+      "article_count": 7,
+      "publishers": [
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+        "https://theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
+        "https://theguardian.com/technology/2026/dec/08/nvidia-board-investor-lawsuit-jensen-huang",
+        "https://theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
+        "https://cnbc.com/2026/12/08/nvidia-is-bouncing-but-analyst-says-shares-are-stuck-in-the-penalty-box.html"
+      ],
+      "avg_sentiment": -0.092,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    }
+  ],
+  "sentiment": {
+    "engine": "lexicon-baseline-v1 (rule-based, VADER-inspired)",
+    "positive": 6,
+    "neutral": 33,
+    "negative": 20,
+    "mean_score": -0.111,
+    "disclaimer": "Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations."
+  },
+  "risks": [
+    "The Guardian reported a negative-toned story: Nvidia investor sues board for damages caused by rehiring Jensen Huang (https://theguardian.com/technology/2026/dec/08/nvidia-board-investor-lawsuit-jensen-huang)",
+    "The Guardian reported a negative-toned story: Audi clashes with unions over plans to cut 12,500 jobs to compete with rivals (https://theguardian.com/business/2026/dec/08/audi-unions-carmaker-job-cuts-china-rivals)",
+    "The Guardian reported a negative-toned story: New York Times sues Elon Musk\u2019s AI company for copyright infringement (https://theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement)"
+  ],
+  "uncertainties": [
+    "Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.",
+    "Themes reflect recurring terms in this retrieval window only, not full market coverage."
+  ],
+  "sources": [
+    {
+      "id": "d6302f438b9cb1b2",
+      "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+      "summary": "An executive was accused of working on Megaspeed\u2019s behalf to divert Nvidia chips, in the first criminal charges since revelations of Nvidia\u2019s chief executive\u2019s affair with a suspected Chinese intelligence asset.",
+      "published_at": "2026-12-08T19:15:10Z",
+      "collected_at": "2026-12-08T19:24:44.097925Z",
+      "feed_name": "NYT / Business",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "3d2f67ff42d2ca49",
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "publisher": "BBC",
+      "url": "https://bbc.co.uk/news/articles/cm3wg2131z7yo?at_campaign=rss&at_medium=RSS",
+      "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+      "published_at": "2026-12-08T18:58:15Z",
+      "collected_at": "2026-12-08T19:24:44.097925Z",
+      "feed_name": "BBC / Business",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "824e7e6ad863aeaa",
+      "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+      "summary": "The AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet.",
+      "published_at": "2026-12-08T18:46:38Z",
+      "collected_at": "2026-12-08T19:24:44.097925Z",
+      "feed_name": "CNBC / Technology",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "300794cfaa8d2331",
+      "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+      "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
+      "published_at": "2026-12-08T18:44:42Z",
+      "collected_at": "2026-12-08T19:24:44.097925Z",
+      "feed_name": "CNBC / Technology",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "bab8033cec8e03be",
+      "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+      "summary": "DoJ charges three people of conspiring to illegally divert computer servers featuring Nvidia\u2019s technology to China The US Department of Justice announced charges on Tuesday against three people it accused of conspiring to illegally divert computer servers to China that featured Nvidia\u2019s technology. One of the men charged, a Chinese executive, was allegedly working on behalf of Megaspeed, the Singapore-based company caught up in the affair of the Nvidia CEO, Jensen Huang, with a suspected Chinese",
+      "published_at": "2026-12-08T18:22:05Z",
+      "collected_at": "2026-12-08T19:24:44.097925Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "18a10135668845d1",
+      "title": "Labour should be bolder than the Tories with stamp duty on shares \u2013 just abolish it | Nils Pratley",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/nils-pratley-on-finance/2026/dec/08/labour-should-be-bolder-than-the-tories-over-stamp-duty-on-shares-just-abolish-it",
+      "summary": "The 0.5% levy is bad for UK growth and investment \u2013 no wonder global stock markets shy away from following suit At last, a major political party is talking about the stupidity of charging UK savers a 0.5% levy on buying shares in most UK-listed companies. Stamp duty on shares \u2013 or, in full, stamp duty reserve tax (SDRT) \u2013 brought in about \u00a33bn for the Treasury last year but one could argue it caused as much damage to the UK\u2019s competitiveness in the process. There are multiple problems with SDRT,",
+      "published_at": "2026-12-08T18:20:37Z",
+      "collected_at": "2026-12-08T19:24:44.097925Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "markets",
+        "economy"
+      ],
+      "sentiment_score": 0.5423,
+      "sentiment_label": "positive",
+      "suspicious": false
+    },
+    {
+      "id": "c1dac8410497b061",
+      "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+      "publisher": "Ars Technica",
+      "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says",
+      "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
+      "published_at": "2026-12-08T17:53:05Z",
+      "collected_at": "2026-12-08T19:24:44.097925Z",
+      "feed_name": "Ars Technica / Main",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": -0.3818,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "8e9d6fe2bd522815",
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "publisher": "BBC",
+      "url": "https://bbc.co.uk/news/articles/c5vg2zxnz743o?at_campaign=rss&at_medium=RSS",
+      "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+      "published_at": "2026-12-08T17:47:05Z",
+      "collected_at": "2026-12-08T19:24:44.097925Z",
+      "feed_name": "BBC / Business",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": -0.3818,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "8e9d6fe2bd522815",
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "publisher": "BBC",
+      "url": "https://bbc.co.uk/news/articles/c5vg2zxnz743o?at_campaign=rss&at_medium=RSS",
+      "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+      "published_at": "2026-12-08T17:47:05Z",
+      "collected_at": "2026-12-08T19:24:44.097925Z",
+      "feed_name": "BBC / Technology",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    }
+  ],
+  "validation": {
+    "passed": true,
+    "checks": [
+      {
+        "claim": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html"
+        ]
+      },
+      {
+        "claim": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://bbc.co.uk/news/articles/cm3wg2131z7yo?at_campaign=rss&at_medium=RSS"
+        ]
+      },
+      {
+        "claim": "Anthropic restricts Claude AI models from being used to break cryptography",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html"
+        ]
+      },
+      {
+        "claim": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
+        ]
+      },
+      {
+        "claim": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china"
+        ]
+      },
+      {
+        "claim": "Labour should be bolder than the Tories with stamp duty on shares \u2013 just abolish it | Nils Pratley",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/business/nils-pratley-on-finance/2026/dec/08/labour-should-be-bolder-than-the-tories-over-stamp-duty-on-shares-just-abolish-it"
+        ]
+      },
+      {
+        "claim": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says"
+        ]
+      },
+      {
+        "claim": "World on borrowed time with AI safety, Microsoft warns",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://bbc.co.uk/news/articles/c5vg2zxnz743o?at_campaign=rss&at_medium=RSS"
+        ]
+      }
+    ],
+    "flags": [],
+    "revisions": 0,
+    "unsupported_removed": 0
+  },
+  "markdown": "# Market Intelligence Briefing - 2026-12-08\n\n**Reporting period:** 2026-12-07 19:24 UTC to 2026-12-08 19:24 UTC  \n**Topics:** ai, economy, markets, technology  \n**Generation mode:** Deterministic fallback (no LLM): extractive summaries and template text\n\n## Executive summary\n\nBetween 2026-12-07 19:24 UTC and 2026-12-08 19:24 UTC, 59 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 6 positive, 33 neutral, 20 negative (mean score -0.11). The most recurring theme was \"nvidia\".\n\n## Key developments\n\n1. **U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China** - _NYT; 2026-12-08 19:15 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html)\n2. **Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China** - _BBC; 2026-12-08 18:58 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://bbc.co.uk/news/articles/cm3wg2131z7yo?at_campaign=rss&at_medium=RSS)\n3. **Anthropic restricts Claude AI models from being used to break cryptography** - _CNBC; 2026-12-08 18:46 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html)\n4. **Chinese CEO charged with conspiracy to divert Nvidia tech to China** - _CNBC; 2026-12-08 18:44 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html)\n5. **Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed** - _The Guardian; 2026-12-08 18:22 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china)\n6. **Labour should be bolder than the Tories with stamp duty on shares \u2013 just abolish it | Nils Pratley** - _The Guardian; 2026-12-08 18:20 UTC; single-source, attributed_  \n   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  \n   Sources: [1](https://theguardian.com/business/nils-pratley-on-finance/2026/dec/08/labour-should-be-bolder-than-the-tories-over-stamp-duty-on-shares-just-abolish-it)\n7. **Car prices to tick up as AI data centers gobble up chips needed by automakers** - _Ars Technica; 2026-12-08 17:53 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says)\n8. **World on borrowed time with AI safety, Microsoft warns** - _BBC; 2026-12-08 17:47 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://bbc.co.uk/news/articles/c5vg2zxnz743o?at_campaign=rss&at_medium=RSS)\n\n## Emerging themes\n\n- **nvidia** - 18 articles, 4 publisher(s), avg sentiment -0.10\n- **china** - 12 articles, 4 publisher(s), avg sentiment -0.00\n- **company** - 9 articles, 3 publisher(s), avg sentiment -0.06\n- **intelligence** - 8 articles, 3 publisher(s), avg sentiment -0.25\n- **people** - 7 articles, 4 publisher(s), avg sentiment +0.03\n- **tech** - 7 articles, 3 publisher(s), avg sentiment -0.09\n\n## Sentiment overview\n\nEngine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 6 / Neutral 33 / Negative 20; mean -0.11.\n\n_Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations._\n\n## Risks\n\n- The Guardian reported a negative-toned story: Nvidia investor sues board for damages caused by rehiring Jensen Huang (https://theguardian.com/technology/2026/dec/08/nvidia-board-investor-lawsuit-jensen-huang)\n- The Guardian reported a negative-toned story: Audi clashes with unions over plans to cut 12,500 jobs to compete with rivals (https://theguardian.com/business/2026/dec/08/audi-unions-carmaker-job-cuts-china-rivals)\n- The Guardian reported a negative-toned story: New York Times sues Elon Musk\u2019s AI company for copyright infringement (https://theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement)\n\n## Uncertainties\n\n- Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.\n- Themes reflect recurring terms in this retrieval window only, not full market coverage.\n\n## Verification summary\n\nPassed: True; revisions: 0; unsupported claims removed: 0.\n\n## Source references\n\n- NYT - [U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China](https://nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html) (2026-12-08 19:15 UTC; collected 2026-12-08 19:24 UTC)\n- BBC - [Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China](https://bbc.co.uk/news/articles/cm3wg2131z7yo?at_campaign=rss&at_medium=RSS) (2026-12-08 18:58 UTC; collected 2026-12-08 19:24 UTC)\n- CNBC - [Anthropic restricts Claude AI models from being used to break cryptography](https://cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html) (2026-12-08 18:46 UTC; collected 2026-12-08 19:24 UTC)\n- CNBC - [Chinese CEO charged with conspiracy to divert Nvidia tech to China](https://cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html) (2026-12-08 18:44 UTC; collected 2026-12-08 19:24 UTC)\n- The Guardian - [Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed](https://theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china) (2026-12-08 18:22 UTC; collected 2026-12-08 19:24 UTC)\n- The Guardian - [Labour should be bolder than the Tories with stamp duty on shares \u2013 just abolish it | Nils Pratley](https://theguardian.com/business/nils-pratley-on-finance/2026/dec/08/labour-should-be-bolder-than-the-tories-over-stamp-duty-on-shares-just-abolish-it) (2026-12-08 18:20 UTC; collected 2026-12-08 19:24 UTC)\n- Ars Technica - [Car prices to tick up as AI data centers gobble up chips needed by automakers](https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says) (2026-12-08 17:53 UTC; collected 2026-12-08 19:24 UTC)\n- BBC - [World on borrowed time with AI safety, Microsoft warns](https://bbc.co.uk/news/articles/c5vg2zxnz743o?at_campaign=rss&at_medium=RSS) (2026-12-08 17:47 UTC; collected 2026-12-08 19:24 UTC)\n- BBC - [World on borrowed time with AI safety, Microsoft warns](https://bbc.co.uk/news/articles/c5vg2zxnz743o?at_campaign=rss&at_medium=RSS) (2026-12-08 17:47 UTC; collected 2026-12-08 19:24 UTC)\n\n---\nHeadlines and links belong to their publishers; this report quotes only headlines and short extracts. Not investment advice.",
+  "email_draft": "Subject: Daily Market Intelligence Briefing - 2026-12-08\n\n[DRAFT - NOT SENT. Review before sending.]\n\nHello,\n\nBetween 2026-12-07 19:24 UTC and 2026-12-08 19:24 UTC, 59 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 6 positive, 33 neutral, 20 negative (mean score -0.11). The most recurring theme was \"nvidia\".\n\nKey developments:\n- U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China (NYT) https://nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html\n- Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China (BBC) https://bbc.co.uk/news/articles/cm3wg2131z7yo?at_campaign=rss&at_medium=RSS\n- Anthropic restricts Claude AI models from being used to break cryptography (CNBC) https://cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html\n- Chinese CEO charged with conspiracy to divert Nvidia tech to China (CNBC) https://cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html\n- Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed (The Guardian) https://theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china\n\nSentiment signals are analytical, not forecasts. Mode: Deterministic fallback (no LLM): extractive summaries and template text.\n\nRegards",
+  "is_sample": false
+}
