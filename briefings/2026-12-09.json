@@ -1,0 +1,456 @@
+{
+  "id": "94d1b7ef762f",
+  "generated_at": "2026-12-09T22:13:58.802278Z",
+  "period_start": "2026-12-08T22:13:58.802278Z",
+  "period_end": "2026-12-09T22:13:58.802278Z",
+  "topics": [
+    "ai",
+    "economy",
+    "markets",
+    "technology"
+  ],
+  "mode": "deterministic_fallback",
+  "mode_label": "Deterministic fallback (no LLM): extractive summaries and template text",
+  "executive_summary": "Between 2026-12-08 22:13 UTC and 2026-12-09 22:13 UTC, 60 unique articles from 6 publishers were reviewed. Headline tone measured by a rule-based baseline: 8 positive, 34 neutral, 18 negative (mean score -0.08). The most recurring theme was \"interest rates\".",
+  "key_developments": [
+    {
+      "text": "Takeaways from the Fed\u2019s meeting and decision to raise rates.",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/takeaways-from-the-feds-meeting-and-decision-to-raise-rates"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May inform views on growth, inflation or policy; it is not an economic forecast.",
+      "published_at": "2026-12-09T22:04:33Z"
+    },
+    {
+      "text": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-09T21:40:03Z"
+    },
+    {
+      "text": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-09T21:38:39Z"
+    },
+    {
+      "text": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar"
+      ],
+      "publishers": [
+        "Ars Technica"
+      ],
+      "important": true,
+      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
+      "published_at": "2026-12-09T21:29:30Z"
+    },
+    {
+      "text": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/business/2026/dec/09/fed-interest-rates-inflation"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May inform views on growth, inflation or policy; it is not an economic forecast.",
+      "published_at": "2026-12-09T21:24:10Z"
+    },
+    {
+      "text": "Unsealed texts show Alice Huang\u2019s alleged role in smuggling Nvidia chips to China",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china"
+      ],
+      "publishers": [
+        "Ars Technica"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-09T21:15:28Z"
+    },
+    {
+      "text": "Fed raises interest rates as Trump demands a cut - here's what it means",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://bbc.co.uk/news/articles/cr15jxzv4w24o?at_campaign=rss&at_medium=RSS"
+      ],
+      "publishers": [
+        "BBC"
+      ],
+      "important": true,
+      "why_it_matters": "May inform views on growth, inflation or policy; it is not an economic forecast.",
+      "published_at": "2026-12-09T21:05:59Z"
+    },
+    {
+      "text": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://bbc.co.uk/news/articles/cxlylp5lg25vo?at_campaign=rss&at_medium=RSS"
+      ],
+      "publishers": [
+        "BBC"
+      ],
+      "important": true,
+      "why_it_matters": "May inform views on growth, inflation or policy; it is not an economic forecast.",
+      "published_at": "2026-12-09T21:02:37Z"
+    }
+  ],
+  "emerging_themes": [
+    {
+      "name": "interest rates",
+      "article_count": 7,
+      "publishers": [
+        "BBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+        "https://bbc.co.uk/news/articles/cr15jxzv4w24o?at_campaign=rss&at_medium=RSS",
+        "https://bbc.co.uk/news/articles/cxlylp5lg25vo?at_campaign=rss&at_medium=RSS",
+        "https://nytimes.com/2026/12/08/business/trump-federal-reserve-interest-rates.html",
+        "https://nytimes.com/2026/12/09/business/economy/trump-interest-rates.html"
+      ],
+      "avg_sentiment": -0.086,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "company",
+      "article_count": 10,
+      "publishers": [
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
+        "https://cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html",
+        "https://theguardian.com/business/nils-pratley-on-finance/2026/dec/09/melrose-ftse-100-us-private-equity-takeover-bid",
+        "https://theguardian.com/business/2026/dec/09/hackers-hargreaves-lansdown-client-data-cyber-attack",
+        "https://theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute"
+      ],
+      "avg_sentiment": -0.066,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "trump",
+      "article_count": 9,
+      "publishers": [
+        "BBC",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+        "https://bbc.co.uk/news/articles/cr15jxzv4w24o?at_campaign=rss&at_medium=RSS",
+        "https://bbc.co.uk/news/articles/cxlylp5lg25vo?at_campaign=rss&at_medium=RSS",
+        "https://nytimes.com/2026/12/08/business/trump-federal-reserve-interest-rates.html",
+        "https://nytimes.com/2026/12/09/business/economy/trump-interest-rates.html"
+      ],
+      "avg_sentiment": -0.042,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "fed",
+      "article_count": 9,
+      "publishers": [
+        "BBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/takeaways-from-the-feds-meeting-and-decision-to-raise-rates",
+        "https://theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+        "https://bbc.co.uk/news/articles/cr15jxzv4w24o?at_campaign=rss&at_medium=RSS",
+        "https://nytimes.com/2026/12/08/business/trump-federal-reserve-interest-rates.html",
+        "https://nytimes.com/2026/12/09/business/economy/fed-interest-rates-mortgages-credit-cards.html"
+      ],
+      "avg_sentiment": -0.142,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "federal reserve",
+      "article_count": 5,
+      "publishers": [
+        "BBC",
+        "Federal Reserve",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+        "https://bbc.co.uk/news/articles/cxlylp5lg25vo?at_campaign=rss&at_medium=RSS",
+        "https://nytimes.com/2026/12/08/business/trump-federal-reserve-interest-rates.html",
+        "https://federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+        "https://theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp"
+      ],
+      "avg_sentiment": -0.138,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "continue",
+      "article_count": 7,
+      "publishers": [
+        "CNBC",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+        "https://theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+        "https://theguardian.com/uk-news/2026/dec/09/datacentre-in-east-london-will-be-financed-using-crypto-firm-linked-to-donald-trump",
+        "https://theguardian.com/business/2026/dec/09/uk-takeover-firm-melrose-receives-buyout-bid",
+        "https://theguardian.com/business/2026/dec/09/selling-price-builder-berkeley-london-homes-slumps"
+      ],
+      "avg_sentiment": -0.303,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    }
+  ],
+  "sentiment": {
+    "engine": "lexicon-baseline-v1 (rule-based, VADER-inspired)",
+    "positive": 8,
+    "neutral": 34,
+    "negative": 18,
+    "mean_score": -0.081,
+    "disclaimer": "Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations."
+  },
+  "risks": [
+    "The Guardian reported a negative-toned story: Selling price of builder Berkeley\u2019s London homes falls by almost \u00a3100,000 (https://theguardian.com/business/2026/dec/09/selling-price-builder-berkeley-london-homes-slumps)",
+    "NYT reported a negative-toned story: November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates (https://nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html)",
+    "The Guardian reported a negative-toned story: UK \u2018robber baron\u2019 takeover firm Melrose receives its own \u00a38.8bn buyout bid (https://theguardian.com/business/2026/dec/09/uk-takeover-firm-melrose-receives-buyout-bid)"
+  ],
+  "uncertainties": [
+    "Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.",
+    "Themes reflect recurring terms in this retrieval window only, not full market coverage."
+  ],
+  "sources": [
+    {
+      "id": "b078a2b60c6530e9",
+      "title": "Takeaways from the Fed\u2019s meeting and decision to raise rates.",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/takeaways-from-the-feds-meeting-and-decision-to-raise-rates",
+      "summary": "",
+      "published_at": "2026-12-09T22:04:33Z",
+      "collected_at": "2026-12-09T22:13:58.802278Z",
+      "feed_name": "NYT / Business",
+      "topics": [
+        "economy"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "4b132fef21b2c963",
+      "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
+      "summary": "OpenAI developed its new interventions alongside Moonshot, a company that builds technology to identify and disrupt forms of abuse and violence.",
+      "published_at": "2026-12-09T21:40:03Z",
+      "collected_at": "2026-12-09T22:13:58.802278Z",
+      "feed_name": "CNBC / Technology",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "cf3fa6ebcbca74f5",
+      "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+      "summary": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
+      "published_at": "2026-12-09T21:38:39Z",
+      "collected_at": "2026-12-09T22:13:58.802278Z",
+      "feed_name": "CNBC / Technology",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": 0.7717,
+      "sentiment_label": "positive",
+      "suspicious": false
+    },
+    {
+      "id": "4320f48f04ca08d8",
+      "title": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
+      "publisher": "Ars Technica",
+      "url": "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar",
+      "summary": "Also: New teaser for Apple TV's Neuromancer , an adaptation of William Gibson's seminal novel.",
+      "published_at": "2026-12-09T21:29:30Z",
+      "collected_at": "2026-12-09T22:13:58.802278Z",
+      "feed_name": "Ars Technica / Main",
+      "topics": [
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "c18e6b37d3d90c36",
+      "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+      "summary": "Board hikes rates by quarter-percentage point despite pressure from Trump and signals more hikes next year The US Federal Reserve voted to raise interest rates for the second time this year and signaled more rate hikes next year as the central bank attempts to curb inflation that has accelerated in recent months. In a unanimous decision, members of the central bank\u2019s rate-setting board on Wednesday raised interest rates by a quarter-percentage point, up to a range of 4% to 4.25%. Continue readin",
+      "published_at": "2026-12-09T21:24:10Z",
+      "collected_at": "2026-12-09T22:13:58.802278Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "economy"
+      ],
+      "sentiment_score": -0.4588,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "632d89193a917863",
+      "title": "Unsealed texts show Alice Huang\u2019s alleged role in smuggling Nvidia chips to China",
+      "publisher": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china",
+      "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang\u2019s missteps.",
+      "published_at": "2026-12-09T21:15:28Z",
+      "collected_at": "2026-12-09T22:13:58.802278Z",
+      "feed_name": "Ars Technica / Main",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "5228f7956cc3cd1d",
+      "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+      "publisher": "BBC",
+      "url": "https://bbc.co.uk/news/articles/cr15jxzv4w24o?at_campaign=rss&at_medium=RSS",
+      "summary": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
+      "published_at": "2026-12-09T21:05:59Z",
+      "collected_at": "2026-12-09T22:13:58.802278Z",
+      "feed_name": "BBC / Business",
+      "topics": [
+        "economy"
+      ],
+      "sentiment_score": -0.296,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "e496991dcd419aa7",
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "publisher": "BBC",
+      "url": "https://bbc.co.uk/news/articles/cxlylp5lg25vo?at_campaign=rss&at_medium=RSS",
+      "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+      "published_at": "2026-12-09T21:02:37Z",
+      "collected_at": "2026-12-09T22:13:58.802278Z",
+      "feed_name": "BBC / Business",
+      "topics": [
+        "economy"
+      ],
+      "sentiment_score": 0.296,
+      "sentiment_label": "positive",
+      "suspicious": false
+    }
+  ],
+  "validation": {
+    "passed": true,
+    "checks": [
+      {
+        "claim": "Takeaways from the Fed\u2019s meeting and decision to raise rates.",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/takeaways-from-the-feds-meeting-and-decision-to-raise-rates"
+        ]
+      },
+      {
+        "claim": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html"
+        ]
+      },
+      {
+        "claim": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+        ]
+      },
+      {
+        "claim": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar"
+        ]
+      },
+      {
+        "claim": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/business/2026/dec/09/fed-interest-rates-inflation"
+        ]
+      },
+      {
+        "claim": "Unsealed texts show Alice Huang\u2019s alleged role in smuggling Nvidia chips to China",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china"
+        ]
+      },
+      {
+        "claim": "Fed raises interest rates as Trump demands a cut - here's what it means",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://bbc.co.uk/news/articles/cr15jxzv4w24o?at_campaign=rss&at_medium=RSS"
+        ]
+      },
+      {
+        "claim": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://bbc.co.uk/news/articles/cxlylp5lg25vo?at_campaign=rss&at_medium=RSS"
+        ]
+      }
+    ],
+    "flags": [],
+    "revisions": 0,
+    "unsupported_removed": 0
+  },
+  "markdown": "# Market Intelligence Briefing - 2026-12-09\n\n**Reporting period:** 2026-12-08 22:13 UTC to 2026-12-09 22:13 UTC  \n**Topics:** ai, economy, markets, technology  \n**Generation mode:** Deterministic fallback (no LLM): extractive summaries and template text\n\n## Executive summary\n\nBetween 2026-12-08 22:13 UTC and 2026-12-09 22:13 UTC, 60 unique articles from 6 publishers were reviewed. Headline tone measured by a rule-based baseline: 8 positive, 34 neutral, 18 negative (mean score -0.08). The most recurring theme was \"interest rates\".\n\n## Key developments\n\n1. **Takeaways from the Fed\u2019s meeting and decision to raise rates.** - _NYT; 2026-12-09 22:04 UTC; single-source, attributed_  \n   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  \n   Sources: [1](https://nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/takeaways-from-the-feds-meeting-and-decision-to-raise-rates)\n2. **OpenAI announces ChatGPT interventions to limit potentially harmful situations** - _CNBC; 2026-12-09 21:40 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html)\n3. **Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%** - _CNBC; 2026-12-09 21:38 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html)\n4. **Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar** - _Ars Technica; 2026-12-09 21:29 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar)\n5. **Fed votes to raise interest rates for second time this year in bid to curb inflation** - _The Guardian; 2026-12-09 21:24 UTC; single-source, attributed_  \n   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  \n   Sources: [1](https://theguardian.com/business/2026/dec/09/fed-interest-rates-inflation)\n6. **Unsealed texts show Alice Huang\u2019s alleged role in smuggling Nvidia chips to China** - _Ars Technica; 2026-12-09 21:15 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china)\n7. **Fed raises interest rates as Trump demands a cut - here's what it means** - _BBC; 2026-12-09 21:05 UTC; single-source, attributed_  \n   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  \n   Sources: [1](https://bbc.co.uk/news/articles/cr15jxzv4w24o?at_campaign=rss&at_medium=RSS)\n8. **Federal Reserve hikes US interest rate and signals further rises likely in 2027** - _BBC; 2026-12-09 21:02 UTC; single-source, attributed_  \n   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  \n   Sources: [1](https://bbc.co.uk/news/articles/cxlylp5lg25vo?at_campaign=rss&at_medium=RSS)\n\n## Emerging themes\n\n- **interest rates** - 7 articles, 3 publisher(s), avg sentiment -0.09\n- **company** - 10 articles, 3 publisher(s), avg sentiment -0.07\n- **trump** - 9 articles, 4 publisher(s), avg sentiment -0.04\n- **fed** - 9 articles, 3 publisher(s), avg sentiment -0.14\n- **federal reserve** - 5 articles, 4 publisher(s), avg sentiment -0.14\n- **continue** - 7 articles, 2 publisher(s), avg sentiment -0.30\n\n## Sentiment overview\n\nEngine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 8 / Neutral 34 / Negative 18; mean -0.08.\n\n_Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations._\n\n## Risks\n\n- The Guardian reported a negative-toned story: Selling price of builder Berkeley\u2019s London homes falls by almost \u00a3100,000 (https://theguardian.com/business/2026/dec/09/selling-price-builder-berkeley-london-homes-slumps)\n- NYT reported a negative-toned story: November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates (https://nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html)\n- The Guardian reported a negative-toned story: UK \u2018robber baron\u2019 takeover firm Melrose receives its own \u00a38.8bn buyout bid (https://theguardian.com/business/2026/dec/09/uk-takeover-firm-melrose-receives-buyout-bid)\n\n## Uncertainties\n\n- Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.\n- Themes reflect recurring terms in this retrieval window only, not full market coverage.\n\n## Verification summary\n\nPassed: True; revisions: 0; unsupported claims removed: 0.\n\n## Source references\n\n- NYT - [Takeaways from the Fed\u2019s meeting and decision to raise rates.](https://nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/takeaways-from-the-feds-meeting-and-decision-to-raise-rates) (2026-12-09 22:04 UTC; collected 2026-12-09 22:13 UTC)\n- CNBC - [OpenAI announces ChatGPT interventions to limit potentially harmful situations](https://cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html) (2026-12-09 21:40 UTC; collected 2026-12-09 22:13 UTC)\n- CNBC - [Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%](https://cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html) (2026-12-09 21:38 UTC; collected 2026-12-09 22:13 UTC)\n- Ars Technica - [Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar](https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar) (2026-12-09 21:29 UTC; collected 2026-12-09 22:13 UTC)\n- The Guardian - [Fed votes to raise interest rates for second time this year in bid to curb inflation](https://theguardian.com/business/2026/dec/09/fed-interest-rates-inflation) (2026-12-09 21:24 UTC; collected 2026-12-09 22:13 UTC)\n- Ars Technica - [Unsealed texts show Alice Huang\u2019s alleged role in smuggling Nvidia chips to China](https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china) (2026-12-09 21:15 UTC; collected 2026-12-09 22:13 UTC)\n- BBC - [Fed raises interest rates as Trump demands a cut - here's what it means](https://bbc.co.uk/news/articles/cr15jxzv4w24o?at_campaign=rss&at_medium=RSS) (2026-12-09 21:05 UTC; collected 2026-12-09 22:13 UTC)\n- BBC - [Federal Reserve hikes US interest rate and signals further rises likely in 2027](https://bbc.co.uk/news/articles/cxlylp5lg25vo?at_campaign=rss&at_medium=RSS) (2026-12-09 21:02 UTC; collected 2026-12-09 22:13 UTC)\n\n---\nHeadlines and links belong to their publishers; this report quotes only headlines and short extracts. Not investment advice.",
+  "email_draft": "Subject: Daily Market Intelligence Briefing - 2026-12-09\n\n[DRAFT - NOT SENT. Review before sending.]\n\nHello,\n\nBetween 2026-12-08 22:13 UTC and 2026-12-09 22:13 UTC, 60 unique articles from 6 publishers were reviewed. Headline tone measured by a rule-based baseline: 8 positive, 34 neutral, 18 negative (mean score -0.08). The most recurring theme was \"interest rates\".\n\nKey developments:\n- Takeaways from the Fed\u2019s meeting and decision to raise rates. (NYT) https://nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/takeaways-from-the-feds-meeting-and-decision-to-raise-rates\n- OpenAI announces ChatGPT interventions to limit potentially harmful situations (CNBC) https://cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html\n- Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245% (CNBC) https://cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html\n- Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar (Ars Technica) https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar\n- Fed votes to raise interest rates for second time this year in bid to curb inflation (The Guardian) https://theguardian.com/business/2026/dec/09/fed-interest-rates-inflation\n\nSentiment signals are analytical, not forecasts. Mode: Deterministic fallback (no LLM): extractive summaries and template text.\n\nRegards",
+  "is_sample": false
+}
