@@ -1,0 +1,491 @@
+{
+  "id": "9439d2d7a133",
+  "generated_at": "2026-12-10T23:54:14.114714Z",
+  "period_start": "2026-12-09T23:54:14.114714Z",
+  "period_end": "2026-12-10T23:54:14.114714Z",
+  "topics": [
+    "ai",
+    "economy",
+    "markets",
+    "technology"
+  ],
+  "mode": "deterministic_fallback",
+  "mode_label": "Deterministic fallback (no LLM): extractive summaries and template text",
+  "executive_summary": "Between 2026-12-09 23:54 UTC and 2026-12-10 23:54 UTC, 50 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 12 positive, 16 neutral, 22 negative (mean score -0.09). The most recurring theme was \"nvidia\".",
+  "key_developments": [
+    {
+      "text": "State Unemployment Benefits Systems Are Hit in Cyberattack",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May inform views on growth, inflation or policy; it is not an economic forecast.",
+      "published_at": "2026-12-10T23:37:58Z"
+    },
+    {
+      "text": "Healey refuses to pledge public sector pay rises in line with inflation next year",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May inform views on growth, inflation or policy; it is not an economic forecast.",
+      "published_at": "2026-12-10T23:21:48Z"
+    },
+    {
+      "text": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
+      "published_at": "2026-12-10T23:09:59Z"
+    },
+    {
+      "text": "Jensen Huang Pledges to Remake Nvidia\u2019s Chip Business to Prevent Smuggling",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-10T23:03:46Z"
+    },
+    {
+      "text": "Nvidia\u2019s Stock Erases Gains Since Jensen Huang\u2019s Return",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-10T22:39:27Z"
+    },
+    {
+      "text": "Stocks Sink on Inflation Fears and Sign of A.I. Slowdown",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May influence investor sentiment; this briefing makes no price or return predictions.",
+      "published_at": "2026-12-10T22:11:46Z"
+    },
+    {
+      "text": "US stocks tumble amid fears over AI overspending and higher interest rates",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-10T22:02:47Z"
+    },
+    {
+      "text": "Chip export control bills in peril as House fails to advance defense authorization measure",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-10T21:36:33Z"
+    }
+  ],
+  "emerging_themes": [
+    {
+      "name": "nvidia",
+      "article_count": 13,
+      "publishers": [
+        "BBC",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
+        "https://nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
+        "https://cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+        "https://bbc.co.uk/news/articles/cmglr31p7w87o?at_campaign=rss&at_medium=RSS",
+        "https://theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+      ],
+      "avg_sentiment": -0.208,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "jensen huang",
+      "article_count": 6,
+      "publishers": [
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
+        "https://nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
+        "https://theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee",
+        "https://cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
+        "https://cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html"
+      ],
+      "avg_sentiment": -0.007,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "inflation",
+      "article_count": 8,
+      "publishers": [
+        "BBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year",
+        "https://nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html",
+        "https://theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+        "https://nytimes.com/2026/12/10/business/economy/cpi-inflation-report-november.html",
+        "https://nytimes.com/2026/12/10/business/fed-higher-rates-warsh-trump.html"
+      ],
+      "avg_sentiment": -0.333,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "security",
+      "article_count": 6,
+      "publishers": [
+        "BBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
+        "https://bbc.co.uk/news/articles/cmglr31p7w87o?at_campaign=rss&at_medium=RSS",
+        "https://theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee",
+        "https://nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
+        "https://theguardian.com/uk-news/2026/dec/10/labour-party-cyber-security-attack-internal-systems"
+      ],
+      "avg_sentiment": -0.301,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "company",
+      "article_count": 6,
+      "publishers": [
+        "Ars Technica",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
+        "https://theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee",
+        "https://cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
+        "https://theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
+        "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life"
+      ],
+      "avg_sentiment": -0.025,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "chip",
+      "article_count": 6,
+      "publishers": [
+        "BBC",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
+        "https://cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+        "https://bbc.co.uk/news/articles/cmglr31p7w87o?at_campaign=rss&at_medium=RSS",
+        "https://nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
+        "https://theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing"
+      ],
+      "avg_sentiment": -0.22,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    }
+  ],
+  "sentiment": {
+    "engine": "lexicon-baseline-v1 (rule-based, VADER-inspired)",
+    "positive": 12,
+    "neutral": 16,
+    "negative": 22,
+    "mean_score": -0.09,
+    "disclaimer": "Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations."
+  },
+  "risks": [
+    "The Guardian reported a negative-toned story: US stocks tumble amid fears over AI overspending and higher interest rates (https://theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise)",
+    "NYT reported a negative-toned story: Stocks Sink on Inflation Fears and Sign of A.I. Slowdown (https://nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html)",
+    "The Guardian reported a negative-toned story: UK firm Nscale halts work on Anthropic datacentre amid financing pressures (https://theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing)"
+  ],
+  "uncertainties": [
+    "Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.",
+    "Themes reflect recurring terms in this retrieval window only, not full market coverage."
+  ],
+  "sources": [
+    {
+      "id": "3ee70e863bdc3836",
+      "title": "State Unemployment Benefits Systems Are Hit in Cyberattack",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html",
+      "summary": "Some states experienced outages into Thursday, as the federal government opened an investigation.",
+      "published_at": "2026-12-10T23:37:58Z",
+      "collected_at": "2026-12-10T23:54:14.114714Z",
+      "feed_name": "NYT / Business",
+      "topics": [
+        "economy"
+      ],
+      "sentiment_score": -0.34,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "19589392cc516380",
+      "title": "Healey refuses to pledge public sector pay rises in line with inflation next year",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year",
+      "summary": "Chancellor says he is confident of beating growth forecasts but there will be no more money for Whitehall departments John Healey has refused to guarantee that the government can afford pay rises for millions of public sector workers in line with inflation next year, saying departments will have to make tough choices about what to prioritise. The chancellor said he was confident of beating growth forecasts but also confirmed the Treasury would not be providing any more money to departments befor",
+      "published_at": "2026-12-10T23:21:48Z",
+      "collected_at": "2026-12-10T23:54:14.114714Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "economy"
+      ],
+      "sentiment_score": 0.6808,
+      "sentiment_label": "positive",
+      "suspicious": false
+    },
+    {
+      "id": "9020c5f443c74f7e",
+      "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
+      "summary": "Kirsten Davies, the nominee to be the top U.S. cybersecurity official, sounded the alarm on threats at her confirmation hearing.",
+      "published_at": "2026-12-10T23:09:59Z",
+      "collected_at": "2026-12-10T23:54:14.114714Z",
+      "feed_name": "CNBC / Technology",
+      "topics": [
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "406a931747fba222",
+      "title": "Jensen Huang Pledges to Remake Nvidia\u2019s Chip Business to Prevent Smuggling",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
+      "summary": "The embattled Nvidia chief executive outlined new security measures in a statement released before he faced a House panel. He is expected to discuss classified matters behind closed doors.",
+      "published_at": "2026-12-10T23:03:46Z",
+      "collected_at": "2026-12-10T23:54:14.114714Z",
+      "feed_name": "NYT / Technology",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "f4150e28907c0bbb",
+      "title": "Nvidia\u2019s Stock Erases Gains Since Jensen Huang\u2019s Return",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
+      "summary": "The company\u2019s share price has faced pressure as Congress stepped up scrutiny of Mr. Huang and the company released a delayed financial filing detailing new and daunting risks.",
+      "published_at": "2026-12-10T22:39:27Z",
+      "collected_at": "2026-12-10T23:54:14.114714Z",
+      "feed_name": "NYT / Business",
+      "topics": [
+        "ai",
+        "markets"
+      ],
+      "sentiment_score": 0.1531,
+      "sentiment_label": "positive",
+      "suspicious": false
+    },
+    {
+      "id": "5888a406453eb810",
+      "title": "Stocks Sink on Inflation Fears and Sign of A.I. Slowdown",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html",
+      "summary": "The S&P 500 fell nearly 3 percent on Thursday, its worst one-day drop in almost three weeks, as investors braced for more interest rate increases.",
+      "published_at": "2026-12-10T22:11:46Z",
+      "collected_at": "2026-12-10T23:54:14.114714Z",
+      "feed_name": "NYT / Business",
+      "topics": [
+        "markets",
+        "economy"
+      ],
+      "sentiment_score": -0.9325,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "6daa79ae44b85cc7",
+      "title": "US stocks tumble amid fears over AI overspending and higher interest rates",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+      "summary": "New data shows inflation remained stubbornly high in November as prices increased at an annual rate of 3.7% US stocks took a tumble on Thursday amid renewed fears of AI overspending and higher interest rates, as new data showed inflation remained stubbornly elevated in November. The S&P fell 2.9% Thursday, while the Dow closed at 3.1%, or over 1,500 points, and the tech-heavy Nasdaq index was down 3.03%. Investors seemed particularly spooked by news that Nscale, an Nvidia-backed datacenter const",
+      "published_at": "2026-12-10T22:02:47Z",
+      "collected_at": "2026-12-10T23:54:14.114714Z",
+      "feed_name": "The Guardian / Economics",
+      "topics": [
+        "ai",
+        "technology",
+        "markets",
+        "economy"
+      ],
+      "sentiment_score": -0.9517,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "36b4e3add6db6ca6",
+      "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+      "summary": "Bills to block AI chips from Nvidia and AMD being sold to China are stuck as Congress struggles to pass defense bill.",
+      "published_at": "2026-12-10T21:36:33Z",
+      "collected_at": "2026-12-10T23:54:14.114714Z",
+      "feed_name": "CNBC / Technology",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": -0.3612,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "19589392cc516380",
+      "title": "Healey refuses to pledge public sector pay rises in line with inflation next year",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year",
+      "summary": "Chancellor says he is confident of beating growth forecasts but there will be no more money for Whitehall departments John Healey has refused to guarantee that the government can afford pay rises for millions of public sector workers in line with inflation next year, saying departments will have to make tough choices about what to prioritise. The chancellor said he was confident of beating growth forecasts but also confirmed the Treasury would not be providing any more money to departments befor",
+      "published_at": "2026-12-10T23:21:48Z",
+      "collected_at": "2026-12-10T23:54:14.114714Z",
+      "feed_name": "The Guardian / Economics",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    },
+    {
+      "id": "f4150e28907c0bbb",
+      "title": "Nvidia\u2019s Stock Erases Gains Since Jensen Huang\u2019s Return",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
+      "summary": "The company\u2019s share price has faced pressure as Congress stepped up scrutiny of Mr. Huang and the company released a delayed financial filing detailing new and daunting risks.",
+      "published_at": "2026-12-10T22:39:27Z",
+      "collected_at": "2026-12-10T23:54:14.114714Z",
+      "feed_name": "NYT / Technology",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    }
+  ],
+  "validation": {
+    "passed": true,
+    "checks": [
+      {
+        "claim": "State Unemployment Benefits Systems Are Hit in Cyberattack",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html"
+        ]
+      },
+      {
+        "claim": "Healey refuses to pledge public sector pay rises in line with inflation next year",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year"
+        ]
+      },
+      {
+        "claim": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html"
+        ]
+      },
+      {
+        "claim": "Jensen Huang Pledges to Remake Nvidia\u2019s Chip Business to Prevent Smuggling",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html"
+        ]
+      },
+      {
+        "claim": "Nvidia\u2019s Stock Erases Gains Since Jensen Huang\u2019s Return",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html"
+        ]
+      },
+      {
+        "claim": "Stocks Sink on Inflation Fears and Sign of A.I. Slowdown",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html"
+        ]
+      },
+      {
+        "claim": "US stocks tumble amid fears over AI overspending and higher interest rates",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise"
+        ]
+      },
+      {
+        "claim": "Chip export control bills in peril as House fails to advance defense authorization measure",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
+        ]
+      }
+    ],
+    "flags": [],
+    "revisions": 0,
+    "unsupported_removed": 0
+  },
+  "markdown": "# Market Intelligence Briefing - 2026-12-10\n\n**Reporting period:** 2026-12-09 23:54 UTC to 2026-12-10 23:54 UTC  \n**Topics:** ai, economy, markets, technology  \n**Generation mode:** Deterministic fallback (no LLM): extractive summaries and template text\n\n## Executive summary\n\nBetween 2026-12-09 23:54 UTC and 2026-12-10 23:54 UTC, 50 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 12 positive, 16 neutral, 22 negative (mean score -0.09). The most recurring theme was \"nvidia\".\n\n## Key developments\n\n1. **State Unemployment Benefits Systems Are Hit in Cyberattack** - _NYT; 2026-12-10 23:37 UTC; single-source, attributed_  \n   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  \n   Sources: [1](https://nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html)\n2. **Healey refuses to pledge public sector pay rises in line with inflation next year** - _The Guardian; 2026-12-10 23:21 UTC; single-source, attributed_  \n   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  \n   Sources: [1](https://theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year)\n3. **Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'** - _CNBC; 2026-12-10 23:09 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html)\n4. **Jensen Huang Pledges to Remake Nvidia\u2019s Chip Business to Prevent Smuggling** - _NYT; 2026-12-10 23:03 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html)\n5. **Nvidia\u2019s Stock Erases Gains Since Jensen Huang\u2019s Return** - _NYT; 2026-12-10 22:39 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html)\n6. **Stocks Sink on Inflation Fears and Sign of A.I. Slowdown** - _NYT; 2026-12-10 22:11 UTC; single-source, attributed_  \n   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  \n   Sources: [1](https://nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html)\n7. **US stocks tumble amid fears over AI overspending and higher interest rates** - _The Guardian; 2026-12-10 22:02 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise)\n8. **Chip export control bills in peril as House fails to advance defense authorization measure** - _CNBC; 2026-12-10 21:36 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html)\n\n## Emerging themes\n\n- **nvidia** - 13 articles, 4 publisher(s), avg sentiment -0.21\n- **jensen huang** - 6 articles, 3 publisher(s), avg sentiment -0.01\n- **inflation** - 8 articles, 3 publisher(s), avg sentiment -0.33\n- **security** - 6 articles, 3 publisher(s), avg sentiment -0.30\n- **company** - 6 articles, 4 publisher(s), avg sentiment -0.03\n- **chip** - 6 articles, 4 publisher(s), avg sentiment -0.22\n\n## Sentiment overview\n\nEngine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 12 / Neutral 16 / Negative 22; mean -0.09.\n\n_Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations._\n\n## Risks\n\n- The Guardian reported a negative-toned story: US stocks tumble amid fears over AI overspending and higher interest rates (https://theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise)\n- NYT reported a negative-toned story: Stocks Sink on Inflation Fears and Sign of A.I. Slowdown (https://nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html)\n- The Guardian reported a negative-toned story: UK firm Nscale halts work on Anthropic datacentre amid financing pressures (https://theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing)\n\n## Uncertainties\n\n- Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.\n- Themes reflect recurring terms in this retrieval window only, not full market coverage.\n\n## Verification summary\n\nPassed: True; revisions: 0; unsupported claims removed: 0.\n\n## Source references\n\n- NYT - [State Unemployment Benefits Systems Are Hit in Cyberattack](https://nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html) (2026-12-10 23:37 UTC; collected 2026-12-10 23:54 UTC)\n- The Guardian - [Healey refuses to pledge public sector pay rises in line with inflation next year](https://theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year) (2026-12-10 23:21 UTC; collected 2026-12-10 23:54 UTC)\n- CNBC - [Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'](https://cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html) (2026-12-10 23:09 UTC; collected 2026-12-10 23:54 UTC)\n- NYT - [Jensen Huang Pledges to Remake Nvidia\u2019s Chip Business to Prevent Smuggling](https://nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html) (2026-12-10 23:03 UTC; collected 2026-12-10 23:54 UTC)\n- NYT - [Nvidia\u2019s Stock Erases Gains Since Jensen Huang\u2019s Return](https://nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html) (2026-12-10 22:39 UTC; collected 2026-12-10 23:54 UTC)\n- NYT - [Stocks Sink on Inflation Fears and Sign of A.I. Slowdown](https://nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html) (2026-12-10 22:11 UTC; collected 2026-12-10 23:54 UTC)\n- The Guardian - [US stocks tumble amid fears over AI overspending and higher interest rates](https://theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise) (2026-12-10 22:02 UTC; collected 2026-12-10 23:54 UTC)\n- CNBC - [Chip export control bills in peril as House fails to advance defense authorization measure](https://cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html) (2026-12-10 21:36 UTC; collected 2026-12-10 23:54 UTC)\n- The Guardian - [Healey refuses to pledge public sector pay rises in line with inflation next year](https://theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year) (2026-12-10 23:21 UTC; collected 2026-12-10 23:54 UTC)\n- NYT - [Nvidia\u2019s Stock Erases Gains Since Jensen Huang\u2019s Return](https://nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html) (2026-12-10 22:39 UTC; collected 2026-12-10 23:54 UTC)\n\n---\nHeadlines and links belong to their publishers; this report quotes only headlines and short extracts. Not investment advice.",
+  "email_draft": "Subject: Daily Market Intelligence Briefing - 2026-12-10\n\n[DRAFT - NOT SENT. Review before sending.]\n\nHello,\n\nBetween 2026-12-09 23:54 UTC and 2026-12-10 23:54 UTC, 50 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 12 positive, 16 neutral, 22 negative (mean score -0.09). The most recurring theme was \"nvidia\".\n\nKey developments:\n- State Unemployment Benefits Systems Are Hit in Cyberattack (NYT) https://nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html\n- Healey refuses to pledge public sector pay rises in line with inflation next year (The Guardian) https://theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year\n- Trump cyber director nominee Kirsten Davies says threat level greatest in 'history' (CNBC) https://cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html\n- Jensen Huang Pledges to Remake Nvidia\u2019s Chip Business to Prevent Smuggling (NYT) https://nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html\n- Nvidia\u2019s Stock Erases Gains Since Jensen Huang\u2019s Return (NYT) https://nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html\n\nSentiment signals are analytical, not forecasts. Mode: Deterministic fallback (no LLM): extractive summaries and template text.\n\nRegards",
+  "is_sample": false
+}
