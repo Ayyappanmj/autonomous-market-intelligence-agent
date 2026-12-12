@@ -1,8 +1,8 @@
 {
-  "id": "4ff803346a94",
-  "generated_at": "2026-12-12T00:19:36.897677Z",
-  "period_start": "2026-12-11T00:19:36.897677Z",
-  "period_end": "2026-12-12T00:19:36.897677Z",
+  "id": "6870dca71902",
+  "generated_at": "2026-12-12T22:59:04.839245Z",
+  "period_start": "2026-12-11T22:59:04.839245Z",
+  "period_end": "2026-12-12T22:59:04.839245Z",
   "topics": [
     "ai",
     "economy",
@@ -11,233 +11,214 @@
   ],
   "mode": "deterministic_fallback",
   "mode_label": "Deterministic fallback (no LLM): extractive summaries and template text",
-  "executive_summary": "Between 2026-12-11 00:19 UTC and 2026-12-12 00:19 UTC, 47 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 6 positive, 19 neutral, 22 negative (mean score -0.15). The most recurring theme was \"continue reading\".",
+  "executive_summary": "Between 2026-12-11 22:59 UTC and 2026-12-12 22:59 UTC, 16 unique articles from 4 publishers were reviewed. Headline tone measured by a rule-based baseline: 2 positive, 10 neutral, 4 negative (mean score -0.04). The most recurring theme was \"home\".",
   "key_developments": [
     {
-      "text": "Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+      "text": "Britons keep gambling over their mortgages. They need help to get better odds | Phillip Inman",
       "kind": "source_attributed",
       "source_urls": [
-        "https://cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html"
+        "https://theguardian.com/business/2026/dec/12/britons-mortgage-interest-rates-government-bank-of-england"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-12T16:00:38Z"
+    },
+    {
+      "text": "Amazon\u2019s Fauna wants to build \u2018robots for everyone.\u2019 Its humanoids still have a way to go",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html"
       ],
       "publishers": [
         "CNBC"
       ],
       "important": true,
-      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
-      "published_at": "2026-12-11T22:29:18Z"
+      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
+      "published_at": "2026-12-12T13:00:01Z"
     },
     {
-      "text": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
+      "text": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
       "kind": "source_attributed",
       "source_urls": [
-        "https://nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html"
+        "https://cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
+      "published_at": "2026-12-12T12:06:27Z"
+    },
+    {
+      "text": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-12T12:00:35Z"
+    },
+    {
+      "text": "Silent deliveries and sodden packages: tales from Britain\u2019s parcel frontline",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/business/2026/dec/12/amazon-evri-couriers-britain-parcel-frontline"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
+      "published_at": "2026-12-12T12:00:34Z"
+    },
+    {
+      "text": "What\u2019s ruining grandma\u2019s recipes? It\u2019s probably Wall Street",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/us-news/2026/dec/12/wall-street-ruining-grandmas-recipes"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May influence investor sentiment; this briefing makes no price or return predictions.",
+      "published_at": "2026-12-12T12:00:33Z"
+    },
+    {
+      "text": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-12T11:22:22Z"
+    },
+    {
+      "text": "U.S. Trade and Tech Pressure on Asia Could Be Mexico\u2019s Opening",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html"
       ],
       "publishers": [
         "NYT"
       ],
       "important": true,
-      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
-      "published_at": "2026-12-11T22:01:54Z"
-    },
-    {
-      "text": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-      "kind": "source_attributed",
-      "source_urls": [
-        "https://bbc.co.uk/news/articles/c3qj51gwwv2eo?at_campaign=rss&at_medium=RSS"
-      ],
-      "publishers": [
-        "BBC"
-      ],
-      "important": true,
-      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
-      "published_at": "2026-12-11T21:49:15Z"
-    },
-    {
-      "text": "Ryanair reports data breach, affecting half a million passengers",
-      "kind": "source_attributed",
-      "source_urls": [
-        "https://bbc.co.uk/news/articles/cwgkl47djn35o?at_campaign=rss&at_medium=RSS"
-      ],
-      "publishers": [
-        "BBC"
-      ],
-      "important": true,
       "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
-      "published_at": "2026-12-11T21:22:27Z"
-    },
-    {
-      "text": "B&Q, Wickes and Travis Perkins websites shut in apparent cyber-attack",
-      "kind": "source_attributed",
-      "source_urls": [
-        "https://theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack"
-      ],
-      "publishers": [
-        "The Guardian"
-      ],
-      "important": true,
-      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
-      "published_at": "2026-12-11T20:15:10Z"
-    },
-    {
-      "text": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
-      "kind": "source_attributed",
-      "source_urls": [
-        "https://cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
-      ],
-      "publishers": [
-        "CNBC"
-      ],
-      "important": true,
-      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
-      "published_at": "2026-12-11T19:00:01Z"
-    },
-    {
-      "text": "Fraudster jailed after using false identities to avoid paying creditors nearly \u00a33m",
-      "kind": "source_attributed",
-      "source_urls": [
-        "https://theguardian.com/business/2026/dec/11/fraudster-jailed-alse-identities-creditors"
-      ],
-      "publishers": [
-        "The Guardian"
-      ],
-      "important": true,
-      "why_it_matters": "May inform views on growth, inflation or policy; it is not an economic forecast.",
-      "published_at": "2026-12-11T18:56:54Z"
-    },
-    {
-      "text": "myQ revises terms of service after seeking \u201cirrevocable\u201d rights to users\u2019 footage",
-      "kind": "source_attributed",
-      "source_urls": [
-        "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage"
-      ],
-      "publishers": [
-        "Ars Technica"
-      ],
-      "important": true,
-      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
-      "published_at": "2026-12-11T18:41:06Z"
+      "published_at": "2026-12-12T10:01:38Z"
     }
   ],
   "emerging_themes": [
     {
-      "name": "continue reading",
-      "article_count": 5,
-      "publishers": [
-        "The Guardian"
-      ],
-      "evidence": [
-        "https://theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack",
-        "https://theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
-        "https://theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs",
-        "https://theguardian.com/world/2026/dec/11/ireland-expensive-household-electricity-europe-datacentres",
-        "https://theguardian.com/world/2026/dec/11/japan-inflation-surging-prices-food-costs-christmas"
-      ],
-      "avg_sentiment": -0.031,
-      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
-    },
-    {
-      "name": "jensen huang",
-      "article_count": 5,
-      "publishers": [
-        "BBC",
-        "CNBC",
-        "NYT",
-        "The Guardian"
-      ],
-      "evidence": [
-        "https://cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
-        "https://bbc.co.uk/news/articles/c3qj51gwwv2eo?at_campaign=rss&at_medium=RSS",
-        "https://cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html",
-        "https://theguardian.com/technology/2026/dec/10/elizabeth-warren-oped-tech-jensen-huang",
-        "https://nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html"
-      ],
-      "avg_sentiment": -0.254,
-      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
-    },
-    {
-      "name": "nvidia",
-      "article_count": 7,
-      "publishers": [
-        "BBC",
-        "CNBC",
-        "NYT",
-        "The Guardian"
-      ],
-      "evidence": [
-        "https://cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
-        "https://bbc.co.uk/news/articles/c3qj51gwwv2eo?at_campaign=rss&at_medium=RSS",
-        "https://nytimes.com/2026/12/11/business/dealbook/nvidia-huang-chips-neoclouds.html",
-        "https://cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html",
-        "https://theguardian.com/technology/2026/dec/10/elizabeth-warren-oped-tech-jensen-huang"
-      ],
-      "avg_sentiment": -0.325,
-      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
-    },
-    {
-      "name": "national security",
+      "name": "home",
       "article_count": 4,
       "publishers": [
-        "BBC",
-        "NYT"
+        "CNBC",
+        "The Guardian"
       ],
       "evidence": [
-        "https://bbc.co.uk/news/articles/c3qj51gwwv2eo?at_campaign=rss&at_medium=RSS",
-        "https://nytimes.com/2026/12/11/business/dealbook/nvidia-huang-chips-neoclouds.html",
-        "https://bbc.co.uk/news/articles/cmglr31p7w87o?at_campaign=rss&at_medium=RSS",
-        "https://nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html"
+        "https://theguardian.com/business/2026/dec/12/britons-mortgage-interest-rates-government-bank-of-england",
+        "https://cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
+        "https://theguardian.com/business/2026/dec/12/amazon-evri-couriers-britain-parcel-frontline",
+        "https://theguardian.com/us-news/2026/dec/12/wall-street-ruining-grandmas-recipes"
       ],
-      "avg_sentiment": -0.354,
+      "avg_sentiment": -0.142,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "artificial intelligence",
+      "article_count": 2,
+      "publishers": [
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/business/2026/dec/12/britons-mortgage-interest-rates-government-bank-of-england",
+        "https://nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html"
+      ],
+      "avg_sentiment": -0.137,
       "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
     },
     {
       "name": "companies",
-      "article_count": 6,
+      "article_count": 3,
       "publishers": [
-        "CNBC",
-        "NYT",
         "The Guardian"
       ],
       "evidence": [
-        "https://theguardian.com/business/2026/dec/11/fraudster-jailed-alse-identities-creditors",
-        "https://nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html",
-        "https://theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks",
-        "https://theguardian.com/technology/2026/dec/10/elizabeth-warren-oped-tech-jensen-huang",
-        "https://cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html"
+        "https://theguardian.com/business/2026/dec/12/amazon-evri-couriers-britain-parcel-frontline",
+        "https://theguardian.com/us-news/2026/dec/12/wall-street-ruining-grandmas-recipes",
+        "https://theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks"
       ],
-      "avg_sentiment": -0.106,
+      "avg_sentiment": -0.099,
       "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
     },
     {
-      "name": "economy",
-      "article_count": 6,
+      "name": "britain",
+      "article_count": 3,
       "publishers": [
-        "BBC",
-        "NYT",
         "The Guardian"
       ],
       "evidence": [
-        "https://nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html",
-        "https://theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates",
-        "https://theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
-        "https://bbc.co.uk/news/articles/c34gnyrvexzpo?at_campaign=rss&at_medium=RSS",
-        "https://theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs"
+        "https://theguardian.com/business/2026/dec/12/britons-mortgage-interest-rates-government-bank-of-england",
+        "https://theguardian.com/business/2026/dec/12/amazon-evri-couriers-britain-parcel-frontline",
+        "https://theguardian.com/world/2026/dec/12/britains-ultra-orthodox-jews-attempting-to-bridge-growing-gap-with-digital-world"
       ],
-      "avg_sentiment": 0.01,
+      "avg_sentiment": -0.339,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "across",
+      "article_count": 3,
+      "publishers": [
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/business/2026/dec/12/britons-mortgage-interest-rates-government-bank-of-england",
+        "https://theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
+        "https://theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore"
+      ],
+      "avg_sentiment": -0.091,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "giant",
+      "article_count": 3,
+      "publishers": [
+        "BBC",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/artanddesign/2026/dec/12/jp-morgan-pyramid-canary-wharf-london-norman-foster-partners",
+        "https://theguardian.com/world/2026/dec/12/narendra-modi-praises-new-momentum-in-india-canada-ties-during-stadium-speech-to-thousands",
+        "https://bbc.co.uk/news/articles/cmn50nrwykewo?at_campaign=rss&at_medium=RSS"
+      ],
+      "avg_sentiment": 0.25,
       "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
     }
   ],
   "sentiment": {
     "engine": "lexicon-baseline-v1 (rule-based, VADER-inspired)",
-    "positive": 6,
-    "neutral": 19,
-    "negative": 22,
-    "mean_score": -0.146,
+    "positive": 2,
+    "neutral": 10,
+    "negative": 4,
+    "mean_score": -0.04,
     "disclaimer": "Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations."
   },
   "risks": [
-    "The Guardian reported a negative-toned story: Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war (https://theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates)",
-    "The Guardian reported a negative-toned story: Hargreaves Lansdown may face class action over cyber-attack; markets hit by AI and rate rise fears \u2013 as it happened (https://theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates)",
-    "The Guardian reported a negative-toned story: Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks (https://theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks)"
+    "The Guardian reported a negative-toned story: Britain\u2019s ultra-Orthodox Jews attempting to bridge growing gap with digital world (https://theguardian.com/world/2026/dec/12/britains-ultra-orthodox-jews-attempting-to-bridge-growing-gap-with-digital-world)",
+    "The Guardian reported a negative-toned story: What\u2019s ruining grandma\u2019s recipes? It\u2019s probably Wall Street (https://theguardian.com/us-news/2026/dec/12/wall-street-ruining-grandmas-recipes)",
+    "The Guardian reported a negative-toned story: Britons keep gambling over their mortgages. They need help to get better odds | Phillip Inman (https://theguardian.com/business/2026/dec/12/britons-mortgage-interest-rates-government-bank-of-england)"
   ],
   "uncertainties": [
     "Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.",
@@ -245,157 +226,188 @@
   ],
   "sources": [
     {
-      "id": "73594e9ea0a0ea4e",
-      "title": "Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
-      "publisher": "CNBC",
-      "url": "https://cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
-      "summary": "Nvidia\u2019s delayed quarterly filing has renewed scrutiny of President Donald Trump\u2019s role in Jensen Huang\u2019s return as CEO.",
-      "published_at": "2026-12-11T22:29:18Z",
-      "collected_at": "2026-12-12T00:19:36.897677Z",
-      "feed_name": "CNBC / Technology",
-      "topics": [
-        "ai"
-      ],
-      "sentiment_score": -0.5267,
-      "sentiment_label": "negative",
-      "suspicious": false
-    },
-    {
-      "id": "97a10ef90a48f263",
-      "title": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
-      "publisher": "NYT",
-      "url": "https://nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
-      "summary": "The number of states affected grew to at least 25 and some attributed the attacks to artificial intelligence.",
-      "published_at": "2026-12-11T22:01:54Z",
-      "collected_at": "2026-12-12T00:19:36.897677Z",
-      "feed_name": "NYT / Business",
+      "id": "dcffc8c0b8049602",
+      "title": "Britons keep gambling over their mortgages. They need help to get better odds | Phillip Inman",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/2026/dec/12/britons-mortgage-interest-rates-government-bank-of-england",
+      "summary": "Only joint action from the government and Bank of England can ease the squeeze of variable rate finance Britain has a gambling problem. And, as a nation of gamblers, we are running out of time and money with every throw of the dice. Across parts of the economy \u2013 from fixed energy tariffs to home loans \u2013 industries have been built around consumers\u2019 desire to bet on a deal coming good. Consumers look to price comparison websites and artificial intelligence as they attempt to make informed decision",
+      "published_at": "2026-12-12T16:00:38Z",
+      "collected_at": "2026-12-12T22:59:04.839245Z",
+      "feed_name": "The Guardian / Business",
       "topics": [
         "ai",
         "economy"
       ],
-      "sentiment_score": 0.0,
-      "sentiment_label": "neutral",
-      "suspicious": false
-    },
-    {
-      "id": "5defc83f5412ea9a",
-      "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-      "publisher": "BBC",
-      "url": "https://bbc.co.uk/news/articles/c3qj51gwwv2eo?at_campaign=rss&at_medium=RSS",
-      "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
-      "published_at": "2026-12-11T21:49:15Z",
-      "collected_at": "2026-12-12T00:19:36.897677Z",
-      "feed_name": "BBC / Business",
-      "topics": [
-        "ai"
-      ],
-      "sentiment_score": 0.0,
-      "sentiment_label": "neutral",
-      "suspicious": false
-    },
-    {
-      "id": "f6471290d6f6108d",
-      "title": "Ryanair reports data breach, affecting half a million passengers",
-      "publisher": "BBC",
-      "url": "https://bbc.co.uk/news/articles/cwgkl47djn35o?at_campaign=rss&at_medium=RSS",
-      "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
-      "published_at": "2026-12-11T21:22:27Z",
-      "collected_at": "2026-12-12T00:19:36.897677Z",
-      "feed_name": "BBC / Business",
-      "topics": [
-        "technology"
-      ],
-      "sentiment_score": -0.4939,
+      "sentiment_score": -0.2732,
       "sentiment_label": "negative",
       "suspicious": false
     },
     {
-      "id": "5959ed208408f21e",
-      "title": "B&Q, Wickes and Travis Perkins websites shut in apparent cyber-attack",
-      "publisher": "The Guardian",
-      "url": "https://theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack",
-      "summary": "Hacks, which also hit New Look, may have been by group specialising in data theft with aim of extorting ransom The websites of three of Britain\u2019s biggest DIY retailers have been shut down after what appears to be a coordinated cyber-attack. On Friday, the B&Q, Wickes and Travis Perkins websites were inaccessible for browsing or transactions, showing only holding messages. Continue reading...",
-      "published_at": "2026-12-11T20:15:10Z",
-      "collected_at": "2026-12-12T00:19:36.897677Z",
-      "feed_name": "The Guardian / Business",
-      "topics": [
-        "technology"
-      ],
-      "sentiment_score": 0.0,
-      "sentiment_label": "neutral",
-      "suspicious": false
-    },
-    {
-      "id": "1df67bcd67c3034a",
-      "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+      "id": "3d9bd38d49cb9385",
+      "title": "Amazon\u2019s Fauna wants to build \u2018robots for everyone.\u2019 Its humanoids still have a way to go",
       "publisher": "CNBC",
-      "url": "https://cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
-      "summary": "OpenAI's latest release lands roughly a month after the launch of GPT-6.2 Astra, which disappointed users.",
-      "published_at": "2026-12-11T19:00:01Z",
-      "collected_at": "2026-12-12T00:19:36.897677Z",
+      "url": "https://cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
+      "summary": "Fauna Robotics CEO Rob Cochran said the company's \"north star\" is to have a robot in every home.",
+      "published_at": "2026-12-12T13:00:01Z",
+      "collected_at": "2026-12-12T22:59:04.839245Z",
       "feed_name": "CNBC / Technology",
       "topics": [
-        "ai"
-      ],
-      "sentiment_score": 0.2023,
-      "sentiment_label": "positive",
-      "suspicious": false
-    },
-    {
-      "id": "62e987fab4be9b81",
-      "title": "Fraudster jailed after using false identities to avoid paying creditors nearly \u00a33m",
-      "publisher": "The Guardian",
-      "url": "https://theguardian.com/business/2026/dec/11/fraudster-jailed-alse-identities-creditors",
-      "summary": "Terence Kelly used fake names to run 50 pubs and invented having cancer in case described as \u2018abusive phoenixism at its absolute worst\u2019 A \u201cdevious and manipulative\u201d fraudster has been jailed for more than 10 years after using six false identities and inventing having cancer to avoid paying creditors \u00a32.9m. Terence Kelly, 42, used a series of fake names to run four companies operating about 50 pubs and deliberately avoid paying business rates, council tax, utility bills and taxes between 2012 and",
-      "published_at": "2026-12-11T18:56:54Z",
-      "collected_at": "2026-12-12T00:19:36.897677Z",
-      "feed_name": "The Guardian / Business",
-      "topics": [
-        "economy"
-      ],
-      "sentiment_score": -0.5106,
-      "sentiment_label": "negative",
-      "suspicious": false
-    },
-    {
-      "id": "3528236f6d588bc5",
-      "title": "myQ revises terms of service after seeking \u201cirrevocable\u201d rights to users\u2019 footage",
-      "publisher": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage",
-      "summary": "Previous terms forced users to allow their footage to be used for AI training.",
-      "published_at": "2026-12-11T18:41:06Z",
-      "collected_at": "2026-12-12T00:19:36.897677Z",
-      "feed_name": "Ars Technica / Main",
-      "topics": [
-        "ai"
+        "technology"
       ],
       "sentiment_score": 0.0,
       "sentiment_label": "neutral",
       "suspicious": false
     },
     {
-      "id": "5defc83f5412ea9a",
-      "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-      "publisher": "BBC",
-      "url": "https://bbc.co.uk/news/articles/c3qj51gwwv2eo?at_campaign=rss&at_medium=RSS",
-      "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
-      "published_at": "2026-12-11T21:49:15Z",
-      "collected_at": "2026-12-12T00:19:36.897677Z",
-      "feed_name": "BBC / Technology",
+      "id": "cb7ffc9bf67bbe09",
+      "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
+      "summary": "Cyber shortcomings appeared to allow a hacker access to passport scans, biometric data and travel records of dozens of high-profile people.",
+      "published_at": "2026-12-12T12:06:27Z",
+      "collected_at": "2026-12-12T22:59:04.839245Z",
+      "feed_name": "CNBC / Technology",
+      "topics": [
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "4433ec0beae40c4b",
+      "title": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry",
+      "summary": "Lawmakers have promised more scrutiny into Nvidia, but even after two Senate hearings, answers remain elusive Nvidia\u2019s CEO Jensen Huang sat with lawmakers once again this week to face questions on the global espionage scandal sparked by his affair with an alleged Chinese spy and his company\u2019s knowledge about illegal chip smuggling. As with his earlier hearings, Thursday\u2019s closed door session provided some fresh details about the saga while still leaving huge gaps in the overall understanding of ",
+      "published_at": "2026-12-12T12:00:35Z",
+      "collected_at": "2026-12-12T22:59:04.839245Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "a651ef31bc907183",
+      "title": "Silent deliveries and sodden packages: tales from Britain\u2019s parcel frontline",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/2026/dec/12/amazon-evri-couriers-britain-parcel-frontline",
+      "summary": "As the regulator Ofcom considers taking action to protect customers, readers reveal their battles with courier companies Diana has spent years taking in parcels that are not hers. Delivered by Amazon, the packages are addressed to a care home less than 200 metres from her home in a south Oxfordshire village. Yet they keep arriving at her front door. Continue reading...",
+      "published_at": "2026-12-12T12:00:34Z",
+      "collected_at": "2026-12-12T22:59:04.839245Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "918ec29a12523c87",
+      "title": "What\u2019s ruining grandma\u2019s recipes? It\u2019s probably Wall Street",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/us-news/2026/dec/12/wall-street-ruining-grandmas-recipes",
+      "summary": "As food companies find new ways to cut costs, US bakers are finding that ingredient changes and shrinking packaging is wreaking havoc on beloved family recipes Bernie remembers when her favorite recipe for a chocolate bundt cake required just a single box of cake mix. Adding in Kahl\u00faa liqueur and topping it with a homemade syrup turned a simple mixture into a divine treat. But over the years, Bernie, a palliative care practitioner and prolific home baker, has found her favorite brand, Betty Croc",
+      "published_at": "2026-12-12T12:00:33Z",
+      "collected_at": "2026-12-12T22:59:04.839245Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "markets"
+      ],
+      "sentiment_score": -0.296,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "6eaab9f8334d11ef",
+      "title": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
+      "summary": "Fresh reports of data breaches come shortly after Ryanair said customer data had been compromised A spate of data breaches has hit companies including Wizz Air, Jet2, Premier Inn and Gumtree, which have been the latest to report cyber-attacks. The development comes hours after Ryanair said private customer data had been compromised on a third-party platform, while there have been a string of similar breaches in the UK and across the world. Experts have warned that AI is making these attacks more",
+      "published_at": "2026-12-12T11:22:22Z",
+      "collected_at": "2026-12-12T22:59:04.839245Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "0e77cf08ad65df95",
+      "title": "U.S. Trade and Tech Pressure on Asia Could Be Mexico\u2019s Opening",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
+      "summary": "New U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China. Mexico hopes to gain.",
+      "published_at": "2026-12-12T10:01:38Z",
+      "collected_at": "2026-12-12T22:59:04.839245Z",
+      "feed_name": "NYT / Business",
+      "topics": [
+        "technology",
+        "economy"
+      ],
+      "sentiment_score": -0.1779,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "dcffc8c0b8049602",
+      "title": "Britons keep gambling over their mortgages. They need help to get better odds | Phillip Inman",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/2026/dec/12/britons-mortgage-interest-rates-government-bank-of-england",
+      "summary": "Only joint action from the government and Bank of England can ease the squeeze of variable rate finance Britain has a gambling problem. And, as a nation of gamblers, we are running out of time and money with every throw of the dice. Across parts of the economy \u2013 from fixed energy tariffs to home loans \u2013 industries have been built around consumers\u2019 desire to bet on a deal coming good. Consumers look to price comparison websites and artificial intelligence as they attempt to make informed decision",
+      "published_at": "2026-12-12T16:00:38Z",
+      "collected_at": "2026-12-12T22:59:04.839245Z",
+      "feed_name": "The Guardian / Economics",
       "topics": [],
       "sentiment_score": null,
       "sentiment_label": null,
       "suspicious": false
     },
     {
-      "id": "f6471290d6f6108d",
-      "title": "Ryanair reports data breach, affecting half a million passengers",
-      "publisher": "BBC",
-      "url": "https://bbc.co.uk/news/articles/cwgkl47djn35o?at_campaign=rss&at_medium=RSS",
-      "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
-      "published_at": "2026-12-11T21:22:27Z",
-      "collected_at": "2026-12-12T00:19:36.897677Z",
-      "feed_name": "BBC / Technology",
+      "id": "4433ec0beae40c4b",
+      "title": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry",
+      "summary": "Lawmakers have promised more scrutiny into Nvidia, but even after two Senate hearings, answers remain elusive Nvidia\u2019s CEO Jensen Huang sat with lawmakers once again this week to face questions on the global espionage scandal sparked by his affair with an alleged Chinese spy and his company\u2019s knowledge about illegal chip smuggling. As with his earlier hearings, Thursday\u2019s closed door session provided some fresh details about the saga while still leaving huge gaps in the overall understanding of ",
+      "published_at": "2026-12-12T12:00:35Z",
+      "collected_at": "2026-12-12T22:59:04.839245Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    },
+    {
+      "id": "a651ef31bc907183",
+      "title": "Silent deliveries and sodden packages: tales from Britain\u2019s parcel frontline",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/2026/dec/12/amazon-evri-couriers-britain-parcel-frontline",
+      "summary": "As the regulator Ofcom considers taking action to protect customers, readers reveal their battles with courier companies Diana has spent years taking in parcels that are not hers. Delivered by Amazon, the packages are addressed to a care home less than 200 metres from her home in a south Oxfordshire village. Yet they keep arriving at her front door. Continue reading...",
+      "published_at": "2026-12-12T12:00:34Z",
+      "collected_at": "2026-12-12T22:59:04.839245Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    },
+    {
+      "id": "6eaab9f8334d11ef",
+      "title": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
+      "summary": "Fresh reports of data breaches come shortly after Ryanair said customer data had been compromised A spate of data breaches has hit companies including Wizz Air, Jet2, Premier Inn and Gumtree, which have been the latest to report cyber-attacks. The development comes hours after Ryanair said private customer data had been compromised on a third-party platform, while there have been a string of similar breaches in the UK and across the world. Experts have warned that AI is making these attacks more",
+      "published_at": "2026-12-12T11:22:22Z",
+      "collected_at": "2026-12-12T22:59:04.839245Z",
+      "feed_name": "The Guardian / Technology",
       "topics": [],
       "sentiment_score": null,
       "sentiment_label": null,
@@ -406,67 +418,67 @@
     "passed": true,
     "checks": [
       {
-        "claim": "Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+        "claim": "Britons keep gambling over their mortgages. They need help to get better odds | Phillip Inman",
         "status": "supported",
         "detail": "attributed to a single publisher (uncorroborated)",
         "source_urls": [
-          "https://cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html"
+          "https://theguardian.com/business/2026/dec/12/britons-mortgage-interest-rates-government-bank-of-england"
         ]
       },
       {
-        "claim": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
+        "claim": "Amazon\u2019s Fauna wants to build \u2018robots for everyone.\u2019 Its humanoids still have a way to go",
         "status": "supported",
         "detail": "attributed to a single publisher (uncorroborated)",
         "source_urls": [
-          "https://nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html"
+          "https://cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html"
         ]
       },
       {
-        "claim": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+        "claim": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
         "status": "supported",
         "detail": "attributed to a single publisher (uncorroborated)",
         "source_urls": [
-          "https://bbc.co.uk/news/articles/c3qj51gwwv2eo?at_campaign=rss&at_medium=RSS"
+          "https://cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html"
         ]
       },
       {
-        "claim": "Ryanair reports data breach, affecting half a million passengers",
+        "claim": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
         "status": "supported",
         "detail": "attributed to a single publisher (uncorroborated)",
         "source_urls": [
-          "https://bbc.co.uk/news/articles/cwgkl47djn35o?at_campaign=rss&at_medium=RSS"
+          "https://theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry"
         ]
       },
       {
-        "claim": "B&Q, Wickes and Travis Perkins websites shut in apparent cyber-attack",
+        "claim": "Silent deliveries and sodden packages: tales from Britain\u2019s parcel frontline",
         "status": "supported",
         "detail": "attributed to a single publisher (uncorroborated)",
         "source_urls": [
-          "https://theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack"
+          "https://theguardian.com/business/2026/dec/12/amazon-evri-couriers-britain-parcel-frontline"
         ]
       },
       {
-        "claim": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+        "claim": "What\u2019s ruining grandma\u2019s recipes? It\u2019s probably Wall Street",
         "status": "supported",
         "detail": "attributed to a single publisher (uncorroborated)",
         "source_urls": [
-          "https://cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+          "https://theguardian.com/us-news/2026/dec/12/wall-street-ruining-grandmas-recipes"
         ]
       },
       {
-        "claim": "Fraudster jailed after using false identities to avoid paying creditors nearly \u00a33m",
+        "claim": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
         "status": "supported",
         "detail": "attributed to a single publisher (uncorroborated)",
         "source_urls": [
-          "https://theguardian.com/business/2026/dec/11/fraudster-jailed-alse-identities-creditors"
+          "https://theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks"
         ]
       },
       {
-        "claim": "myQ revises terms of service after seeking \u201cirrevocable\u201d rights to users\u2019 footage",
+        "claim": "U.S. Trade and Tech Pressure on Asia Could Be Mexico\u2019s Opening",
         "status": "supported",
         "detail": "attributed to a single publisher (uncorroborated)",
         "source_urls": [
-          "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage"
+          "https://nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html"
         ]
       }
     ],
@@ -474,7 +486,7 @@
     "revisions": 0,
     "unsupported_removed": 0
   },
-  "markdown": "# Market Intelligence Briefing - 2026-12-12\n\n**Reporting period:** 2026-12-11 00:19 UTC to 2026-12-12 00:19 UTC  \n**Topics:** ai, economy, markets, technology  \n**Generation mode:** Deterministic fallback (no LLM): extractive summaries and template text\n\n## Executive summary\n\nBetween 2026-12-11 00:19 UTC and 2026-12-12 00:19 UTC, 47 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 6 positive, 19 neutral, 22 negative (mean score -0.15). The most recurring theme was \"continue reading\".\n\n## Key developments\n\n1. **Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens** - _CNBC; 2026-12-11 22:29 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html)\n2. **Maryland Declares Emergency Amid Cyberattack on Unemployment Systems** - _NYT; 2026-12-11 22:01 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html)\n3. **Jensen Huang was unsure if he had security clearance. How is that possible?** - _BBC; 2026-12-11 21:49 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://bbc.co.uk/news/articles/c3qj51gwwv2eo?at_campaign=rss&at_medium=RSS)\n4. **Ryanair reports data breach, affecting half a million passengers** - _BBC; 2026-12-11 21:22 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://bbc.co.uk/news/articles/cwgkl47djn35o?at_campaign=rss&at_medium=RSS)\n5. **B&Q, Wickes and Travis Perkins websites shut in apparent cyber-attack** - _The Guardian; 2026-12-11 20:15 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack)\n6. **OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model** - _CNBC; 2026-12-11 19:00 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html)\n7. **Fraudster jailed after using false identities to avoid paying creditors nearly \u00a33m** - _The Guardian; 2026-12-11 18:56 UTC; single-source, attributed_  \n   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  \n   Sources: [1](https://theguardian.com/business/2026/dec/11/fraudster-jailed-alse-identities-creditors)\n8. **myQ revises terms of service after seeking \u201cirrevocable\u201d rights to users\u2019 footage** - _Ars Technica; 2026-12-11 18:41 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage)\n\n## Emerging themes\n\n- **continue reading** - 5 articles, 1 publisher(s), avg sentiment -0.03\n- **jensen huang** - 5 articles, 4 publisher(s), avg sentiment -0.25\n- **nvidia** - 7 articles, 4 publisher(s), avg sentiment -0.33\n- **national security** - 4 articles, 2 publisher(s), avg sentiment -0.35\n- **companies** - 6 articles, 3 publisher(s), avg sentiment -0.11\n- **economy** - 6 articles, 3 publisher(s), avg sentiment +0.01\n\n## Sentiment overview\n\nEngine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 6 / Neutral 19 / Negative 22; mean -0.15.\n\n_Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations._\n\n## Risks\n\n- The Guardian reported a negative-toned story: Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war (https://theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates)\n- The Guardian reported a negative-toned story: Hargreaves Lansdown may face class action over cyber-attack; markets hit by AI and rate rise fears \u2013 as it happened (https://theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates)\n- The Guardian reported a negative-toned story: Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks (https://theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks)\n\n## Uncertainties\n\n- Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.\n- Themes reflect recurring terms in this retrieval window only, not full market coverage.\n\n## Verification summary\n\nPassed: True; revisions: 0; unsupported claims removed: 0.\n\n## Source references\n\n- CNBC - [Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens](https://cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html) (2026-12-11 22:29 UTC; collected 2026-12-12 00:19 UTC)\n- NYT - [Maryland Declares Emergency Amid Cyberattack on Unemployment Systems](https://nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html) (2026-12-11 22:01 UTC; collected 2026-12-12 00:19 UTC)\n- BBC - [Jensen Huang was unsure if he had security clearance. How is that possible?](https://bbc.co.uk/news/articles/c3qj51gwwv2eo?at_campaign=rss&at_medium=RSS) (2026-12-11 21:49 UTC; collected 2026-12-12 00:19 UTC)\n- BBC - [Ryanair reports data breach, affecting half a million passengers](https://bbc.co.uk/news/articles/cwgkl47djn35o?at_campaign=rss&at_medium=RSS) (2026-12-11 21:22 UTC; collected 2026-12-12 00:19 UTC)\n- The Guardian - [B&Q, Wickes and Travis Perkins websites shut in apparent cyber-attack](https://theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack) (2026-12-11 20:15 UTC; collected 2026-12-12 00:19 UTC)\n- CNBC - [OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model](https://cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html) (2026-12-11 19:00 UTC; collected 2026-12-12 00:19 UTC)\n- The Guardian - [Fraudster jailed after using false identities to avoid paying creditors nearly \u00a33m](https://theguardian.com/business/2026/dec/11/fraudster-jailed-alse-identities-creditors) (2026-12-11 18:56 UTC; collected 2026-12-12 00:19 UTC)\n- Ars Technica - [myQ revises terms of service after seeking \u201cirrevocable\u201d rights to users\u2019 footage](https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage) (2026-12-11 18:41 UTC; collected 2026-12-12 00:19 UTC)\n- BBC - [Jensen Huang was unsure if he had security clearance. How is that possible?](https://bbc.co.uk/news/articles/c3qj51gwwv2eo?at_campaign=rss&at_medium=RSS) (2026-12-11 21:49 UTC; collected 2026-12-12 00:19 UTC)\n- BBC - [Ryanair reports data breach, affecting half a million passengers](https://bbc.co.uk/news/articles/cwgkl47djn35o?at_campaign=rss&at_medium=RSS) (2026-12-11 21:22 UTC; collected 2026-12-12 00:19 UTC)\n\n---\nHeadlines and links belong to their publishers; this report quotes only headlines and short extracts. Not investment advice.",
-  "email_draft": "Subject: Daily Market Intelligence Briefing - 2026-12-12\n\n[DRAFT - NOT SENT. Review before sending.]\n\nHello,\n\nBetween 2026-12-11 00:19 UTC and 2026-12-12 00:19 UTC, 47 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 6 positive, 19 neutral, 22 negative (mean score -0.15). The most recurring theme was \"continue reading\".\n\nKey developments:\n- Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens (CNBC) https://cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html\n- Maryland Declares Emergency Amid Cyberattack on Unemployment Systems (NYT) https://nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html\n- Jensen Huang was unsure if he had security clearance. How is that possible? (BBC) https://bbc.co.uk/news/articles/c3qj51gwwv2eo?at_campaign=rss&at_medium=RSS\n- Ryanair reports data breach, affecting half a million passengers (BBC) https://bbc.co.uk/news/articles/cwgkl47djn35o?at_campaign=rss&at_medium=RSS\n- B&Q, Wickes and Travis Perkins websites shut in apparent cyber-attack (The Guardian) https://theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack\n\nSentiment signals are analytical, not forecasts. Mode: Deterministic fallback (no LLM): extractive summaries and template text.\n\nRegards",
+  "markdown": "# Market Intelligence Briefing - 2026-12-12\n\n**Reporting period:** 2026-12-11 22:59 UTC to 2026-12-12 22:59 UTC  \n**Topics:** ai, economy, markets, technology  \n**Generation mode:** Deterministic fallback (no LLM): extractive summaries and template text\n\n## Executive summary\n\nBetween 2026-12-11 22:59 UTC and 2026-12-12 22:59 UTC, 16 unique articles from 4 publishers were reviewed. Headline tone measured by a rule-based baseline: 2 positive, 10 neutral, 4 negative (mean score -0.04). The most recurring theme was \"home\".\n\n## Key developments\n\n1. **Britons keep gambling over their mortgages. They need help to get better odds | Phillip Inman** - _The Guardian; 2026-12-12 16:00 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://theguardian.com/business/2026/dec/12/britons-mortgage-interest-rates-government-bank-of-england)\n2. **Amazon\u2019s Fauna wants to build \u2018robots for everyone.\u2019 Its humanoids still have a way to go** - _CNBC; 2026-12-12 13:00 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html)\n3. **Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds** - _CNBC; 2026-12-12 12:06 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html)\n4. **What did China get out of the Jensen Huang affair? The looming questions that need answers** - _The Guardian; 2026-12-12 12:00 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry)\n5. **Silent deliveries and sodden packages: tales from Britain\u2019s parcel frontline** - _The Guardian; 2026-12-12 12:00 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://theguardian.com/business/2026/dec/12/amazon-evri-couriers-britain-parcel-frontline)\n6. **What\u2019s ruining grandma\u2019s recipes? It\u2019s probably Wall Street** - _The Guardian; 2026-12-12 12:00 UTC; single-source, attributed_  \n   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  \n   Sources: [1](https://theguardian.com/us-news/2026/dec/12/wall-street-ruining-grandmas-recipes)\n7. **Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks** - _The Guardian; 2026-12-12 11:22 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks)\n8. **U.S. Trade and Tech Pressure on Asia Could Be Mexico\u2019s Opening** - _NYT; 2026-12-12 10:01 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html)\n\n## Emerging themes\n\n- **home** - 4 articles, 2 publisher(s), avg sentiment -0.14\n- **artificial intelligence** - 2 articles, 2 publisher(s), avg sentiment -0.14\n- **companies** - 3 articles, 1 publisher(s), avg sentiment -0.10\n- **britain** - 3 articles, 1 publisher(s), avg sentiment -0.34\n- **across** - 3 articles, 1 publisher(s), avg sentiment -0.09\n- **giant** - 3 articles, 2 publisher(s), avg sentiment +0.25\n\n## Sentiment overview\n\nEngine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 2 / Neutral 10 / Negative 4; mean -0.04.\n\n_Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations._\n\n## Risks\n\n- The Guardian reported a negative-toned story: Britain\u2019s ultra-Orthodox Jews attempting to bridge growing gap with digital world (https://theguardian.com/world/2026/dec/12/britains-ultra-orthodox-jews-attempting-to-bridge-growing-gap-with-digital-world)\n- The Guardian reported a negative-toned story: What\u2019s ruining grandma\u2019s recipes? It\u2019s probably Wall Street (https://theguardian.com/us-news/2026/dec/12/wall-street-ruining-grandmas-recipes)\n- The Guardian reported a negative-toned story: Britons keep gambling over their mortgages. They need help to get better odds | Phillip Inman (https://theguardian.com/business/2026/dec/12/britons-mortgage-interest-rates-government-bank-of-england)\n\n## Uncertainties\n\n- Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.\n- Themes reflect recurring terms in this retrieval window only, not full market coverage.\n\n## Verification summary\n\nPassed: True; revisions: 0; unsupported claims removed: 0.\n\n## Source references\n\n- The Guardian - [Britons keep gambling over their mortgages. They need help to get better odds | Phillip Inman](https://theguardian.com/business/2026/dec/12/britons-mortgage-interest-rates-government-bank-of-england) (2026-12-12 16:00 UTC; collected 2026-12-12 22:59 UTC)\n- CNBC - [Amazon\u2019s Fauna wants to build \u2018robots for everyone.\u2019 Its humanoids still have a way to go](https://cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html) (2026-12-12 13:00 UTC; collected 2026-12-12 22:59 UTC)\n- CNBC - [Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds](https://cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html) (2026-12-12 12:06 UTC; collected 2026-12-12 22:59 UTC)\n- The Guardian - [What did China get out of the Jensen Huang affair? The looming questions that need answers](https://theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry) (2026-12-12 12:00 UTC; collected 2026-12-12 22:59 UTC)\n- The Guardian - [Silent deliveries and sodden packages: tales from Britain\u2019s parcel frontline](https://theguardian.com/business/2026/dec/12/amazon-evri-couriers-britain-parcel-frontline) (2026-12-12 12:00 UTC; collected 2026-12-12 22:59 UTC)\n- The Guardian - [What\u2019s ruining grandma\u2019s recipes? It\u2019s probably Wall Street](https://theguardian.com/us-news/2026/dec/12/wall-street-ruining-grandmas-recipes) (2026-12-12 12:00 UTC; collected 2026-12-12 22:59 UTC)\n- The Guardian - [Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks](https://theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks) (2026-12-12 11:22 UTC; collected 2026-12-12 22:59 UTC)\n- NYT - [U.S. Trade and Tech Pressure on Asia Could Be Mexico\u2019s Opening](https://nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html) (2026-12-12 10:01 UTC; collected 2026-12-12 22:59 UTC)\n- The Guardian - [Britons keep gambling over their mortgages. They need help to get better odds | Phillip Inman](https://theguardian.com/business/2026/dec/12/britons-mortgage-interest-rates-government-bank-of-england) (2026-12-12 16:00 UTC; collected 2026-12-12 22:59 UTC)\n- The Guardian - [What did China get out of the Jensen Huang affair? The looming questions that need answers](https://theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry) (2026-12-12 12:00 UTC; collected 2026-12-12 22:59 UTC)\n- The Guardian - [Silent deliveries and sodden packages: tales from Britain\u2019s parcel frontline](https://theguardian.com/business/2026/dec/12/amazon-evri-couriers-britain-parcel-frontline) (2026-12-12 12:00 UTC; collected 2026-12-12 22:59 UTC)\n- The Guardian - [Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks](https://theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks) (2026-12-12 11:22 UTC; collected 2026-12-12 22:59 UTC)\n\n---\nHeadlines and links belong to their publishers; this report quotes only headlines and short extracts. Not investment advice.",
+  "email_draft": "Subject: Daily Market Intelligence Briefing - 2026-12-12\n\n[DRAFT - NOT SENT. Review before sending.]\n\nHello,\n\nBetween 2026-12-11 22:59 UTC and 2026-12-12 22:59 UTC, 16 unique articles from 4 publishers were reviewed. Headline tone measured by a rule-based baseline: 2 positive, 10 neutral, 4 negative (mean score -0.04). The most recurring theme was \"home\".\n\nKey developments:\n- Britons keep gambling over their mortgages. They need help to get better odds | Phillip Inman (The Guardian) https://theguardian.com/business/2026/dec/12/britons-mortgage-interest-rates-government-bank-of-england\n- Amazon\u2019s Fauna wants to build \u2018robots for everyone.\u2019 Its humanoids still have a way to go (CNBC) https://cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html\n- Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds (CNBC) https://cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html\n- What did China get out of the Jensen Huang affair? The looming questions that need answers (The Guardian) https://theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry\n- Silent deliveries and sodden packages: tales from Britain\u2019s parcel frontline (The Guardian) https://theguardian.com/business/2026/dec/12/amazon-evri-couriers-britain-parcel-frontline\n\nSentiment signals are analytical, not forecasts. Mode: Deterministic fallback (no LLM): extractive summaries and template text.\n\nRegards",
   "is_sample": false
 }
