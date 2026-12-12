@@ -1,0 +1,480 @@
+{
+  "id": "4ff803346a94",
+  "generated_at": "2026-12-12T00:19:36.897677Z",
+  "period_start": "2026-12-11T00:19:36.897677Z",
+  "period_end": "2026-12-12T00:19:36.897677Z",
+  "topics": [
+    "ai",
+    "economy",
+    "markets",
+    "technology"
+  ],
+  "mode": "deterministic_fallback",
+  "mode_label": "Deterministic fallback (no LLM): extractive summaries and template text",
+  "executive_summary": "Between 2026-12-11 00:19 UTC and 2026-12-12 00:19 UTC, 47 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 6 positive, 19 neutral, 22 negative (mean score -0.15). The most recurring theme was \"continue reading\".",
+  "key_developments": [
+    {
+      "text": "Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-11T22:29:18Z"
+    },
+    {
+      "text": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-11T22:01:54Z"
+    },
+    {
+      "text": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://bbc.co.uk/news/articles/c3qj51gwwv2eo?at_campaign=rss&at_medium=RSS"
+      ],
+      "publishers": [
+        "BBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-11T21:49:15Z"
+    },
+    {
+      "text": "Ryanair reports data breach, affecting half a million passengers",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://bbc.co.uk/news/articles/cwgkl47djn35o?at_campaign=rss&at_medium=RSS"
+      ],
+      "publishers": [
+        "BBC"
+      ],
+      "important": true,
+      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
+      "published_at": "2026-12-11T21:22:27Z"
+    },
+    {
+      "text": "B&Q, Wickes and Travis Perkins websites shut in apparent cyber-attack",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
+      "published_at": "2026-12-11T20:15:10Z"
+    },
+    {
+      "text": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-11T19:00:01Z"
+    },
+    {
+      "text": "Fraudster jailed after using false identities to avoid paying creditors nearly \u00a33m",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/business/2026/dec/11/fraudster-jailed-alse-identities-creditors"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May inform views on growth, inflation or policy; it is not an economic forecast.",
+      "published_at": "2026-12-11T18:56:54Z"
+    },
+    {
+      "text": "myQ revises terms of service after seeking \u201cirrevocable\u201d rights to users\u2019 footage",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage"
+      ],
+      "publishers": [
+        "Ars Technica"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-11T18:41:06Z"
+    }
+  ],
+  "emerging_themes": [
+    {
+      "name": "continue reading",
+      "article_count": 5,
+      "publishers": [
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack",
+        "https://theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
+        "https://theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs",
+        "https://theguardian.com/world/2026/dec/11/ireland-expensive-household-electricity-europe-datacentres",
+        "https://theguardian.com/world/2026/dec/11/japan-inflation-surging-prices-food-costs-christmas"
+      ],
+      "avg_sentiment": -0.031,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "jensen huang",
+      "article_count": 5,
+      "publishers": [
+        "BBC",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+        "https://bbc.co.uk/news/articles/c3qj51gwwv2eo?at_campaign=rss&at_medium=RSS",
+        "https://cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html",
+        "https://theguardian.com/technology/2026/dec/10/elizabeth-warren-oped-tech-jensen-huang",
+        "https://nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html"
+      ],
+      "avg_sentiment": -0.254,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "nvidia",
+      "article_count": 7,
+      "publishers": [
+        "BBC",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+        "https://bbc.co.uk/news/articles/c3qj51gwwv2eo?at_campaign=rss&at_medium=RSS",
+        "https://nytimes.com/2026/12/11/business/dealbook/nvidia-huang-chips-neoclouds.html",
+        "https://cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html",
+        "https://theguardian.com/technology/2026/dec/10/elizabeth-warren-oped-tech-jensen-huang"
+      ],
+      "avg_sentiment": -0.325,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "national security",
+      "article_count": 4,
+      "publishers": [
+        "BBC",
+        "NYT"
+      ],
+      "evidence": [
+        "https://bbc.co.uk/news/articles/c3qj51gwwv2eo?at_campaign=rss&at_medium=RSS",
+        "https://nytimes.com/2026/12/11/business/dealbook/nvidia-huang-chips-neoclouds.html",
+        "https://bbc.co.uk/news/articles/cmglr31p7w87o?at_campaign=rss&at_medium=RSS",
+        "https://nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html"
+      ],
+      "avg_sentiment": -0.354,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "companies",
+      "article_count": 6,
+      "publishers": [
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/business/2026/dec/11/fraudster-jailed-alse-identities-creditors",
+        "https://nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html",
+        "https://theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks",
+        "https://theguardian.com/technology/2026/dec/10/elizabeth-warren-oped-tech-jensen-huang",
+        "https://cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html"
+      ],
+      "avg_sentiment": -0.106,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "economy",
+      "article_count": 6,
+      "publishers": [
+        "BBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html",
+        "https://theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates",
+        "https://theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+        "https://bbc.co.uk/news/articles/c34gnyrvexzpo?at_campaign=rss&at_medium=RSS",
+        "https://theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs"
+      ],
+      "avg_sentiment": 0.01,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    }
+  ],
+  "sentiment": {
+    "engine": "lexicon-baseline-v1 (rule-based, VADER-inspired)",
+    "positive": 6,
+    "neutral": 19,
+    "negative": 22,
+    "mean_score": -0.146,
+    "disclaimer": "Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations."
+  },
+  "risks": [
+    "The Guardian reported a negative-toned story: Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war (https://theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates)",
+    "The Guardian reported a negative-toned story: Hargreaves Lansdown may face class action over cyber-attack; markets hit by AI and rate rise fears \u2013 as it happened (https://theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates)",
+    "The Guardian reported a negative-toned story: Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks (https://theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks)"
+  ],
+  "uncertainties": [
+    "Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.",
+    "Themes reflect recurring terms in this retrieval window only, not full market coverage."
+  ],
+  "sources": [
+    {
+      "id": "73594e9ea0a0ea4e",
+      "title": "Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+      "summary": "Nvidia\u2019s delayed quarterly filing has renewed scrutiny of President Donald Trump\u2019s role in Jensen Huang\u2019s return as CEO.",
+      "published_at": "2026-12-11T22:29:18Z",
+      "collected_at": "2026-12-12T00:19:36.897677Z",
+      "feed_name": "CNBC / Technology",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": -0.5267,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "97a10ef90a48f263",
+      "title": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
+      "summary": "The number of states affected grew to at least 25 and some attributed the attacks to artificial intelligence.",
+      "published_at": "2026-12-11T22:01:54Z",
+      "collected_at": "2026-12-12T00:19:36.897677Z",
+      "feed_name": "NYT / Business",
+      "topics": [
+        "ai",
+        "economy"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "5defc83f5412ea9a",
+      "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+      "publisher": "BBC",
+      "url": "https://bbc.co.uk/news/articles/c3qj51gwwv2eo?at_campaign=rss&at_medium=RSS",
+      "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+      "published_at": "2026-12-11T21:49:15Z",
+      "collected_at": "2026-12-12T00:19:36.897677Z",
+      "feed_name": "BBC / Business",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "f6471290d6f6108d",
+      "title": "Ryanair reports data breach, affecting half a million passengers",
+      "publisher": "BBC",
+      "url": "https://bbc.co.uk/news/articles/cwgkl47djn35o?at_campaign=rss&at_medium=RSS",
+      "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
+      "published_at": "2026-12-11T21:22:27Z",
+      "collected_at": "2026-12-12T00:19:36.897677Z",
+      "feed_name": "BBC / Business",
+      "topics": [
+        "technology"
+      ],
+      "sentiment_score": -0.4939,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "5959ed208408f21e",
+      "title": "B&Q, Wickes and Travis Perkins websites shut in apparent cyber-attack",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack",
+      "summary": "Hacks, which also hit New Look, may have been by group specialising in data theft with aim of extorting ransom The websites of three of Britain\u2019s biggest DIY retailers have been shut down after what appears to be a coordinated cyber-attack. On Friday, the B&Q, Wickes and Travis Perkins websites were inaccessible for browsing or transactions, showing only holding messages. Continue reading...",
+      "published_at": "2026-12-11T20:15:10Z",
+      "collected_at": "2026-12-12T00:19:36.897677Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "1df67bcd67c3034a",
+      "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+      "summary": "OpenAI's latest release lands roughly a month after the launch of GPT-6.2 Astra, which disappointed users.",
+      "published_at": "2026-12-11T19:00:01Z",
+      "collected_at": "2026-12-12T00:19:36.897677Z",
+      "feed_name": "CNBC / Technology",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": 0.2023,
+      "sentiment_label": "positive",
+      "suspicious": false
+    },
+    {
+      "id": "62e987fab4be9b81",
+      "title": "Fraudster jailed after using false identities to avoid paying creditors nearly \u00a33m",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/2026/dec/11/fraudster-jailed-alse-identities-creditors",
+      "summary": "Terence Kelly used fake names to run 50 pubs and invented having cancer in case described as \u2018abusive phoenixism at its absolute worst\u2019 A \u201cdevious and manipulative\u201d fraudster has been jailed for more than 10 years after using six false identities and inventing having cancer to avoid paying creditors \u00a32.9m. Terence Kelly, 42, used a series of fake names to run four companies operating about 50 pubs and deliberately avoid paying business rates, council tax, utility bills and taxes between 2012 and",
+      "published_at": "2026-12-11T18:56:54Z",
+      "collected_at": "2026-12-12T00:19:36.897677Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "economy"
+      ],
+      "sentiment_score": -0.5106,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "3528236f6d588bc5",
+      "title": "myQ revises terms of service after seeking \u201cirrevocable\u201d rights to users\u2019 footage",
+      "publisher": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage",
+      "summary": "Previous terms forced users to allow their footage to be used for AI training.",
+      "published_at": "2026-12-11T18:41:06Z",
+      "collected_at": "2026-12-12T00:19:36.897677Z",
+      "feed_name": "Ars Technica / Main",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "5defc83f5412ea9a",
+      "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+      "publisher": "BBC",
+      "url": "https://bbc.co.uk/news/articles/c3qj51gwwv2eo?at_campaign=rss&at_medium=RSS",
+      "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+      "published_at": "2026-12-11T21:49:15Z",
+      "collected_at": "2026-12-12T00:19:36.897677Z",
+      "feed_name": "BBC / Technology",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    },
+    {
+      "id": "f6471290d6f6108d",
+      "title": "Ryanair reports data breach, affecting half a million passengers",
+      "publisher": "BBC",
+      "url": "https://bbc.co.uk/news/articles/cwgkl47djn35o?at_campaign=rss&at_medium=RSS",
+      "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
+      "published_at": "2026-12-11T21:22:27Z",
+      "collected_at": "2026-12-12T00:19:36.897677Z",
+      "feed_name": "BBC / Technology",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    }
+  ],
+  "validation": {
+    "passed": true,
+    "checks": [
+      {
+        "claim": "Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html"
+        ]
+      },
+      {
+        "claim": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html"
+        ]
+      },
+      {
+        "claim": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://bbc.co.uk/news/articles/c3qj51gwwv2eo?at_campaign=rss&at_medium=RSS"
+        ]
+      },
+      {
+        "claim": "Ryanair reports data breach, affecting half a million passengers",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://bbc.co.uk/news/articles/cwgkl47djn35o?at_campaign=rss&at_medium=RSS"
+        ]
+      },
+      {
+        "claim": "B&Q, Wickes and Travis Perkins websites shut in apparent cyber-attack",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack"
+        ]
+      },
+      {
+        "claim": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+        ]
+      },
+      {
+        "claim": "Fraudster jailed after using false identities to avoid paying creditors nearly \u00a33m",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/business/2026/dec/11/fraudster-jailed-alse-identities-creditors"
+        ]
+      },
+      {
+        "claim": "myQ revises terms of service after seeking \u201cirrevocable\u201d rights to users\u2019 footage",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage"
+        ]
+      }
+    ],
+    "flags": [],
+    "revisions": 0,
+    "unsupported_removed": 0
+  },
+  "markdown": "# Market Intelligence Briefing - 2026-12-12\n\n**Reporting period:** 2026-12-11 00:19 UTC to 2026-12-12 00:19 UTC  \n**Topics:** ai, economy, markets, technology  \n**Generation mode:** Deterministic fallback (no LLM): extractive summaries and template text\n\n## Executive summary\n\nBetween 2026-12-11 00:19 UTC and 2026-12-12 00:19 UTC, 47 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 6 positive, 19 neutral, 22 negative (mean score -0.15). The most recurring theme was \"continue reading\".\n\n## Key developments\n\n1. **Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens** - _CNBC; 2026-12-11 22:29 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html)\n2. **Maryland Declares Emergency Amid Cyberattack on Unemployment Systems** - _NYT; 2026-12-11 22:01 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html)\n3. **Jensen Huang was unsure if he had security clearance. How is that possible?** - _BBC; 2026-12-11 21:49 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://bbc.co.uk/news/articles/c3qj51gwwv2eo?at_campaign=rss&at_medium=RSS)\n4. **Ryanair reports data breach, affecting half a million passengers** - _BBC; 2026-12-11 21:22 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://bbc.co.uk/news/articles/cwgkl47djn35o?at_campaign=rss&at_medium=RSS)\n5. **B&Q, Wickes and Travis Perkins websites shut in apparent cyber-attack** - _The Guardian; 2026-12-11 20:15 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack)\n6. **OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model** - _CNBC; 2026-12-11 19:00 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html)\n7. **Fraudster jailed after using false identities to avoid paying creditors nearly \u00a33m** - _The Guardian; 2026-12-11 18:56 UTC; single-source, attributed_  \n   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  \n   Sources: [1](https://theguardian.com/business/2026/dec/11/fraudster-jailed-alse-identities-creditors)\n8. **myQ revises terms of service after seeking \u201cirrevocable\u201d rights to users\u2019 footage** - _Ars Technica; 2026-12-11 18:41 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage)\n\n## Emerging themes\n\n- **continue reading** - 5 articles, 1 publisher(s), avg sentiment -0.03\n- **jensen huang** - 5 articles, 4 publisher(s), avg sentiment -0.25\n- **nvidia** - 7 articles, 4 publisher(s), avg sentiment -0.33\n- **national security** - 4 articles, 2 publisher(s), avg sentiment -0.35\n- **companies** - 6 articles, 3 publisher(s), avg sentiment -0.11\n- **economy** - 6 articles, 3 publisher(s), avg sentiment +0.01\n\n## Sentiment overview\n\nEngine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 6 / Neutral 19 / Negative 22; mean -0.15.\n\n_Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations._\n\n## Risks\n\n- The Guardian reported a negative-toned story: Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war (https://theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates)\n- The Guardian reported a negative-toned story: Hargreaves Lansdown may face class action over cyber-attack; markets hit by AI and rate rise fears \u2013 as it happened (https://theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates)\n- The Guardian reported a negative-toned story: Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks (https://theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks)\n\n## Uncertainties\n\n- Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.\n- Themes reflect recurring terms in this retrieval window only, not full market coverage.\n\n## Verification summary\n\nPassed: True; revisions: 0; unsupported claims removed: 0.\n\n## Source references\n\n- CNBC - [Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens](https://cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html) (2026-12-11 22:29 UTC; collected 2026-12-12 00:19 UTC)\n- NYT - [Maryland Declares Emergency Amid Cyberattack on Unemployment Systems](https://nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html) (2026-12-11 22:01 UTC; collected 2026-12-12 00:19 UTC)\n- BBC - [Jensen Huang was unsure if he had security clearance. How is that possible?](https://bbc.co.uk/news/articles/c3qj51gwwv2eo?at_campaign=rss&at_medium=RSS) (2026-12-11 21:49 UTC; collected 2026-12-12 00:19 UTC)\n- BBC - [Ryanair reports data breach, affecting half a million passengers](https://bbc.co.uk/news/articles/cwgkl47djn35o?at_campaign=rss&at_medium=RSS) (2026-12-11 21:22 UTC; collected 2026-12-12 00:19 UTC)\n- The Guardian - [B&Q, Wickes and Travis Perkins websites shut in apparent cyber-attack](https://theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack) (2026-12-11 20:15 UTC; collected 2026-12-12 00:19 UTC)\n- CNBC - [OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model](https://cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html) (2026-12-11 19:00 UTC; collected 2026-12-12 00:19 UTC)\n- The Guardian - [Fraudster jailed after using false identities to avoid paying creditors nearly \u00a33m](https://theguardian.com/business/2026/dec/11/fraudster-jailed-alse-identities-creditors) (2026-12-11 18:56 UTC; collected 2026-12-12 00:19 UTC)\n- Ars Technica - [myQ revises terms of service after seeking \u201cirrevocable\u201d rights to users\u2019 footage](https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage) (2026-12-11 18:41 UTC; collected 2026-12-12 00:19 UTC)\n- BBC - [Jensen Huang was unsure if he had security clearance. How is that possible?](https://bbc.co.uk/news/articles/c3qj51gwwv2eo?at_campaign=rss&at_medium=RSS) (2026-12-11 21:49 UTC; collected 2026-12-12 00:19 UTC)\n- BBC - [Ryanair reports data breach, affecting half a million passengers](https://bbc.co.uk/news/articles/cwgkl47djn35o?at_campaign=rss&at_medium=RSS) (2026-12-11 21:22 UTC; collected 2026-12-12 00:19 UTC)\n\n---\nHeadlines and links belong to their publishers; this report quotes only headlines and short extracts. Not investment advice.",
+  "email_draft": "Subject: Daily Market Intelligence Briefing - 2026-12-12\n\n[DRAFT - NOT SENT. Review before sending.]\n\nHello,\n\nBetween 2026-12-11 00:19 UTC and 2026-12-12 00:19 UTC, 47 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 6 positive, 19 neutral, 22 negative (mean score -0.15). The most recurring theme was \"continue reading\".\n\nKey developments:\n- Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens (CNBC) https://cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html\n- Maryland Declares Emergency Amid Cyberattack on Unemployment Systems (NYT) https://nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html\n- Jensen Huang was unsure if he had security clearance. How is that possible? (BBC) https://bbc.co.uk/news/articles/c3qj51gwwv2eo?at_campaign=rss&at_medium=RSS\n- Ryanair reports data breach, affecting half a million passengers (BBC) https://bbc.co.uk/news/articles/cwgkl47djn35o?at_campaign=rss&at_medium=RSS\n- B&Q, Wickes and Travis Perkins websites shut in apparent cyber-attack (The Guardian) https://theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack\n\nSentiment signals are analytical, not forecasts. Mode: Deterministic fallback (no LLM): extractive summaries and template text.\n\nRegards",
+  "is_sample": false
+}

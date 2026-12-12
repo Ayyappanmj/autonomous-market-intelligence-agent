@@ -1,60 +1,60 @@
-# Market Intelligence Briefing - 2026-12-10
+# Market Intelligence Briefing - 2026-12-12
 
-**Reporting period:** 2026-12-09 23:54 UTC to 2026-12-10 23:54 UTC  
+**Reporting period:** 2026-12-11 00:19 UTC to 2026-12-12 00:19 UTC  
 **Topics:** ai, economy, markets, technology  
 **Generation mode:** Deterministic fallback (no LLM): extractive summaries and template text
 
 ## Executive summary
 
-Between 2026-12-09 23:54 UTC and 2026-12-10 23:54 UTC, 50 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 12 positive, 16 neutral, 22 negative (mean score -0.09). The most recurring theme was "nvidia".
+Between 2026-12-11 00:19 UTC and 2026-12-12 00:19 UTC, 47 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 6 positive, 19 neutral, 22 negative (mean score -0.15). The most recurring theme was "continue reading".
 
 ## Key developments
 
-1. **State Unemployment Benefits Systems Are Hit in Cyberattack** - _NYT; 2026-12-10 23:37 UTC; single-source, attributed_  
-   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  
-   Sources: [1](https://nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html)
-2. **Healey refuses to pledge public sector pay rises in line with inflation next year** - _The Guardian; 2026-12-10 23:21 UTC; single-source, attributed_  
-   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  
-   Sources: [1](https://theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year)
-3. **Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'** - _CNBC; 2026-12-10 23:09 UTC; single-source, attributed_  
+1. **Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens** - _CNBC; 2026-12-11 22:29 UTC; single-source, attributed_  
+   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  
+   Sources: [1](https://cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html)
+2. **Maryland Declares Emergency Amid Cyberattack on Unemployment Systems** - _NYT; 2026-12-11 22:01 UTC; single-source, attributed_  
+   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  
+   Sources: [1](https://nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html)
+3. **Jensen Huang was unsure if he had security clearance. How is that possible?** - _BBC; 2026-12-11 21:49 UTC; single-source, attributed_  
+   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  
+   Sources: [1](https://bbc.co.uk/news/articles/c3qj51gwwv2eo?at_campaign=rss&at_medium=RSS)
+4. **Ryanair reports data breach, affecting half a million passengers** - _BBC; 2026-12-11 21:22 UTC; single-source, attributed_  
    Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  
-   Sources: [1](https://cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html)
-4. **Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling** - _NYT; 2026-12-10 23:03 UTC; single-source, attributed_  
+   Sources: [1](https://bbc.co.uk/news/articles/cwgkl47djn35o?at_campaign=rss&at_medium=RSS)
+5. **B&Q, Wickes and Travis Perkins websites shut in apparent cyber-attack** - _The Guardian; 2026-12-11 20:15 UTC; single-source, attributed_  
+   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  
+   Sources: [1](https://theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack)
+6. **OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model** - _CNBC; 2026-12-11 19:00 UTC; single-source, attributed_  
    Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  
-   Sources: [1](https://nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html)
-5. **Nvidia’s Stock Erases Gains Since Jensen Huang’s Return** - _NYT; 2026-12-10 22:39 UTC; single-source, attributed_  
+   Sources: [1](https://cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html)
+7. **Fraudster jailed after using false identities to avoid paying creditors nearly £3m** - _The Guardian; 2026-12-11 18:56 UTC; single-source, attributed_  
+   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  
+   Sources: [1](https://theguardian.com/business/2026/dec/11/fraudster-jailed-alse-identities-creditors)
+8. **myQ revises terms of service after seeking “irrevocable” rights to users’ footage** - _Ars Technica; 2026-12-11 18:41 UTC; single-source, attributed_  
    Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  
-   Sources: [1](https://nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html)
-6. **Stocks Sink on Inflation Fears and Sign of A.I. Slowdown** - _NYT; 2026-12-10 22:11 UTC; single-source, attributed_  
-   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  
-   Sources: [1](https://nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html)
-7. **US stocks tumble amid fears over AI overspending and higher interest rates** - _The Guardian; 2026-12-10 22:02 UTC; single-source, attributed_  
-   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  
-   Sources: [1](https://theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise)
-8. **Chip export control bills in peril as House fails to advance defense authorization measure** - _CNBC; 2026-12-10 21:36 UTC; single-source, attributed_  
-   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  
-   Sources: [1](https://cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html)
+   Sources: [1](https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage)
 
 ## Emerging themes
 
-- **nvidia** - 13 articles, 4 publisher(s), avg sentiment -0.21
-- **jensen huang** - 6 articles, 3 publisher(s), avg sentiment -0.01
-- **inflation** - 8 articles, 3 publisher(s), avg sentiment -0.33
-- **security** - 6 articles, 3 publisher(s), avg sentiment -0.30
-- **company** - 6 articles, 4 publisher(s), avg sentiment -0.03
-- **chip** - 6 articles, 4 publisher(s), avg sentiment -0.22
+- **continue reading** - 5 articles, 1 publisher(s), avg sentiment -0.03
+- **jensen huang** - 5 articles, 4 publisher(s), avg sentiment -0.25
+- **nvidia** - 7 articles, 4 publisher(s), avg sentiment -0.33
+- **national security** - 4 articles, 2 publisher(s), avg sentiment -0.35
+- **companies** - 6 articles, 3 publisher(s), avg sentiment -0.11
+- **economy** - 6 articles, 3 publisher(s), avg sentiment +0.01
 
 ## Sentiment overview
 
-Engine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 12 / Neutral 16 / Negative 22; mean -0.09.
+Engine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 6 / Neutral 19 / Negative 22; mean -0.15.
 
 _Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations._
 
 ## Risks
 
-- The Guardian reported a negative-toned story: US stocks tumble amid fears over AI overspending and higher interest rates (https://theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise)
-- NYT reported a negative-toned story: Stocks Sink on Inflation Fears and Sign of A.I. Slowdown (https://nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html)
-- The Guardian reported a negative-toned story: UK firm Nscale halts work on Anthropic datacentre amid financing pressures (https://theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing)
+- The Guardian reported a negative-toned story: Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war (https://theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates)
+- The Guardian reported a negative-toned story: Hargreaves Lansdown may face class action over cyber-attack; markets hit by AI and rate rise fears – as it happened (https://theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates)
+- The Guardian reported a negative-toned story: Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks (https://theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks)
 
 ## Uncertainties
 
@@ -67,16 +67,16 @@ Passed: True; revisions: 0; unsupported claims removed: 0.
 
 ## Source references
 
-- NYT - [State Unemployment Benefits Systems Are Hit in Cyberattack](https://nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html) (2026-12-10 23:37 UTC; collected 2026-12-10 23:54 UTC)
-- The Guardian - [Healey refuses to pledge public sector pay rises in line with inflation next year](https://theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year) (2026-12-10 23:21 UTC; collected 2026-12-10 23:54 UTC)
-- CNBC - [Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'](https://cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html) (2026-12-10 23:09 UTC; collected 2026-12-10 23:54 UTC)
-- NYT - [Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling](https://nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html) (2026-12-10 23:03 UTC; collected 2026-12-10 23:54 UTC)
-- NYT - [Nvidia’s Stock Erases Gains Since Jensen Huang’s Return](https://nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html) (2026-12-10 22:39 UTC; collected 2026-12-10 23:54 UTC)
-- NYT - [Stocks Sink on Inflation Fears and Sign of A.I. Slowdown](https://nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html) (2026-12-10 22:11 UTC; collected 2026-12-10 23:54 UTC)
-- The Guardian - [US stocks tumble amid fears over AI overspending and higher interest rates](https://theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise) (2026-12-10 22:02 UTC; collected 2026-12-10 23:54 UTC)
-- CNBC - [Chip export control bills in peril as House fails to advance defense authorization measure](https://cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html) (2026-12-10 21:36 UTC; collected 2026-12-10 23:54 UTC)
-- The Guardian - [Healey refuses to pledge public sector pay rises in line with inflation next year](https://theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year) (2026-12-10 23:21 UTC; collected 2026-12-10 23:54 UTC)
-- NYT - [Nvidia’s Stock Erases Gains Since Jensen Huang’s Return](https://nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html) (2026-12-10 22:39 UTC; collected 2026-12-10 23:54 UTC)
+- CNBC - [Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens](https://cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html) (2026-12-11 22:29 UTC; collected 2026-12-12 00:19 UTC)
+- NYT - [Maryland Declares Emergency Amid Cyberattack on Unemployment Systems](https://nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html) (2026-12-11 22:01 UTC; collected 2026-12-12 00:19 UTC)
+- BBC - [Jensen Huang was unsure if he had security clearance. How is that possible?](https://bbc.co.uk/news/articles/c3qj51gwwv2eo?at_campaign=rss&at_medium=RSS) (2026-12-11 21:49 UTC; collected 2026-12-12 00:19 UTC)
+- BBC - [Ryanair reports data breach, affecting half a million passengers](https://bbc.co.uk/news/articles/cwgkl47djn35o?at_campaign=rss&at_medium=RSS) (2026-12-11 21:22 UTC; collected 2026-12-12 00:19 UTC)
+- The Guardian - [B&Q, Wickes and Travis Perkins websites shut in apparent cyber-attack](https://theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack) (2026-12-11 20:15 UTC; collected 2026-12-12 00:19 UTC)
+- CNBC - [OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model](https://cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html) (2026-12-11 19:00 UTC; collected 2026-12-12 00:19 UTC)
+- The Guardian - [Fraudster jailed after using false identities to avoid paying creditors nearly £3m](https://theguardian.com/business/2026/dec/11/fraudster-jailed-alse-identities-creditors) (2026-12-11 18:56 UTC; collected 2026-12-12 00:19 UTC)
+- Ars Technica - [myQ revises terms of service after seeking “irrevocable” rights to users’ footage](https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage) (2026-12-11 18:41 UTC; collected 2026-12-12 00:19 UTC)
+- BBC - [Jensen Huang was unsure if he had security clearance. How is that possible?](https://bbc.co.uk/news/articles/c3qj51gwwv2eo?at_campaign=rss&at_medium=RSS) (2026-12-11 21:49 UTC; collected 2026-12-12 00:19 UTC)
+- BBC - [Ryanair reports data breach, affecting half a million passengers](https://bbc.co.uk/news/articles/cwgkl47djn35o?at_campaign=rss&at_medium=RSS) (2026-12-11 21:22 UTC; collected 2026-12-12 00:19 UTC)
 
 ---
 Headlines and links belong to their publishers; this report quotes only headlines and short extracts. Not investment advice.
