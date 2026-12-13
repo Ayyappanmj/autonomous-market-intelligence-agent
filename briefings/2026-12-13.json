@@ -1,0 +1,450 @@
+{
+  "id": "20fe020f37b8",
+  "generated_at": "2026-12-13T22:43:10.616396Z",
+  "period_start": "2026-12-12T22:43:10.616396Z",
+  "period_end": "2026-12-13T22:43:10.616396Z",
+  "topics": [
+    "ai",
+    "economy",
+    "markets",
+    "technology"
+  ],
+  "mode": "deterministic_fallback",
+  "mode_label": "Deterministic fallback (no LLM): extractive summaries and template text",
+  "executive_summary": "Between 2026-12-12 22:43 UTC and 2026-12-13 22:43 UTC, 19 unique articles from 3 publishers were reviewed. Headline tone measured by a rule-based baseline: 2 positive, 14 neutral, 3 negative (mean score -0.07). The most recurring theme was \"people\".",
+  "key_developments": [
+    {
+      "text": "We\u2019ve tried everything to get off our phones. These 15 things work (and make great gifts)",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/thefilter-us/2026/nov/20/best-analog-holiday-gift-ideas"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
+      "published_at": "2026-12-13T22:15:47Z"
+    },
+    {
+      "text": "Healey indicates UK may seek to redefine defence spending to meet Nato target",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/politics/2026/dec/13/healey-indicates-uk-may-seek-to-redefine-defence-spending-to-meet-nato-target"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May inform views on growth, inflation or policy; it is not an economic forecast.",
+      "published_at": "2026-12-13T18:00:10Z"
+    },
+    {
+      "text": "Nvidia Saga Is a \u2018Game Changer\u2019 for Europe\u2019s Ties to the U.S. and China",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-13T16:23:19Z"
+    },
+    {
+      "text": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-13T15:46:31Z"
+    },
+    {
+      "text": "Bank of England expected to raise interest rates for second month in row",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May inform views on growth, inflation or policy; it is not an economic forecast.",
+      "published_at": "2026-12-13T15:00:07Z"
+    },
+    {
+      "text": "AI keeps stranding hikers in the wilderness: \u2018Talk to a human\u2019",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-13T15:00:07Z"
+    },
+    {
+      "text": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-13T14:50:37Z"
+    },
+    {
+      "text": "Putin to join G20 by video link, says Kremlin, as Trump prepares to host Miami summit",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May inform views on growth, inflation or policy; it is not an economic forecast.",
+      "published_at": "2026-12-13T12:11:11Z"
+    }
+  ],
+  "emerging_themes": [
+    {
+      "name": "people",
+      "article_count": 6,
+      "publishers": [
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+        "https://theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers",
+        "https://theguardian.com/business/2026/dec/13/economy-k-shaped-income-inequality",
+        "https://theguardian.com/books/2026/dec/13/can-we-afford-to-stop-growing",
+        "https://nytimes.com/2026/12/13/business/thats-ai-teens.html"
+      ],
+      "avg_sentiment": 0.064,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "leaders",
+      "article_count": 4,
+      "publishers": [
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+        "https://theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
+        "https://nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html",
+        "https://theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant"
+      ],
+      "avg_sentiment": 0.095,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "artificial intelligence",
+      "article_count": 2,
+      "publishers": [
+        "NYT"
+      ],
+      "evidence": [
+        "https://nytimes.com/2026/12/13/business/thats-ai-teens.html",
+        "https://nytimes.com/2026/12/13/business/holiday-shopping-fraud-ai.html"
+      ],
+      "avg_sentiment": 0.0,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "continue reading",
+      "article_count": 2,
+      "publishers": [
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/politics/2026/dec/13/healey-indicates-uk-may-seek-to-redefine-defence-spending-to-meet-nato-target",
+        "https://theguardian.com/technology/2026/dec/13/download-fake-google-play-store-apps-cost-scam-roblox-paypal-netflix"
+      ],
+      "avg_sentiment": 0.0,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "chief executive",
+      "article_count": 2,
+      "publishers": [
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/uk-news/2026/dec/13/unions-clash-business-lobby-talks-zero-hours-contract-ban",
+        "https://nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html"
+      ],
+      "avg_sentiment": -0.401,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "energy bills",
+      "article_count": 2,
+      "publishers": [
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row",
+        "https://theguardian.com/books/2026/dec/13/can-we-afford-to-stop-growing"
+      ],
+      "avg_sentiment": -0.164,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    }
+  ],
+  "sentiment": {
+    "engine": "lexicon-baseline-v1 (rule-based, VADER-inspired)",
+    "positive": 2,
+    "neutral": 14,
+    "negative": 3,
+    "mean_score": -0.071,
+    "disclaimer": "Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations."
+  },
+  "risks": [
+    "The Guardian reported a negative-toned story: Unions clash with business lobby over proposed talks on zero-hours contract ban (https://theguardian.com/uk-news/2026/dec/13/unions-clash-business-lobby-talks-zero-hours-contract-ban)",
+    "The Guardian reported a negative-toned story: Bank of England expected to raise interest rates for second month in row (https://theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row)",
+    "CNBC reported a negative-toned story: What is neuralese? Why Microsoft is worried about how AI agents communicate (https://cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html)"
+  ],
+  "uncertainties": [
+    "Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.",
+    "Themes reflect recurring terms in this retrieval window only, not full market coverage."
+  ],
+  "sources": [
+    {
+      "id": "bdafd45468f50934",
+      "title": "We\u2019ve tried everything to get off our phones. These 15 things work (and make great gifts)",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/thefilter-us/2026/nov/20/best-analog-holiday-gift-ideas",
+      "summary": "Our favorite screen alternatives, including guided watercolor books, jigsaw puzzles and a Mexican cookbook The best holiday gifts \u2013 obsessively tested Logging off is en vogue. From touting analog bags to playing vinyl records , many of us are tired of living life behind a screen. So 2026 may be the ideal year to gift some low-tech entertainment instead of the newest iPhone. These days, we\u2019re all trying to connect with the \u201creal world\u201d more, and the latest string of tech outages has been a good n",
+      "published_at": "2026-12-13T22:15:47Z",
+      "collected_at": "2026-12-13T22:43:10.616396Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "14a1362c438bcec3",
+      "title": "Healey indicates UK may seek to redefine defence spending to meet Nato target",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/politics/2026/dec/13/healey-indicates-uk-may-seek-to-redefine-defence-spending-to-meet-nato-target",
+      "summary": "Chancellor says Britain in discussions with alliance as he prepares pathway to 3.5% of GDP on defence by 2035 John Healey has indicated that the UK could seek to redefine spending on defence as it prepares to set a pathway to meeting the Nato target of 3.5% of gross domestic product by 2035. The chancellor said Britain was having discussions with the western defence alliance about the level, nature and definition of spending. Continue reading...",
+      "published_at": "2026-12-13T18:00:10Z",
+      "collected_at": "2026-12-13T22:43:10.616396Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "economy"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "4834b5d1c878f843",
+      "title": "Nvidia Saga Is a \u2018Game Changer\u2019 for Europe\u2019s Ties to the U.S. and China",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
+      "summary": "Europe has long been in the middle of superpower jockeying for tech supremacy. Now it\u2019s balancing its interests amid suspicions heightened by evidence of a lax U.S.",
+      "published_at": "2026-12-13T16:23:19Z",
+      "collected_at": "2026-12-13T22:43:10.616396Z",
+      "feed_name": "NYT / Technology",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "644278471c36e875",
+      "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+      "summary": "Anthropic CEO Dario Amodei said people in the chip and software industries, like Jensen Huang and Mark Zuckerberg, don't understand the nature of AI systems.",
+      "published_at": "2026-12-13T15:46:31Z",
+      "collected_at": "2026-12-13T22:43:10.616396Z",
+      "feed_name": "CNBC / Technology",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "68e1f1254693e70d",
+      "title": "Bank of England expected to raise interest rates for second month in row",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row",
+      "summary": "Decision amid concerns about entrenched inflation comes as households also face steep rise in energy bills The Bank of England is expected to raise interest rates for a second time in as many months on Thursday for fear that inflation triggered by the war in the Middle East could become entrenched. In the run-up to a critical week for the UK economy, City traders predict the Bank will raise its base rate by a quarter of a percentage point to 4.25% in an effort to dampen growing inflationary pres",
+      "published_at": "2026-12-13T15:00:07Z",
+      "collected_at": "2026-12-13T22:43:10.616396Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "economy"
+      ],
+      "sentiment_score": -0.7096,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "fda329286c8f2317",
+      "title": "AI keeps stranding hikers in the wilderness: \u2018Talk to a human\u2019",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers",
+      "summary": "Search and rescue personnel worldwide are responding to incidents where people planned using chatbots \u2013 and got stuck This July, emergency responders rescued a hiker off Carson Peak after he had fallen 25 ft down the slope, breaking half of his ribs. A month later, a search and rescue team helped three college students down Mount Shasta after the climbers\u2019 planned 8-hr hike stretched into a two-day saga without adequate food or water. In October, a helicopter crew pulled a stranded hiker off Can",
+      "published_at": "2026-12-13T15:00:07Z",
+      "collected_at": "2026-12-13T22:43:10.616396Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "f3210ef49dc52236",
+      "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+      "summary": "Microsoft's recent warning about mounting AI risks included use of a term that describes AI invention of language beyond human comprehension: neuralese.",
+      "published_at": "2026-12-13T14:50:37Z",
+      "collected_at": "2026-12-13T22:43:10.616396Z",
+      "feed_name": "CNBC / Technology",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": -0.5574,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "25bb5341bfa66be5",
+      "title": "Putin to join G20 by video link, says Kremlin, as Trump prepares to host Miami summit",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
+      "summary": "US president says of Ukraine counterpart not being invited: \u2018Russia\u2019s a member of the G20, Zelenskyy\u2019s not\u2019 Vladimir Putin will attend the G20 summit by video link, the Kremlin has confirmed, as Donald Trump prepares to host a gathering in Florida overshadowed by a lack of concrete trade deals and the prospect of a Democrat-controlled Congress . Preparatory negotiations began on Friday for the end-of-year economic summit, and leaders or senior officials from about 35 countries will begin to arri",
+      "published_at": "2026-12-13T12:11:11Z",
+      "collected_at": "2026-12-13T22:43:10.616396Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "economy"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "68e1f1254693e70d",
+      "title": "Bank of England expected to raise interest rates for second month in row",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row",
+      "summary": "Decision amid concerns about entrenched inflation comes as households also face steep rise in energy bills The Bank of England is expected to raise interest rates for a second time in as many months on Thursday for fear that inflation triggered by the war in the Middle East could become entrenched. In the run-up to a critical week for the UK economy, City traders predict the Bank will raise its base rate by a quarter of a percentage point to 4.25% in an effort to dampen growing inflationary pres",
+      "published_at": "2026-12-13T15:00:07Z",
+      "collected_at": "2026-12-13T22:43:10.616396Z",
+      "feed_name": "The Guardian / Economics",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    }
+  ],
+  "validation": {
+    "passed": true,
+    "checks": [
+      {
+        "claim": "We\u2019ve tried everything to get off our phones. These 15 things work (and make great gifts)",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/thefilter-us/2026/nov/20/best-analog-holiday-gift-ideas"
+        ]
+      },
+      {
+        "claim": "Healey indicates UK may seek to redefine defence spending to meet Nato target",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/politics/2026/dec/13/healey-indicates-uk-may-seek-to-redefine-defence-spending-to-meet-nato-target"
+        ]
+      },
+      {
+        "claim": "Nvidia Saga Is a \u2018Game Changer\u2019 for Europe\u2019s Ties to the U.S. and China",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html"
+        ]
+      },
+      {
+        "claim": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html"
+        ]
+      },
+      {
+        "claim": "Bank of England expected to raise interest rates for second month in row",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row"
+        ]
+      },
+      {
+        "claim": "AI keeps stranding hikers in the wilderness: \u2018Talk to a human\u2019",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers"
+        ]
+      },
+      {
+        "claim": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html"
+        ]
+      },
+      {
+        "claim": "Putin to join G20 by video link, says Kremlin, as Trump prepares to host Miami summit",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump"
+        ]
+      }
+    ],
+    "flags": [],
+    "revisions": 0,
+    "unsupported_removed": 0
+  },
+  "markdown": "# Market Intelligence Briefing - 2026-12-13\n\n**Reporting period:** 2026-12-12 22:43 UTC to 2026-12-13 22:43 UTC  \n**Topics:** ai, economy, markets, technology  \n**Generation mode:** Deterministic fallback (no LLM): extractive summaries and template text\n\n## Executive summary\n\nBetween 2026-12-12 22:43 UTC and 2026-12-13 22:43 UTC, 19 unique articles from 3 publishers were reviewed. Headline tone measured by a rule-based baseline: 2 positive, 14 neutral, 3 negative (mean score -0.07). The most recurring theme was \"people\".\n\n## Key developments\n\n1. **We\u2019ve tried everything to get off our phones. These 15 things work (and make great gifts)** - _The Guardian; 2026-12-13 22:15 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://theguardian.com/thefilter-us/2026/nov/20/best-analog-holiday-gift-ideas)\n2. **Healey indicates UK may seek to redefine defence spending to meet Nato target** - _The Guardian; 2026-12-13 18:00 UTC; single-source, attributed_  \n   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  \n   Sources: [1](https://theguardian.com/politics/2026/dec/13/healey-indicates-uk-may-seek-to-redefine-defence-spending-to-meet-nato-target)\n3. **Nvidia Saga Is a \u2018Game Changer\u2019 for Europe\u2019s Ties to the U.S. and China** - _NYT; 2026-12-13 16:23 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html)\n4. **Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned** - _CNBC; 2026-12-13 15:46 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html)\n5. **Bank of England expected to raise interest rates for second month in row** - _The Guardian; 2026-12-13 15:00 UTC; single-source, attributed_  \n   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  \n   Sources: [1](https://theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row)\n6. **AI keeps stranding hikers in the wilderness: \u2018Talk to a human\u2019** - _The Guardian; 2026-12-13 15:00 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers)\n7. **What is neuralese? Why Microsoft is worried about how AI agents communicate** - _CNBC; 2026-12-13 14:50 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html)\n8. **Putin to join G20 by video link, says Kremlin, as Trump prepares to host Miami summit** - _The Guardian; 2026-12-13 12:11 UTC; single-source, attributed_  \n   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  \n   Sources: [1](https://theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump)\n\n## Emerging themes\n\n- **people** - 6 articles, 3 publisher(s), avg sentiment +0.06\n- **leaders** - 4 articles, 3 publisher(s), avg sentiment +0.10\n- **artificial intelligence** - 2 articles, 1 publisher(s), avg sentiment +0.00\n- **continue reading** - 2 articles, 1 publisher(s), avg sentiment +0.00\n- **chief executive** - 2 articles, 2 publisher(s), avg sentiment -0.40\n- **energy bills** - 2 articles, 1 publisher(s), avg sentiment -0.16\n\n## Sentiment overview\n\nEngine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 2 / Neutral 14 / Negative 3; mean -0.07.\n\n_Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations._\n\n## Risks\n\n- The Guardian reported a negative-toned story: Unions clash with business lobby over proposed talks on zero-hours contract ban (https://theguardian.com/uk-news/2026/dec/13/unions-clash-business-lobby-talks-zero-hours-contract-ban)\n- The Guardian reported a negative-toned story: Bank of England expected to raise interest rates for second month in row (https://theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row)\n- CNBC reported a negative-toned story: What is neuralese? Why Microsoft is worried about how AI agents communicate (https://cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html)\n\n## Uncertainties\n\n- Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.\n- Themes reflect recurring terms in this retrieval window only, not full market coverage.\n\n## Verification summary\n\nPassed: True; revisions: 0; unsupported claims removed: 0.\n\n## Source references\n\n- The Guardian - [We\u2019ve tried everything to get off our phones. These 15 things work (and make great gifts)](https://theguardian.com/thefilter-us/2026/nov/20/best-analog-holiday-gift-ideas) (2026-12-13 22:15 UTC; collected 2026-12-13 22:43 UTC)\n- The Guardian - [Healey indicates UK may seek to redefine defence spending to meet Nato target](https://theguardian.com/politics/2026/dec/13/healey-indicates-uk-may-seek-to-redefine-defence-spending-to-meet-nato-target) (2026-12-13 18:00 UTC; collected 2026-12-13 22:43 UTC)\n- NYT - [Nvidia Saga Is a \u2018Game Changer\u2019 for Europe\u2019s Ties to the U.S. and China](https://nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html) (2026-12-13 16:23 UTC; collected 2026-12-13 22:43 UTC)\n- CNBC - [Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned](https://cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html) (2026-12-13 15:46 UTC; collected 2026-12-13 22:43 UTC)\n- The Guardian - [Bank of England expected to raise interest rates for second month in row](https://theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row) (2026-12-13 15:00 UTC; collected 2026-12-13 22:43 UTC)\n- The Guardian - [AI keeps stranding hikers in the wilderness: \u2018Talk to a human\u2019](https://theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers) (2026-12-13 15:00 UTC; collected 2026-12-13 22:43 UTC)\n- CNBC - [What is neuralese? Why Microsoft is worried about how AI agents communicate](https://cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html) (2026-12-13 14:50 UTC; collected 2026-12-13 22:43 UTC)\n- The Guardian - [Putin to join G20 by video link, says Kremlin, as Trump prepares to host Miami summit](https://theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump) (2026-12-13 12:11 UTC; collected 2026-12-13 22:43 UTC)\n- The Guardian - [Bank of England expected to raise interest rates for second month in row](https://theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row) (2026-12-13 15:00 UTC; collected 2026-12-13 22:43 UTC)\n\n---\nHeadlines and links belong to their publishers; this report quotes only headlines and short extracts. Not investment advice.",
+  "email_draft": "Subject: Daily Market Intelligence Briefing - 2026-12-13\n\n[DRAFT - NOT SENT. Review before sending.]\n\nHello,\n\nBetween 2026-12-12 22:43 UTC and 2026-12-13 22:43 UTC, 19 unique articles from 3 publishers were reviewed. Headline tone measured by a rule-based baseline: 2 positive, 14 neutral, 3 negative (mean score -0.07). The most recurring theme was \"people\".\n\nKey developments:\n- We\u2019ve tried everything to get off our phones. These 15 things work (and make great gifts) (The Guardian) https://theguardian.com/thefilter-us/2026/nov/20/best-analog-holiday-gift-ideas\n- Healey indicates UK may seek to redefine defence spending to meet Nato target (The Guardian) https://theguardian.com/politics/2026/dec/13/healey-indicates-uk-may-seek-to-redefine-defence-spending-to-meet-nato-target\n- Nvidia Saga Is a \u2018Game Changer\u2019 for Europe\u2019s Ties to the U.S. and China (NYT) https://nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html\n- Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned (CNBC) https://cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html\n- Bank of England expected to raise interest rates for second month in row (The Guardian) https://theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row\n\nSentiment signals are analytical, not forecasts. Mode: Deterministic fallback (no LLM): extractive summaries and template text.\n\nRegards",
+  "is_sample": false
+}
