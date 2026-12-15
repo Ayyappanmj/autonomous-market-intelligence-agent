@@ -1,0 +1,468 @@
+{
+  "id": "d5aa0b9ceffd",
+  "generated_at": "2026-12-15T03:23:30.796775Z",
+  "period_start": "2026-12-14T03:23:30.796775Z",
+  "period_end": "2026-12-15T03:23:30.796775Z",
+  "topics": [
+    "ai",
+    "economy",
+    "markets",
+    "technology"
+  ],
+  "mode": "deterministic_fallback",
+  "mode_label": "Deterministic fallback (no LLM): extractive summaries and template text",
+  "executive_summary": "Between 2026-12-14 03:23 UTC and 2026-12-15 03:23 UTC, 57 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 9 positive, 27 neutral, 21 negative (mean score -0.12). The most recurring theme was \"data\".",
+  "key_developments": [
+    {
+      "text": "Warren Buffett Didn\u2019t Forget Employees, Journalists and a Bridge Partner in His Will",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May influence investor sentiment; this briefing makes no price or return predictions.",
+      "published_at": "2026-12-15T02:36:30Z"
+    },
+    {
+      "text": "States Sue Federal Regulator Over New Prediction Market Rule",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/14/business/sports-betting-states-cftc-prediction-markets.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May influence investor sentiment; this briefing makes no price or return predictions.",
+      "published_at": "2026-12-15T02:31:28Z"
+    },
+    {
+      "text": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-15T02:29:27Z"
+    },
+    {
+      "text": "China Wants to Encourage Spending, but Consumers Are Holding Back",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/14/business/china-retail-sales-slump.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May inform views on growth, inflation or policy; it is not an economic forecast.",
+      "published_at": "2026-12-15T02:28:49Z"
+    },
+    {
+      "text": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-15T00:30:14Z"
+    },
+    {
+      "text": "Will the Nvidia scandal help rival chip makers?",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://bbc.co.uk/news/articles/cr8682j969d2o?at_campaign=rss&at_medium=RSS"
+      ],
+      "publishers": [
+        "BBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-15T00:03:13Z"
+    },
+    {
+      "text": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
+      "published_at": "2026-12-14T23:51:05Z"
+    },
+    {
+      "text": "Jim Cramer says Wall Street is taking a Goldilocks approach to picking stocks",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/2026/12/14/cramer-wall-street-is-taking-a-goldilocks-approach-to-picking-stocks.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May influence investor sentiment; this briefing makes no price or return predictions.",
+      "published_at": "2026-12-14T23:41:07Z"
+    }
+  ],
+  "emerging_themes": [
+    {
+      "name": "data",
+      "article_count": 8,
+      "publishers": [
+        "Ars Technica",
+        "BBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/environment/2026/dec/14/what-makes-people-happy-research",
+        "https://theguardian.com/commentisfree/2026/dec/14/age-of-tech-dread-shift-to-analogue",
+        "https://nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
+        "https://bbc.co.uk/news/articles/cjkgk7zqvweqo?at_campaign=rss&at_medium=RSS",
+        "https://theguardian.com/business/live/2026/dec/14/bp-exits-north-sea-deal-meta-outages-facebook-instagram-whatsapp-latest-news-updates"
+      ],
+      "avg_sentiment": -0.012,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "trump",
+      "article_count": 7,
+      "publishers": [
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
+        "https://nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html",
+        "https://nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html",
+        "https://theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
+        "https://nytimes.com/2026/12/13/business/china-us-rare-earths.html"
+      ],
+      "avg_sentiment": -0.125,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "g20",
+      "article_count": 7,
+      "publishers": [
+        "BBC",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
+        "https://nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html",
+        "https://bbc.co.uk/news/videos/c6regrpnyv11o?at_campaign=rss&at_medium=RSS",
+        "https://theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
+        "https://cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html"
+      ],
+      "avg_sentiment": -0.174,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "instagram facebook",
+      "article_count": 4,
+      "publishers": [
+        "BBC",
+        "CNBC",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/business/live/2026/dec/14/bp-exits-north-sea-deal-meta-outages-facebook-instagram-whatsapp-latest-news-updates",
+        "https://cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+        "https://bbc.co.uk/news/articles/ckedq7xpxql7o?at_campaign=rss&at_medium=RSS",
+        "https://theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia"
+      ],
+      "avg_sentiment": -0.359,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "cyber-attack",
+      "article_count": 6,
+      "publishers": [
+        "BBC",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://bbc.co.uk/news/articles/c63rgez27zp9o?at_campaign=rss&at_medium=RSS",
+        "https://theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
+        "https://theguardian.com/business/live/2026/dec/14/bp-exits-north-sea-deal-meta-outages-facebook-instagram-whatsapp-latest-news-updates",
+        "https://theguardian.com/business/2026/dec/14/aj-bell-investment-platform-cyber-attack-hack-hargreaves-lansdown",
+        "https://theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector"
+      ],
+      "avg_sentiment": -0.098,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "latest",
+      "article_count": 6,
+      "publishers": [
+        "BBC",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://bbc.co.uk/news/articles/c63rgez27zp9o?at_campaign=rss&at_medium=RSS",
+        "https://theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
+        "https://theguardian.com/business/live/2026/dec/14/bp-exits-north-sea-deal-meta-outages-facebook-instagram-whatsapp-latest-news-updates",
+        "https://theguardian.com/business/2026/dec/14/aj-bell-investment-platform-cyber-attack-hack-hargreaves-lansdown",
+        "https://theguardian.com/business/2026/dec/14/virgin-media-o2-nexfibre-bid-broadband-firm-netomnia-blocked-cma"
+      ],
+      "avg_sentiment": -0.054,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    }
+  ],
+  "sentiment": {
+    "engine": "lexicon-baseline-v1 (rule-based, VADER-inspired)",
+    "positive": 9,
+    "neutral": 27,
+    "negative": 21,
+    "mean_score": -0.121,
+    "disclaimer": "Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations."
+  },
+  "risks": [
+    "The Guardian reported a negative-toned story: UK house prices could fall by 1% in 2027, Rightmove says (https://theguardian.com/business/2026/dec/14/uk-house-prices-could-fall-2027-rightmove-says)",
+    "The Guardian reported a negative-toned story: South East Water shelves cash plan as investors balk at regulatory uncertainty (https://theguardian.com/business/2026/dec/14/south-east-water-shelves-cash-plan-as-investors-balk-at-regulatory-uncertainty)",
+    "CNBC reported a negative-toned story: Microsoft president warns lack of public trust could hold back AI innovation (https://cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html)"
+  ],
+  "uncertainties": [
+    "Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.",
+    "Themes reflect recurring terms in this retrieval window only, not full market coverage."
+  ],
+  "sources": [
+    {
+      "id": "04d7b1fcd2ca324a",
+      "title": "Warren Buffett Didn\u2019t Forget Employees, Journalists and a Bridge Partner in His Will",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html",
+      "summary": "Most of the billionaire\u2019s wealth \u2014 and all of his Berkshire Hathaway stock \u2014 went to charity. But his will also spells out a range of beneficiaries.",
+      "published_at": "2026-12-15T02:36:30Z",
+      "collected_at": "2026-12-15T03:23:30.796775Z",
+      "feed_name": "NYT / Business",
+      "topics": [
+        "markets"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "4009bb16e7b74f25",
+      "title": "States Sue Federal Regulator Over New Prediction Market Rule",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/14/business/sports-betting-states-cftc-prediction-markets.html",
+      "summary": "In an escalating national legal battle, two dozen state attorneys general sued the Commodity Futures Trading Commission to challenge its authority over sports betting.",
+      "published_at": "2026-12-15T02:31:28Z",
+      "collected_at": "2026-12-15T03:23:30.796775Z",
+      "feed_name": "NYT / Business",
+      "topics": [
+        "markets"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "8fb72be2d19d2ab2",
+      "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
+      "summary": "Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance\u2019s national security adviser, spoke with a lawyer who was advising Nvidia\u2019s board, people with knowledge of the conversations said.",
+      "published_at": "2026-12-15T02:29:27Z",
+      "collected_at": "2026-12-15T03:23:30.796775Z",
+      "feed_name": "NYT / Technology",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "e3e28ed870d6fe7a",
+      "title": "China Wants to Encourage Spending, but Consumers Are Holding Back",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/14/business/china-retail-sales-slump.html",
+      "summary": "The waning effects of government subsidies are exposing the depth of the country\u2019s domestic economic troubles.",
+      "published_at": "2026-12-15T02:28:49Z",
+      "collected_at": "2026-12-15T03:23:30.796775Z",
+      "feed_name": "NYT / Business",
+      "topics": [
+        "economy"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "b41aaf533af7d6a4",
+      "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
+      "summary": "The internet may get a lot scarier before it gets safer, according to Cloudflare CEO Matthew Prince.",
+      "published_at": "2026-12-15T00:30:14Z",
+      "collected_at": "2026-12-15T03:23:30.796775Z",
+      "feed_name": "CNBC / Technology",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "f0e0a98762b2e07b",
+      "title": "Will the Nvidia scandal help rival chip makers?",
+      "publisher": "BBC",
+      "url": "https://bbc.co.uk/news/articles/cr8682j969d2o?at_campaign=rss&at_medium=RSS",
+      "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
+      "published_at": "2026-12-15T00:03:13Z",
+      "collected_at": "2026-12-15T03:23:30.796775Z",
+      "feed_name": "BBC / Business",
+      "topics": [
+        "ai",
+        "technology",
+        "markets"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "367b970818d3245f",
+      "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+      "summary": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
+      "published_at": "2026-12-14T23:51:05Z",
+      "collected_at": "2026-12-15T03:23:30.796775Z",
+      "feed_name": "CNBC / Technology",
+      "topics": [
+        "technology"
+      ],
+      "sentiment_score": 0.6597,
+      "sentiment_label": "positive",
+      "suspicious": false
+    },
+    {
+      "id": "1d9bd68fdc2bbc1d",
+      "title": "Jim Cramer says Wall Street is taking a Goldilocks approach to picking stocks",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/2026/12/14/cramer-wall-street-is-taking-a-goldilocks-approach-to-picking-stocks.html",
+      "summary": "Jim Cramer used the fairy tale of Goldilocks and the Three Bears to explain why investors are becoming particular about the stocks they're willing to own.",
+      "published_at": "2026-12-14T23:41:07Z",
+      "collected_at": "2026-12-15T03:23:30.796775Z",
+      "feed_name": "CNBC / Technology",
+      "topics": [
+        "markets"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "f0e0a98762b2e07b",
+      "title": "Will the Nvidia scandal help rival chip makers?",
+      "publisher": "BBC",
+      "url": "https://bbc.co.uk/news/articles/cr8682j969d2o?at_campaign=rss&at_medium=RSS",
+      "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
+      "published_at": "2026-12-15T00:03:13Z",
+      "collected_at": "2026-12-15T03:23:30.796775Z",
+      "feed_name": "BBC / Technology",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    }
+  ],
+  "validation": {
+    "passed": true,
+    "checks": [
+      {
+        "claim": "Warren Buffett Didn\u2019t Forget Employees, Journalists and a Bridge Partner in His Will",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html"
+        ]
+      },
+      {
+        "claim": "States Sue Federal Regulator Over New Prediction Market Rule",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/14/business/sports-betting-states-cftc-prediction-markets.html"
+        ]
+      },
+      {
+        "claim": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html"
+        ]
+      },
+      {
+        "claim": "China Wants to Encourage Spending, but Consumers Are Holding Back",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/14/business/china-retail-sales-slump.html"
+        ]
+      },
+      {
+        "claim": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html"
+        ]
+      },
+      {
+        "claim": "Will the Nvidia scandal help rival chip makers?",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://bbc.co.uk/news/articles/cr8682j969d2o?at_campaign=rss&at_medium=RSS"
+        ]
+      },
+      {
+        "claim": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+        ]
+      },
+      {
+        "claim": "Jim Cramer says Wall Street is taking a Goldilocks approach to picking stocks",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://cnbc.com/2026/12/14/cramer-wall-street-is-taking-a-goldilocks-approach-to-picking-stocks.html"
+        ]
+      }
+    ],
+    "flags": [],
+    "revisions": 0,
+    "unsupported_removed": 0
+  },
+  "markdown": "# Market Intelligence Briefing - 2026-12-15\n\n**Reporting period:** 2026-12-14 03:23 UTC to 2026-12-15 03:23 UTC  \n**Topics:** ai, economy, markets, technology  \n**Generation mode:** Deterministic fallback (no LLM): extractive summaries and template text\n\n## Executive summary\n\nBetween 2026-12-14 03:23 UTC and 2026-12-15 03:23 UTC, 57 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 9 positive, 27 neutral, 21 negative (mean score -0.12). The most recurring theme was \"data\".\n\n## Key developments\n\n1. **Warren Buffett Didn\u2019t Forget Employees, Journalists and a Bridge Partner in His Will** - _NYT; 2026-12-15 02:36 UTC; single-source, attributed_  \n   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  \n   Sources: [1](https://nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html)\n2. **States Sue Federal Regulator Over New Prediction Market Rule** - _NYT; 2026-12-15 02:31 UTC; single-source, attributed_  \n   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  \n   Sources: [1](https://nytimes.com/2026/12/14/business/sports-betting-states-cftc-prediction-markets.html)\n3. **2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang** - _NYT; 2026-12-15 02:29 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html)\n4. **China Wants to Encourage Spending, but Consumers Are Holding Back** - _NYT; 2026-12-15 02:28 UTC; single-source, attributed_  \n   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  \n   Sources: [1](https://nytimes.com/2026/12/14/business/china-retail-sales-slump.html)\n5. **Cloudflare CEO: AI will make the internet safer, but expect some disruption first** - _CNBC; 2026-12-15 00:30 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html)\n6. **Will the Nvidia scandal help rival chip makers?** - _BBC; 2026-12-15 00:03 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://bbc.co.uk/news/articles/cr8682j969d2o?at_campaign=rss&at_medium=RSS)\n7. **Oracle beats on earnings and guidance as cloud revenue jumps 80%** - _CNBC; 2026-12-14 23:51 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html)\n8. **Jim Cramer says Wall Street is taking a Goldilocks approach to picking stocks** - _CNBC; 2026-12-14 23:41 UTC; single-source, attributed_  \n   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  \n   Sources: [1](https://cnbc.com/2026/12/14/cramer-wall-street-is-taking-a-goldilocks-approach-to-picking-stocks.html)\n\n## Emerging themes\n\n- **data** - 8 articles, 4 publisher(s), avg sentiment -0.01\n- **trump** - 7 articles, 3 publisher(s), avg sentiment -0.12\n- **g20** - 7 articles, 4 publisher(s), avg sentiment -0.17\n- **instagram facebook** - 4 articles, 3 publisher(s), avg sentiment -0.36\n- **cyber-attack** - 6 articles, 2 publisher(s), avg sentiment -0.10\n- **latest** - 6 articles, 2 publisher(s), avg sentiment -0.05\n\n## Sentiment overview\n\nEngine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 9 / Neutral 27 / Negative 21; mean -0.12.\n\n_Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations._\n\n## Risks\n\n- The Guardian reported a negative-toned story: UK house prices could fall by 1% in 2027, Rightmove says (https://theguardian.com/business/2026/dec/14/uk-house-prices-could-fall-2027-rightmove-says)\n- The Guardian reported a negative-toned story: South East Water shelves cash plan as investors balk at regulatory uncertainty (https://theguardian.com/business/2026/dec/14/south-east-water-shelves-cash-plan-as-investors-balk-at-regulatory-uncertainty)\n- CNBC reported a negative-toned story: Microsoft president warns lack of public trust could hold back AI innovation (https://cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html)\n\n## Uncertainties\n\n- Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.\n- Themes reflect recurring terms in this retrieval window only, not full market coverage.\n\n## Verification summary\n\nPassed: True; revisions: 0; unsupported claims removed: 0.\n\n## Source references\n\n- NYT - [Warren Buffett Didn\u2019t Forget Employees, Journalists and a Bridge Partner in His Will](https://nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html) (2026-12-15 02:36 UTC; collected 2026-12-15 03:23 UTC)\n- NYT - [States Sue Federal Regulator Over New Prediction Market Rule](https://nytimes.com/2026/12/14/business/sports-betting-states-cftc-prediction-markets.html) (2026-12-15 02:31 UTC; collected 2026-12-15 03:23 UTC)\n- NYT - [2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang](https://nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html) (2026-12-15 02:29 UTC; collected 2026-12-15 03:23 UTC)\n- NYT - [China Wants to Encourage Spending, but Consumers Are Holding Back](https://nytimes.com/2026/12/14/business/china-retail-sales-slump.html) (2026-12-15 02:28 UTC; collected 2026-12-15 03:23 UTC)\n- CNBC - [Cloudflare CEO: AI will make the internet safer, but expect some disruption first](https://cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html) (2026-12-15 00:30 UTC; collected 2026-12-15 03:23 UTC)\n- BBC - [Will the Nvidia scandal help rival chip makers?](https://bbc.co.uk/news/articles/cr8682j969d2o?at_campaign=rss&at_medium=RSS) (2026-12-15 00:03 UTC; collected 2026-12-15 03:23 UTC)\n- CNBC - [Oracle beats on earnings and guidance as cloud revenue jumps 80%](https://cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html) (2026-12-14 23:51 UTC; collected 2026-12-15 03:23 UTC)\n- CNBC - [Jim Cramer says Wall Street is taking a Goldilocks approach to picking stocks](https://cnbc.com/2026/12/14/cramer-wall-street-is-taking-a-goldilocks-approach-to-picking-stocks.html) (2026-12-14 23:41 UTC; collected 2026-12-15 03:23 UTC)\n- BBC - [Will the Nvidia scandal help rival chip makers?](https://bbc.co.uk/news/articles/cr8682j969d2o?at_campaign=rss&at_medium=RSS) (2026-12-15 00:03 UTC; collected 2026-12-15 03:23 UTC)\n\n---\nHeadlines and links belong to their publishers; this report quotes only headlines and short extracts. Not investment advice.",
+  "email_draft": "Subject: Daily Market Intelligence Briefing - 2026-12-15\n\n[DRAFT - NOT SENT. Review before sending.]\n\nHello,\n\nBetween 2026-12-14 03:23 UTC and 2026-12-15 03:23 UTC, 57 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 9 positive, 27 neutral, 21 negative (mean score -0.12). The most recurring theme was \"data\".\n\nKey developments:\n- Warren Buffett Didn\u2019t Forget Employees, Journalists and a Bridge Partner in His Will (NYT) https://nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html\n- States Sue Federal Regulator Over New Prediction Market Rule (NYT) https://nytimes.com/2026/12/14/business/sports-betting-states-cftc-prediction-markets.html\n- 2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang (NYT) https://nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html\n- China Wants to Encourage Spending, but Consumers Are Holding Back (NYT) https://nytimes.com/2026/12/14/business/china-retail-sales-slump.html\n- Cloudflare CEO: AI will make the internet safer, but expect some disruption first (CNBC) https://cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html\n\nSentiment signals are analytical, not forecasts. Mode: Deterministic fallback (no LLM): extractive summaries and template text.\n\nRegards",
+  "is_sample": false
+}
