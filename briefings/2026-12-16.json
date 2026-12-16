@@ -1,8 +1,8 @@
 {
-  "id": "4ab5a69af633",
-  "generated_at": "2026-12-16T02:52:11.084559Z",
-  "period_start": "2026-12-15T02:52:11.084559Z",
-  "period_end": "2026-12-16T02:52:11.084559Z",
+  "id": "3b43ddac2b3d",
+  "generated_at": "2026-12-16T17:51:32.891499Z",
+  "period_start": "2026-12-15T17:51:32.891499Z",
+  "period_end": "2026-12-16T17:51:32.891499Z",
   "topics": [
     "ai",
     "economy",
@@ -11,230 +11,240 @@
   ],
   "mode": "deterministic_fallback",
   "mode_label": "Deterministic fallback (no LLM): extractive summaries and template text",
-  "executive_summary": "Between 2026-12-15 02:52 UTC and 2026-12-16 02:52 UTC, 41 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 8 positive, 23 neutral, 10 negative (mean score -0.04). The most recurring theme was \"market\".",
+  "executive_summary": "Between 2026-12-15 17:51 UTC and 2026-12-16 17:51 UTC, 60 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 9 positive, 37 neutral, 14 negative (mean score -0.08). The most recurring theme was \"nvidia\".",
   "key_developments": [
     {
-      "text": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-      "kind": "source_attributed",
+      "text": "Kourtney Kardashian Barker\u2019s gummy supplements brand sold for reported $1bn",
+      "kind": "verified_fact",
       "source_urls": [
-        "https://cnbc.com/2026/12/16/trump-xi-nvidia-huang.html"
+        "https://theguardian.com/business/2026/dec/16/kourtney-kardashian-barker-gummy-supplements-brand-lemme-sold-for-1bn",
+        "https://bbc.co.uk/news/articles/c3ewve4eqdrdo?at_campaign=rss&at_medium=RSS"
       ],
       "publishers": [
-        "CNBC"
+        "BBC",
+        "The Guardian"
       ],
       "important": true,
-      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
-      "published_at": "2026-12-16T01:14:13Z"
+      "why_it_matters": "May inform views on growth, inflation or policy; it is not an economic forecast.",
+      "published_at": "2026-12-16T12:25:49Z"
     },
     {
-      "text": "Media Is Tech and Tech Is Media. Whether That\u2019s Good for You Is an Open Question.",
+      "text": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
       "kind": "source_attributed",
       "source_urls": [
-        "https://nytimes.com/2026/12/15/business/media/tech-media-consolidation.html"
-      ],
-      "publishers": [
-        "NYT"
-      ],
-      "important": true,
-      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
-      "published_at": "2026-12-16T01:04:02Z"
-    },
-    {
-      "text": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
-      "kind": "source_attributed",
-      "source_urls": [
-        "https://nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html"
+        "https://nytimes.com/2026/12/16/technology/google-search-ai-schools.html"
       ],
       "publishers": [
         "NYT"
       ],
       "important": true,
       "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
-      "published_at": "2026-12-16T00:12:24Z"
+      "published_at": "2026-12-16T17:49:04Z"
     },
     {
-      "text": "The U.S. Has the Chips but China Controls the Robots",
+      "text": "US homebuilders\u2019 confidence falls to 15-year low in warning for 2027 economy",
       "kind": "source_attributed",
       "source_urls": [
-        "https://nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html"
-      ],
-      "publishers": [
-        "NYT"
-      ],
-      "important": true,
-      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
-      "published_at": "2026-12-15T23:47:53Z"
-    },
-    {
-      "text": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
-      "kind": "source_attributed",
-      "source_urls": [
-        "https://cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html"
-      ],
-      "publishers": [
-        "CNBC"
-      ],
-      "important": true,
-      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
-      "published_at": "2026-12-15T23:41:39Z"
-    },
-    {
-      "text": "Nvidia shares fall below $120 mark to lowest close since May 2025",
-      "kind": "source_attributed",
-      "source_urls": [
-        "https://cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html"
-      ],
-      "publishers": [
-        "CNBC"
-      ],
-      "important": true,
-      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
-      "published_at": "2026-12-15T23:16:22Z"
-    },
-    {
-      "text": "Watch: Trying out South Korea's free official AI chatbot",
-      "kind": "source_attributed",
-      "source_urls": [
-        "https://bbc.co.uk/news/videos/cwe9klvvydxyo?at_campaign=rss&at_medium=RSS"
-      ],
-      "publishers": [
-        "BBC"
-      ],
-      "important": true,
-      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
-      "published_at": "2026-12-15T23:08:57Z"
-    },
-    {
-      "text": "Trump rejects AI restrictions \u2018to protect brilliant geniuses\u2019 as UK seeks international safety pact",
-      "kind": "source_attributed",
-      "source_urls": [
-        "https://theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement"
+        "https://theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls"
       ],
       "publishers": [
         "The Guardian"
       ],
       "important": true,
+      "why_it_matters": "May influence investor sentiment; this briefing makes no price or return predictions.",
+      "published_at": "2026-12-16T17:28:12Z"
+    },
+    {
+      "text": "China Fends Off Another Push to Curb Its Cheap Exports",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May inform views on growth, inflation or policy; it is not an economic forecast.",
+      "published_at": "2026-12-16T17:01:08Z"
+    },
+    {
+      "text": "States Sue A.I. Companies Over \u2018Ultrahazardous Activity\u2019",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
       "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
-      "published_at": "2026-12-15T21:42:25Z"
+      "published_at": "2026-12-16T16:58:15Z"
+    },
+    {
+      "text": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-16T16:57:30Z"
+    },
+    {
+      "text": "Cut Off From Nvidia, China\u2019s A.I. Companies Fear Becoming \u2018Cannon Fodder\u2019",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-16T16:54:35Z"
+    },
+    {
+      "text": "Apple announces $8.5 billion deal with Micron for memory",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/2026/12/16/apple-micron-memory-deal.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
+      "published_at": "2026-12-16T16:42:26Z"
     }
   ],
   "emerging_themes": [
     {
-      "name": "market",
-      "article_count": 8,
+      "name": "nvidia",
+      "article_count": 12,
+      "publishers": [
+        "Ars Technica",
+        "BBC",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+        "https://nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
+        "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips",
+        "https://bbc.co.uk/news/articles/cm742kd8j9qyo?at_campaign=rss&at_medium=RSS",
+        "https://nytimes.com/2026/12/16/business/dealbook/nvidia-jensen-huang-affairs.html"
+      ],
+      "avg_sentiment": -0.085,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "jensen huang",
+      "article_count": 7,
+      "publishers": [
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+        "https://nytimes.com/2026/12/16/business/dealbook/nvidia-jensen-huang-affairs.html",
+        "https://cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+        "https://theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports",
+        "https://cnbc.com/2026/12/16/trump-xi-nvidia-huang.html"
+      ],
+      "avg_sentiment": -0.085,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "artificial intelligence",
+      "article_count": 5,
+      "publishers": [
+        "BBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+        "https://nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html",
+        "https://theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+        "https://nytimes.com/video/business/100000011327119/nvidia-chips-ai.html",
+        "https://bbc.co.uk/news/articles/c6kg7leedxvlo?at_campaign=rss&at_medium=RSS"
+      ],
+      "avg_sentiment": 0.076,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "technology",
+      "article_count": 7,
+      "publishers": [
+        "BBC",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html",
+        "https://theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+        "https://bbc.co.uk/news/articles/c8vg2xz9lwz0o?at_campaign=rss&at_medium=RSS",
+        "https://theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
+        "https://nytimes.com/video/business/100000011327119/nvidia-chips-ai.html"
+      ],
+      "avg_sentiment": -0.225,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "safety",
+      "article_count": 7,
+      "publishers": [
+        "BBC",
+        "CNBC",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+        "https://bbc.co.uk/news/articles/c3pw4glkp202o?at_campaign=rss&at_medium=RSS",
+        "https://cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+        "https://theguardian.com/society/2026/dec/16/gambling-website-rainbet-crypto-casino-safety-controls",
+        "https://theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china"
+      ],
+      "avg_sentiment": -0.212,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "trump",
+      "article_count": 7,
       "publishers": [
         "Ars Technica",
         "CNBC",
         "The Guardian"
       ],
       "evidence": [
-        "https://theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
-        "https://theguardian.com/business/2026/dec/15/south-east-waters-funding-flop-makes-it-clear-burnham-must-define-public-control",
-        "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets",
-        "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis",
-        "https://cnbc.com/2026/12/15/irregular-ai-funding-round.html"
+        "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips",
+        "https://cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
+        "https://cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
+        "https://theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
+        "https://cnbc.com/2026/12/16/trump-xi-nvidia-huang.html"
       ],
-      "avg_sentiment": 0.002,
-      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
-    },
-    {
-      "name": "continue reading",
-      "article_count": 4,
-      "publishers": [
-        "The Guardian"
-      ],
-      "evidence": [
-        "https://theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
-        "https://theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
-        "https://theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
-        "https://theguardian.com/money/2026/dec/15/short-dated-gilts-uk-savers-government-bonds-pay-less-tax-interest"
-      ],
-      "avg_sentiment": -0.246,
-      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
-    },
-    {
-      "name": "andy burnham",
-      "article_count": 4,
-      "publishers": [
-        "BBC",
-        "The Guardian"
-      ],
-      "evidence": [
-        "https://theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
-        "https://theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets",
-        "https://bbc.co.uk/news/articles/cm0ev0nq0e40o?at_campaign=rss&at_medium=RSS",
-        "https://theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology"
-      ],
-      "avg_sentiment": -0.227,
-      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
-    },
-    {
-      "name": "including",
-      "article_count": 6,
-      "publishers": [
-        "CNBC",
-        "The Guardian"
-      ],
-      "evidence": [
-        "https://cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
-        "https://theguardian.com/business/2026/dec/15/south-east-waters-funding-flop-makes-it-clear-burnham-must-define-public-control",
-        "https://theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
-        "https://theguardian.com/accenture/2026/dec/15/nhs-england-demands-recovery-plan-outsourcer-accenture-targets-missed",
-        "https://theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong"
-      ],
-      "avg_sentiment": 0.032,
-      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
-    },
-    {
-      "name": "tech",
-      "article_count": 6,
-      "publishers": [
-        "BBC",
-        "CNBC",
-        "NYT",
-        "The Guardian"
-      ],
-      "evidence": [
-        "https://nytimes.com/2026/12/15/business/media/tech-media-consolidation.html",
-        "https://bbc.co.uk/sounds/play/w3ct8jz0?at_campaign=rss&at_medium=RSS",
-        "https://nytimes.com/2026/12/15/business/vibeschooling-ai-college-students.html",
-        "https://cnbc.com/2026/12/15/trade-tensions-and-the-tech-trade-keep-investors-on-the-sidelines.html",
-        "https://theguardian.com/accenture/2026/dec/15/nhs-england-demands-recovery-plan-outsourcer-accenture-targets-missed"
-      ],
-      "avg_sentiment": 0.13,
-      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
-    },
-    {
-      "name": "company",
-      "article_count": 5,
-      "publishers": [
-        "CNBC",
-        "NYT",
-        "The Guardian"
-      ],
-      "evidence": [
-        "https://cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
-        "https://theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
-        "https://cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
-        "https://theguardian.com/business/2026/dec/15/south-east-waters-funding-flop-makes-it-clear-burnham-must-define-public-control",
-        "https://nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html"
-      ],
-      "avg_sentiment": -0.179,
+      "avg_sentiment": 0.055,
       "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
     }
   ],
   "sentiment": {
     "engine": "lexicon-baseline-v1 (rule-based, VADER-inspired)",
-    "positive": 8,
-    "neutral": 23,
-    "negative": 10,
-    "mean_score": -0.041,
+    "positive": 9,
+    "neutral": 37,
+    "negative": 14,
+    "mean_score": -0.076,
     "disclaimer": "Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations."
   },
   "risks": [
-    "The Guardian reported a negative-toned story: Hackers access Sainsbury\u2019s customers\u2019 personal data after cyber-attack (https://theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack)",
-    "NYT reported a negative-toned story: Microsoft Outage Affects Cloud Services, a Month After Major Disruption (https://nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html)",
-    "The Guardian reported a negative-toned story: SNP stands in way of Burnham\u2019s plan to water down UK electric vehicle target (https://theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets)"
+    "The Guardian reported a negative-toned story: As aggressive AI tech threatens to hack global systems, is the worst yet to come \u2013 and can we stop it? (https://theguardian.com/technology/2026/dec/16/ai-hacking-australia-cyber-attacks-explained)",
+    "The Guardian reported a negative-toned story: BT takeover of TalkTalk cleared by Lisa Nandy despite competition watchdog concerns (https://theguardian.com/business/2026/dec/16/bt-takeover-talktalk-cleared-lisa-nandy)",
+    "The Guardian reported a negative-toned story: US homebuilders\u2019 confidence falls to 15-year low in warning for 2027 economy (https://theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls)"
   ],
   "uncertainties": [
     "Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.",
@@ -242,16 +252,17 @@
   ],
   "sources": [
     {
-      "id": "0c10f8fe9152c7c6",
-      "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-      "publisher": "CNBC",
-      "url": "https://cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
-      "summary": "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
-      "published_at": "2026-12-16T01:14:13Z",
-      "collected_at": "2026-12-16T02:52:11.084559Z",
-      "feed_name": "CNBC / Technology",
+      "id": "97a660c6dcf51c25",
+      "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+      "summary": "Google agreed to allow students to use its search tools without its artificial intelligence features, part of a settlement with the Federal Trade Commission.",
+      "published_at": "2026-12-16T17:49:04Z",
+      "collected_at": "2026-12-16T17:51:32.891499Z",
+      "feed_name": "NYT / Business",
       "topics": [
         "ai",
+        "technology",
         "economy"
       ],
       "sentiment_score": 0.0,
@@ -259,62 +270,47 @@
       "suspicious": false
     },
     {
-      "id": "a64040e18b37a3af",
-      "title": "Media Is Tech and Tech Is Media. Whether That\u2019s Good for You Is an Open Question.",
-      "publisher": "NYT",
-      "url": "https://nytimes.com/2026/12/15/business/media/tech-media-consolidation.html",
-      "summary": "Our new media columnist looks at Silicon Valley\u2019s colonization of media and what\u2019s at stake for companies, creators and consumers.",
-      "published_at": "2026-12-16T01:04:02Z",
-      "collected_at": "2026-12-16T02:52:11.084559Z",
-      "feed_name": "NYT / Business",
+      "id": "b6032e2815b8ab93",
+      "title": "US homebuilders\u2019 confidence falls to 15-year low in warning for 2027 economy",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls",
+      "summary": "NAHB says confidence is at lowest level since December 2011 due to \u2018high mortgage rates and economic uncertainty\u2019 US homebuilder sentiment reached its 15-year low in December, missing analysts\u2019 expectations, despite the dip in mortgage interest rates. The National Association of Home \u200cBuilders/Wells Fargo Housing Market Index released on Wednesday showed builder confidence falling one point to 24 this month, the lowest level since December 2011. Analysts had forecast the index would remain uncha",
+      "published_at": "2026-12-16T17:28:12Z",
+      "collected_at": "2026-12-16T17:51:32.891499Z",
+      "feed_name": "The Guardian / Economics",
       "topics": [
-        "technology"
+        "markets",
+        "economy"
       ],
-      "sentiment_score": 0.0,
-      "sentiment_label": "neutral",
-      "suspicious": false
-    },
-    {
-      "id": "3d389311005caa55",
-      "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
-      "publisher": "NYT",
-      "url": "https://nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
-      "summary": "The chief executive of Nvidia disclosed more affairs last week, raising questions about apparent discrepancies under oath to congressional committees.",
-      "published_at": "2026-12-16T00:12:24Z",
-      "collected_at": "2026-12-16T02:52:11.084559Z",
-      "feed_name": "NYT / Business",
-      "topics": [
-        "ai"
-      ],
-      "sentiment_score": -0.296,
+      "sentiment_score": -0.7506,
       "sentiment_label": "negative",
       "suspicious": false
     },
     {
-      "id": "c14cb85da25ba004",
-      "title": "The U.S. Has the Chips but China Controls the Robots",
+      "id": "816e86bcfe8f8452",
+      "title": "China Fends Off Another Push to Curb Its Cheap Exports",
       "publisher": "NYT",
-      "url": "https://nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html",
-      "summary": "In a world in which supply chains are being weaponized, countries are looking for the next technological choke points that they can control.",
-      "published_at": "2026-12-15T23:47:53Z",
-      "collected_at": "2026-12-16T02:52:11.084559Z",
+      "url": "https://nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html",
+      "summary": "President Xi Jinping brushed off criticism of China\u2019s economic model at the Group of 20 summit and cast himself as a free trade evangelist.",
+      "published_at": "2026-12-16T17:01:08Z",
+      "collected_at": "2026-12-16T17:51:32.891499Z",
       "feed_name": "NYT / Business",
       "topics": [
-        "technology"
+        "economy"
       ],
       "sentiment_score": 0.0,
       "sentiment_label": "neutral",
       "suspicious": false
     },
     {
-      "id": "c031693212b86822",
-      "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
-      "publisher": "CNBC",
-      "url": "https://cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
-      "summary": "OpenAI CEO Sam Altman and President Greg Brockman will share their vision for safety standards and float a potential new federal agency focused on AI.",
-      "published_at": "2026-12-15T23:41:39Z",
-      "collected_at": "2026-12-16T02:52:11.084559Z",
-      "feed_name": "CNBC / Technology",
+      "id": "1c25550f57277e2f",
+      "title": "States Sue A.I. Companies Over \u2018Ultrahazardous Activity\u2019",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html",
+      "summary": "A group of states led by New Mexico urged a federal court to force OpenAI, Anthropic and others to more safely develop technology they compared to nuclear weapons.",
+      "published_at": "2026-12-16T16:58:15Z",
+      "collected_at": "2026-12-16T17:51:32.891499Z",
+      "feed_name": "NYT / Technology",
       "topics": [
         "ai"
       ],
@@ -323,52 +319,111 @@
       "suspicious": false
     },
     {
-      "id": "a6602c0b102cebea",
-      "title": "Nvidia shares fall below $120 mark to lowest close since May 2025",
+      "id": "7fbb5054b52768d4",
+      "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
       "publisher": "CNBC",
-      "url": "https://cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
-      "summary": "Nvidia shares fell 3.1% to $123.62, their lowest close since May 2025, erasing all gains since the company announced Jensen Huang\u2019s return as CEO.",
-      "published_at": "2026-12-15T23:16:22Z",
-      "collected_at": "2026-12-16T02:52:11.084559Z",
+      "url": "https://cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+      "summary": "Nvidia is already facing questions from Congress about the distribution and sales of its AI chips in the wake of the Jensen Huang scandal.",
+      "published_at": "2026-12-16T16:57:30Z",
+      "collected_at": "2026-12-16T17:51:32.891499Z",
       "feed_name": "CNBC / Technology",
       "topics": [
         "ai",
-        "markets"
+        "technology"
       ],
-      "sentiment_score": -0.296,
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "876eefcd718973b3",
+      "title": "Cut Off From Nvidia, China\u2019s A.I. Companies Fear Becoming \u2018Cannon Fodder\u2019",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
+      "summary": "With domestic chip design and manufacture falling short, businesspeople in China lament new U.S. restrictions on exporting chips.",
+      "published_at": "2026-12-16T16:54:35Z",
+      "collected_at": "2026-12-16T17:51:32.891499Z",
+      "feed_name": "NYT / Business",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": -0.6249,
       "sentiment_label": "negative",
       "suspicious": false
     },
     {
-      "id": "01436efe6f6abe46",
-      "title": "Watch: Trying out South Korea's free official AI chatbot",
-      "publisher": "BBC",
-      "url": "https://bbc.co.uk/news/videos/cwe9klvvydxyo?at_campaign=rss&at_medium=RSS",
-      "summary": "Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go.",
-      "published_at": "2026-12-15T23:08:57Z",
-      "collected_at": "2026-12-16T02:52:11.084559Z",
-      "feed_name": "BBC / Technology",
+      "id": "e52057127a19b95e",
+      "title": "Apple announces $8.5 billion deal with Micron for memory",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+      "summary": "Micron will manufacture specialty memory for Apple's cellular modems at its facility in Virginia.",
+      "published_at": "2026-12-16T16:42:26Z",
+      "collected_at": "2026-12-16T17:51:32.891499Z",
+      "feed_name": "CNBC / Technology",
       "topics": [
-        "ai"
+        "technology"
       ],
       "sentiment_score": 0.0,
       "sentiment_label": "neutral",
       "suspicious": false
     },
     {
-      "id": "217c5d76633a1b7d",
-      "title": "Trump rejects AI restrictions \u2018to protect brilliant geniuses\u2019 as UK seeks international safety pact",
+      "id": "ebf0bd822cdb9df7",
+      "title": "Kourtney Kardashian Barker\u2019s gummy supplements brand sold for reported $1bn",
       "publisher": "The Guardian",
-      "url": "https://theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
-      "summary": "Andy Burnham has promised agreement will be voluntary as the US expresses misgivings over regulations Andy Burnham has promised the UK is seeking only voluntary agreement on AI safety standards after the US expressed deep misgivings about the international pact the prime minister hopes to broker at the UK\u2019s G20 summit. Donald Trump formally handed over the presidency of the G20 to the UK on Tuesday, giving Burnham a ceremonial gavel. Continue reading...",
-      "published_at": "2026-12-15T21:42:25Z",
-      "collected_at": "2026-12-16T02:52:11.084559Z",
-      "feed_name": "The Guardian / Technology",
+      "url": "https://theguardian.com/business/2026/dec/16/kourtney-kardashian-barker-gummy-supplements-brand-lemme-sold-for-1bn",
+      "summary": "Lemme, which the reality TV star co-founded in 2022, is bought by German rival The Quality Group Business live \u2013 latest updates The reality TV star Kourtney Kardashian Barker has sold her Lemme vitamin and supplement brand for a reported $1bn (\u00a3780m). The brand, which is known for its brightly coloured, squishy gummies , was bought by its German rival The Quality Group (TQG) for an undisclosed price, although the deal was valued at about $1bn by the US trade publication Women\u2019s Wear Daily. Conti",
+      "published_at": "2026-12-16T12:25:49Z",
+      "collected_at": "2026-12-16T17:51:32.891499Z",
+      "feed_name": "The Guardian / Business",
       "topics": [
-        "ai"
+        "economy"
       ],
       "sentiment_score": 0.0,
       "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "97a660c6dcf51c25",
+      "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+      "summary": "Google agreed to allow students to use its search tools without its artificial intelligence features, part of a settlement with the Federal Trade Commission.",
+      "published_at": "2026-12-16T17:49:04Z",
+      "collected_at": "2026-12-16T17:51:32.891499Z",
+      "feed_name": "NYT / Technology",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    },
+    {
+      "id": "876eefcd718973b3",
+      "title": "Cut Off From Nvidia, China\u2019s A.I. Companies Fear Becoming \u2018Cannon Fodder\u2019",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
+      "summary": "With domestic chip design and manufacture falling short, businesspeople in China lament new U.S. restrictions on exporting chips.",
+      "published_at": "2026-12-16T16:54:35Z",
+      "collected_at": "2026-12-16T17:51:32.891499Z",
+      "feed_name": "NYT / Technology",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    },
+    {
+      "id": "ad373b00f2b37044",
+      "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
+      "publisher": "BBC",
+      "url": "https://bbc.co.uk/news/articles/c3ewve4eqdrdo?at_campaign=rss&at_medium=RSS",
+      "summary": "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
+      "published_at": "2026-12-16T03:00:46Z",
+      "collected_at": "2026-12-16T17:51:32.891499Z",
+      "feed_name": "BBC / Business",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
       "suspicious": false
     }
   ],
@@ -376,67 +431,68 @@
     "passed": true,
     "checks": [
       {
-        "claim": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+        "claim": "Kourtney Kardashian Barker\u2019s gummy supplements brand sold for reported $1bn",
         "status": "supported",
-        "detail": "attributed to a single publisher (uncorroborated)",
+        "detail": "corroborated by 2 publishers",
         "source_urls": [
-          "https://cnbc.com/2026/12/16/trump-xi-nvidia-huang.html"
+          "https://theguardian.com/business/2026/dec/16/kourtney-kardashian-barker-gummy-supplements-brand-lemme-sold-for-1bn",
+          "https://bbc.co.uk/news/articles/c3ewve4eqdrdo?at_campaign=rss&at_medium=RSS"
         ]
       },
       {
-        "claim": "Media Is Tech and Tech Is Media. Whether That\u2019s Good for You Is an Open Question.",
+        "claim": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
         "status": "supported",
         "detail": "attributed to a single publisher (uncorroborated)",
         "source_urls": [
-          "https://nytimes.com/2026/12/15/business/media/tech-media-consolidation.html"
+          "https://nytimes.com/2026/12/16/technology/google-search-ai-schools.html"
         ]
       },
       {
-        "claim": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
+        "claim": "US homebuilders\u2019 confidence falls to 15-year low in warning for 2027 economy",
         "status": "supported",
         "detail": "attributed to a single publisher (uncorroborated)",
         "source_urls": [
-          "https://nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html"
+          "https://theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls"
         ]
       },
       {
-        "claim": "The U.S. Has the Chips but China Controls the Robots",
+        "claim": "China Fends Off Another Push to Curb Its Cheap Exports",
         "status": "supported",
         "detail": "attributed to a single publisher (uncorroborated)",
         "source_urls": [
-          "https://nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html"
+          "https://nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html"
         ]
       },
       {
-        "claim": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+        "claim": "States Sue A.I. Companies Over \u2018Ultrahazardous Activity\u2019",
         "status": "supported",
         "detail": "attributed to a single publisher (uncorroborated)",
         "source_urls": [
-          "https://cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html"
+          "https://nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html"
         ]
       },
       {
-        "claim": "Nvidia shares fall below $120 mark to lowest close since May 2025",
+        "claim": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
         "status": "supported",
         "detail": "attributed to a single publisher (uncorroborated)",
         "source_urls": [
-          "https://cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html"
+          "https://cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html"
         ]
       },
       {
-        "claim": "Watch: Trying out South Korea's free official AI chatbot",
+        "claim": "Cut Off From Nvidia, China\u2019s A.I. Companies Fear Becoming \u2018Cannon Fodder\u2019",
         "status": "supported",
         "detail": "attributed to a single publisher (uncorroborated)",
         "source_urls": [
-          "https://bbc.co.uk/news/videos/cwe9klvvydxyo?at_campaign=rss&at_medium=RSS"
+          "https://nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html"
         ]
       },
       {
-        "claim": "Trump rejects AI restrictions \u2018to protect brilliant geniuses\u2019 as UK seeks international safety pact",
+        "claim": "Apple announces $8.5 billion deal with Micron for memory",
         "status": "supported",
         "detail": "attributed to a single publisher (uncorroborated)",
         "source_urls": [
-          "https://theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement"
+          "https://cnbc.com/2026/12/16/apple-micron-memory-deal.html"
         ]
       }
     ],
@@ -444,7 +500,7 @@
     "revisions": 0,
     "unsupported_removed": 0
   },
-  "markdown": "# Market Intelligence Briefing - 2026-12-16\n\n**Reporting period:** 2026-12-15 02:52 UTC to 2026-12-16 02:52 UTC  \n**Topics:** ai, economy, markets, technology  \n**Generation mode:** Deterministic fallback (no LLM): extractive summaries and template text\n\n## Executive summary\n\nBetween 2026-12-15 02:52 UTC and 2026-12-16 02:52 UTC, 41 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 8 positive, 23 neutral, 10 negative (mean score -0.04). The most recurring theme was \"market\".\n\n## Key developments\n\n1. **Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang** - _CNBC; 2026-12-16 01:14 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://cnbc.com/2026/12/16/trump-xi-nvidia-huang.html)\n2. **Media Is Tech and Tech Is Media. Whether That\u2019s Good for You Is an Open Question.** - _NYT; 2026-12-16 01:04 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://nytimes.com/2026/12/15/business/media/tech-media-consolidation.html)\n3. **Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns** - _NYT; 2026-12-16 00:12 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html)\n4. **The U.S. Has the Chips but China Controls the Robots** - _NYT; 2026-12-15 23:47 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html)\n5. **OpenAI's Altman, Brockman try to shape DC's AI regulation push** - _CNBC; 2026-12-15 23:41 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html)\n6. **Nvidia shares fall below $120 mark to lowest close since May 2025** - _CNBC; 2026-12-15 23:16 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html)\n7. **Watch: Trying out South Korea's free official AI chatbot** - _BBC; 2026-12-15 23:08 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://bbc.co.uk/news/videos/cwe9klvvydxyo?at_campaign=rss&at_medium=RSS)\n8. **Trump rejects AI restrictions \u2018to protect brilliant geniuses\u2019 as UK seeks international safety pact** - _The Guardian; 2026-12-15 21:42 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement)\n\n## Emerging themes\n\n- **market** - 8 articles, 3 publisher(s), avg sentiment +0.00\n- **continue reading** - 4 articles, 1 publisher(s), avg sentiment -0.25\n- **andy burnham** - 4 articles, 2 publisher(s), avg sentiment -0.23\n- **including** - 6 articles, 2 publisher(s), avg sentiment +0.03\n- **tech** - 6 articles, 4 publisher(s), avg sentiment +0.13\n- **company** - 5 articles, 3 publisher(s), avg sentiment -0.18\n\n## Sentiment overview\n\nEngine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 8 / Neutral 23 / Negative 10; mean -0.04.\n\n_Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations._\n\n## Risks\n\n- The Guardian reported a negative-toned story: Hackers access Sainsbury\u2019s customers\u2019 personal data after cyber-attack (https://theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack)\n- NYT reported a negative-toned story: Microsoft Outage Affects Cloud Services, a Month After Major Disruption (https://nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html)\n- The Guardian reported a negative-toned story: SNP stands in way of Burnham\u2019s plan to water down UK electric vehicle target (https://theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets)\n\n## Uncertainties\n\n- Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.\n- Themes reflect recurring terms in this retrieval window only, not full market coverage.\n\n## Verification summary\n\nPassed: True; revisions: 0; unsupported claims removed: 0.\n\n## Source references\n\n- CNBC - [Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang](https://cnbc.com/2026/12/16/trump-xi-nvidia-huang.html) (2026-12-16 01:14 UTC; collected 2026-12-16 02:52 UTC)\n- NYT - [Media Is Tech and Tech Is Media. Whether That\u2019s Good for You Is an Open Question.](https://nytimes.com/2026/12/15/business/media/tech-media-consolidation.html) (2026-12-16 01:04 UTC; collected 2026-12-16 02:52 UTC)\n- NYT - [Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns](https://nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html) (2026-12-16 00:12 UTC; collected 2026-12-16 02:52 UTC)\n- NYT - [The U.S. Has the Chips but China Controls the Robots](https://nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html) (2026-12-15 23:47 UTC; collected 2026-12-16 02:52 UTC)\n- CNBC - [OpenAI's Altman, Brockman try to shape DC's AI regulation push](https://cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html) (2026-12-15 23:41 UTC; collected 2026-12-16 02:52 UTC)\n- CNBC - [Nvidia shares fall below $120 mark to lowest close since May 2025](https://cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html) (2026-12-15 23:16 UTC; collected 2026-12-16 02:52 UTC)\n- BBC - [Watch: Trying out South Korea's free official AI chatbot](https://bbc.co.uk/news/videos/cwe9klvvydxyo?at_campaign=rss&at_medium=RSS) (2026-12-15 23:08 UTC; collected 2026-12-16 02:52 UTC)\n- The Guardian - [Trump rejects AI restrictions \u2018to protect brilliant geniuses\u2019 as UK seeks international safety pact](https://theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement) (2026-12-15 21:42 UTC; collected 2026-12-16 02:52 UTC)\n\n---\nHeadlines and links belong to their publishers; this report quotes only headlines and short extracts. Not investment advice.",
-  "email_draft": "Subject: Daily Market Intelligence Briefing - 2026-12-16\n\n[DRAFT - NOT SENT. Review before sending.]\n\nHello,\n\nBetween 2026-12-15 02:52 UTC and 2026-12-16 02:52 UTC, 41 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 8 positive, 23 neutral, 10 negative (mean score -0.04). The most recurring theme was \"market\".\n\nKey developments:\n- Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang (CNBC) https://cnbc.com/2026/12/16/trump-xi-nvidia-huang.html\n- Media Is Tech and Tech Is Media. Whether That\u2019s Good for You Is an Open Question. (NYT) https://nytimes.com/2026/12/15/business/media/tech-media-consolidation.html\n- Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns (NYT) https://nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html\n- The U.S. Has the Chips but China Controls the Robots (NYT) https://nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html\n- OpenAI's Altman, Brockman try to shape DC's AI regulation push (CNBC) https://cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html\n\nSentiment signals are analytical, not forecasts. Mode: Deterministic fallback (no LLM): extractive summaries and template text.\n\nRegards",
+  "markdown": "# Market Intelligence Briefing - 2026-12-16\n\n**Reporting period:** 2026-12-15 17:51 UTC to 2026-12-16 17:51 UTC  \n**Topics:** ai, economy, markets, technology  \n**Generation mode:** Deterministic fallback (no LLM): extractive summaries and template text\n\n## Executive summary\n\nBetween 2026-12-15 17:51 UTC and 2026-12-16 17:51 UTC, 60 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 9 positive, 37 neutral, 14 negative (mean score -0.08). The most recurring theme was \"nvidia\".\n\n## Key developments\n\n1. **Kourtney Kardashian Barker\u2019s gummy supplements brand sold for reported $1bn** - _BBC, The Guardian; 2026-12-16 12:25 UTC; corroborated by multiple publishers_  \n   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  \n   Sources: [1](https://theguardian.com/business/2026/dec/16/kourtney-kardashian-barker-gummy-supplements-brand-lemme-sold-for-1bn), [2](https://bbc.co.uk/news/articles/c3ewve4eqdrdo?at_campaign=rss&at_medium=RSS)\n2. **Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.** - _NYT; 2026-12-16 17:49 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://nytimes.com/2026/12/16/technology/google-search-ai-schools.html)\n3. **US homebuilders\u2019 confidence falls to 15-year low in warning for 2027 economy** - _The Guardian; 2026-12-16 17:28 UTC; single-source, attributed_  \n   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  \n   Sources: [1](https://theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls)\n4. **China Fends Off Another Push to Curb Its Cheap Exports** - _NYT; 2026-12-16 17:01 UTC; single-source, attributed_  \n   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  \n   Sources: [1](https://nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html)\n5. **States Sue A.I. Companies Over \u2018Ultrahazardous Activity\u2019** - _NYT; 2026-12-16 16:58 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html)\n6. **$200 million worth of Nvidia chips found in stolen tractor-trailers in California** - _CNBC; 2026-12-16 16:57 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html)\n7. **Cut Off From Nvidia, China\u2019s A.I. Companies Fear Becoming \u2018Cannon Fodder\u2019** - _NYT; 2026-12-16 16:54 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html)\n8. **Apple announces $8.5 billion deal with Micron for memory** - _CNBC; 2026-12-16 16:42 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://cnbc.com/2026/12/16/apple-micron-memory-deal.html)\n\n## Emerging themes\n\n- **nvidia** - 12 articles, 5 publisher(s), avg sentiment -0.09\n- **jensen huang** - 7 articles, 3 publisher(s), avg sentiment -0.09\n- **artificial intelligence** - 5 articles, 3 publisher(s), avg sentiment +0.08\n- **technology** - 7 articles, 4 publisher(s), avg sentiment -0.23\n- **safety** - 7 articles, 3 publisher(s), avg sentiment -0.21\n- **trump** - 7 articles, 3 publisher(s), avg sentiment +0.06\n\n## Sentiment overview\n\nEngine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 9 / Neutral 37 / Negative 14; mean -0.08.\n\n_Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations._\n\n## Risks\n\n- The Guardian reported a negative-toned story: As aggressive AI tech threatens to hack global systems, is the worst yet to come \u2013 and can we stop it? (https://theguardian.com/technology/2026/dec/16/ai-hacking-australia-cyber-attacks-explained)\n- The Guardian reported a negative-toned story: BT takeover of TalkTalk cleared by Lisa Nandy despite competition watchdog concerns (https://theguardian.com/business/2026/dec/16/bt-takeover-talktalk-cleared-lisa-nandy)\n- The Guardian reported a negative-toned story: US homebuilders\u2019 confidence falls to 15-year low in warning for 2027 economy (https://theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls)\n\n## Uncertainties\n\n- Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.\n- Themes reflect recurring terms in this retrieval window only, not full market coverage.\n\n## Verification summary\n\nPassed: True; revisions: 0; unsupported claims removed: 0.\n\n## Source references\n\n- NYT - [Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.](https://nytimes.com/2026/12/16/technology/google-search-ai-schools.html) (2026-12-16 17:49 UTC; collected 2026-12-16 17:51 UTC)\n- The Guardian - [US homebuilders\u2019 confidence falls to 15-year low in warning for 2027 economy](https://theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls) (2026-12-16 17:28 UTC; collected 2026-12-16 17:51 UTC)\n- NYT - [China Fends Off Another Push to Curb Its Cheap Exports](https://nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html) (2026-12-16 17:01 UTC; collected 2026-12-16 17:51 UTC)\n- NYT - [States Sue A.I. Companies Over \u2018Ultrahazardous Activity\u2019](https://nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html) (2026-12-16 16:58 UTC; collected 2026-12-16 17:51 UTC)\n- CNBC - [$200 million worth of Nvidia chips found in stolen tractor-trailers in California](https://cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html) (2026-12-16 16:57 UTC; collected 2026-12-16 17:51 UTC)\n- NYT - [Cut Off From Nvidia, China\u2019s A.I. Companies Fear Becoming \u2018Cannon Fodder\u2019](https://nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html) (2026-12-16 16:54 UTC; collected 2026-12-16 17:51 UTC)\n- CNBC - [Apple announces $8.5 billion deal with Micron for memory](https://cnbc.com/2026/12/16/apple-micron-memory-deal.html) (2026-12-16 16:42 UTC; collected 2026-12-16 17:51 UTC)\n- The Guardian - [Kourtney Kardashian Barker\u2019s gummy supplements brand sold for reported $1bn](https://theguardian.com/business/2026/dec/16/kourtney-kardashian-barker-gummy-supplements-brand-lemme-sold-for-1bn) (2026-12-16 12:25 UTC; collected 2026-12-16 17:51 UTC)\n- NYT - [Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.](https://nytimes.com/2026/12/16/technology/google-search-ai-schools.html) (2026-12-16 17:49 UTC; collected 2026-12-16 17:51 UTC)\n- NYT - [Cut Off From Nvidia, China\u2019s A.I. Companies Fear Becoming \u2018Cannon Fodder\u2019](https://nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html) (2026-12-16 16:54 UTC; collected 2026-12-16 17:51 UTC)\n- BBC - [Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal](https://bbc.co.uk/news/articles/c3ewve4eqdrdo?at_campaign=rss&at_medium=RSS) (2026-12-16 03:00 UTC; collected 2026-12-16 17:51 UTC)\n\n---\nHeadlines and links belong to their publishers; this report quotes only headlines and short extracts. Not investment advice.",
+  "email_draft": "Subject: Daily Market Intelligence Briefing - 2026-12-16\n\n[DRAFT - NOT SENT. Review before sending.]\n\nHello,\n\nBetween 2026-12-15 17:51 UTC and 2026-12-16 17:51 UTC, 60 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 9 positive, 37 neutral, 14 negative (mean score -0.08). The most recurring theme was \"nvidia\".\n\nKey developments:\n- Kourtney Kardashian Barker\u2019s gummy supplements brand sold for reported $1bn (BBC, The Guardian) https://theguardian.com/business/2026/dec/16/kourtney-kardashian-barker-gummy-supplements-brand-lemme-sold-for-1bn\n- Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I. (NYT) https://nytimes.com/2026/12/16/technology/google-search-ai-schools.html\n- US homebuilders\u2019 confidence falls to 15-year low in warning for 2027 economy (The Guardian) https://theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls\n- China Fends Off Another Push to Curb Its Cheap Exports (NYT) https://nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html\n- States Sue A.I. Companies Over \u2018Ultrahazardous Activity\u2019 (NYT) https://nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html\n\nSentiment signals are analytical, not forecasts. Mode: Deterministic fallback (no LLM): extractive summaries and template text.\n\nRegards",
   "is_sample": false
 }
