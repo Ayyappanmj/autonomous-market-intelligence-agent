@@ -1,60 +1,60 @@
-# Market Intelligence Briefing - 2026-12-15
+# Market Intelligence Briefing - 2026-12-16
 
-**Reporting period:** 2026-12-14 03:23 UTC to 2026-12-15 03:23 UTC  
+**Reporting period:** 2026-12-15 02:52 UTC to 2026-12-16 02:52 UTC  
 **Topics:** ai, economy, markets, technology  
 **Generation mode:** Deterministic fallback (no LLM): extractive summaries and template text
 
 ## Executive summary
 
-Between 2026-12-14 03:23 UTC and 2026-12-15 03:23 UTC, 57 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 9 positive, 27 neutral, 21 negative (mean score -0.12). The most recurring theme was "data".
+Between 2026-12-15 02:52 UTC and 2026-12-16 02:52 UTC, 41 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 8 positive, 23 neutral, 10 negative (mean score -0.04). The most recurring theme was "market".
 
 ## Key developments
 
-1. **Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will** - _NYT; 2026-12-15 02:36 UTC; single-source, attributed_  
-   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  
-   Sources: [1](https://nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html)
-2. **States Sue Federal Regulator Over New Prediction Market Rule** - _NYT; 2026-12-15 02:31 UTC; single-source, attributed_  
-   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  
-   Sources: [1](https://nytimes.com/2026/12/14/business/sports-betting-states-cftc-prediction-markets.html)
-3. **2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang** - _NYT; 2026-12-15 02:29 UTC; single-source, attributed_  
+1. **Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang** - _CNBC; 2026-12-16 01:14 UTC; single-source, attributed_  
    Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  
-   Sources: [1](https://nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html)
-4. **China Wants to Encourage Spending, but Consumers Are Holding Back** - _NYT; 2026-12-15 02:28 UTC; single-source, attributed_  
-   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  
-   Sources: [1](https://nytimes.com/2026/12/14/business/china-retail-sales-slump.html)
-5. **Cloudflare CEO: AI will make the internet safer, but expect some disruption first** - _CNBC; 2026-12-15 00:30 UTC; single-source, attributed_  
-   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  
-   Sources: [1](https://cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html)
-6. **Will the Nvidia scandal help rival chip makers?** - _BBC; 2026-12-15 00:03 UTC; single-source, attributed_  
-   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  
-   Sources: [1](https://bbc.co.uk/news/articles/cr8682j969d2o?at_campaign=rss&at_medium=RSS)
-7. **Oracle beats on earnings and guidance as cloud revenue jumps 80%** - _CNBC; 2026-12-14 23:51 UTC; single-source, attributed_  
+   Sources: [1](https://cnbc.com/2026/12/16/trump-xi-nvidia-huang.html)
+2. **Media Is Tech and Tech Is Media. Whether That’s Good for You Is an Open Question.** - _NYT; 2026-12-16 01:04 UTC; single-source, attributed_  
    Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  
-   Sources: [1](https://cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html)
-8. **Jim Cramer says Wall Street is taking a Goldilocks approach to picking stocks** - _CNBC; 2026-12-14 23:41 UTC; single-source, attributed_  
-   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  
-   Sources: [1](https://cnbc.com/2026/12/14/cramer-wall-street-is-taking-a-goldilocks-approach-to-picking-stocks.html)
+   Sources: [1](https://nytimes.com/2026/12/15/business/media/tech-media-consolidation.html)
+3. **Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns** - _NYT; 2026-12-16 00:12 UTC; single-source, attributed_  
+   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  
+   Sources: [1](https://nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html)
+4. **The U.S. Has the Chips but China Controls the Robots** - _NYT; 2026-12-15 23:47 UTC; single-source, attributed_  
+   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  
+   Sources: [1](https://nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html)
+5. **OpenAI's Altman, Brockman try to shape DC's AI regulation push** - _CNBC; 2026-12-15 23:41 UTC; single-source, attributed_  
+   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  
+   Sources: [1](https://cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html)
+6. **Nvidia shares fall below $120 mark to lowest close since May 2025** - _CNBC; 2026-12-15 23:16 UTC; single-source, attributed_  
+   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  
+   Sources: [1](https://cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html)
+7. **Watch: Trying out South Korea's free official AI chatbot** - _BBC; 2026-12-15 23:08 UTC; single-source, attributed_  
+   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  
+   Sources: [1](https://bbc.co.uk/news/videos/cwe9klvvydxyo?at_campaign=rss&at_medium=RSS)
+8. **Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact** - _The Guardian; 2026-12-15 21:42 UTC; single-source, attributed_  
+   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  
+   Sources: [1](https://theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement)
 
 ## Emerging themes
 
-- **data** - 8 articles, 4 publisher(s), avg sentiment -0.01
-- **trump** - 7 articles, 3 publisher(s), avg sentiment -0.12
-- **g20** - 7 articles, 4 publisher(s), avg sentiment -0.17
-- **instagram facebook** - 4 articles, 3 publisher(s), avg sentiment -0.36
-- **cyber-attack** - 6 articles, 2 publisher(s), avg sentiment -0.10
-- **latest** - 6 articles, 2 publisher(s), avg sentiment -0.05
+- **market** - 8 articles, 3 publisher(s), avg sentiment +0.00
+- **continue reading** - 4 articles, 1 publisher(s), avg sentiment -0.25
+- **andy burnham** - 4 articles, 2 publisher(s), avg sentiment -0.23
+- **including** - 6 articles, 2 publisher(s), avg sentiment +0.03
+- **tech** - 6 articles, 4 publisher(s), avg sentiment +0.13
+- **company** - 5 articles, 3 publisher(s), avg sentiment -0.18
 
 ## Sentiment overview
 
-Engine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 9 / Neutral 27 / Negative 21; mean -0.12.
+Engine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 8 / Neutral 23 / Negative 10; mean -0.04.
 
 _Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations._
 
 ## Risks
 
-- The Guardian reported a negative-toned story: UK house prices could fall by 1% in 2027, Rightmove says (https://theguardian.com/business/2026/dec/14/uk-house-prices-could-fall-2027-rightmove-says)
-- The Guardian reported a negative-toned story: South East Water shelves cash plan as investors balk at regulatory uncertainty (https://theguardian.com/business/2026/dec/14/south-east-water-shelves-cash-plan-as-investors-balk-at-regulatory-uncertainty)
-- CNBC reported a negative-toned story: Microsoft president warns lack of public trust could hold back AI innovation (https://cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html)
+- The Guardian reported a negative-toned story: Hackers access Sainsbury’s customers’ personal data after cyber-attack (https://theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack)
+- NYT reported a negative-toned story: Microsoft Outage Affects Cloud Services, a Month After Major Disruption (https://nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html)
+- The Guardian reported a negative-toned story: SNP stands in way of Burnham’s plan to water down UK electric vehicle target (https://theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets)
 
 ## Uncertainties
 
@@ -67,15 +67,14 @@ Passed: True; revisions: 0; unsupported claims removed: 0.
 
 ## Source references
 
-- NYT - [Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will](https://nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html) (2026-12-15 02:36 UTC; collected 2026-12-15 03:23 UTC)
-- NYT - [States Sue Federal Regulator Over New Prediction Market Rule](https://nytimes.com/2026/12/14/business/sports-betting-states-cftc-prediction-markets.html) (2026-12-15 02:31 UTC; collected 2026-12-15 03:23 UTC)
-- NYT - [2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang](https://nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html) (2026-12-15 02:29 UTC; collected 2026-12-15 03:23 UTC)
-- NYT - [China Wants to Encourage Spending, but Consumers Are Holding Back](https://nytimes.com/2026/12/14/business/china-retail-sales-slump.html) (2026-12-15 02:28 UTC; collected 2026-12-15 03:23 UTC)
-- CNBC - [Cloudflare CEO: AI will make the internet safer, but expect some disruption first](https://cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html) (2026-12-15 00:30 UTC; collected 2026-12-15 03:23 UTC)
-- BBC - [Will the Nvidia scandal help rival chip makers?](https://bbc.co.uk/news/articles/cr8682j969d2o?at_campaign=rss&at_medium=RSS) (2026-12-15 00:03 UTC; collected 2026-12-15 03:23 UTC)
-- CNBC - [Oracle beats on earnings and guidance as cloud revenue jumps 80%](https://cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html) (2026-12-14 23:51 UTC; collected 2026-12-15 03:23 UTC)
-- CNBC - [Jim Cramer says Wall Street is taking a Goldilocks approach to picking stocks](https://cnbc.com/2026/12/14/cramer-wall-street-is-taking-a-goldilocks-approach-to-picking-stocks.html) (2026-12-14 23:41 UTC; collected 2026-12-15 03:23 UTC)
-- BBC - [Will the Nvidia scandal help rival chip makers?](https://bbc.co.uk/news/articles/cr8682j969d2o?at_campaign=rss&at_medium=RSS) (2026-12-15 00:03 UTC; collected 2026-12-15 03:23 UTC)
+- CNBC - [Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang](https://cnbc.com/2026/12/16/trump-xi-nvidia-huang.html) (2026-12-16 01:14 UTC; collected 2026-12-16 02:52 UTC)
+- NYT - [Media Is Tech and Tech Is Media. Whether That’s Good for You Is an Open Question.](https://nytimes.com/2026/12/15/business/media/tech-media-consolidation.html) (2026-12-16 01:04 UTC; collected 2026-12-16 02:52 UTC)
+- NYT - [Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns](https://nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html) (2026-12-16 00:12 UTC; collected 2026-12-16 02:52 UTC)
+- NYT - [The U.S. Has the Chips but China Controls the Robots](https://nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html) (2026-12-15 23:47 UTC; collected 2026-12-16 02:52 UTC)
+- CNBC - [OpenAI's Altman, Brockman try to shape DC's AI regulation push](https://cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html) (2026-12-15 23:41 UTC; collected 2026-12-16 02:52 UTC)
+- CNBC - [Nvidia shares fall below $120 mark to lowest close since May 2025](https://cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html) (2026-12-15 23:16 UTC; collected 2026-12-16 02:52 UTC)
+- BBC - [Watch: Trying out South Korea's free official AI chatbot](https://bbc.co.uk/news/videos/cwe9klvvydxyo?at_campaign=rss&at_medium=RSS) (2026-12-15 23:08 UTC; collected 2026-12-16 02:52 UTC)
+- The Guardian - [Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact](https://theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement) (2026-12-15 21:42 UTC; collected 2026-12-16 02:52 UTC)
 
 ---
 Headlines and links belong to their publishers; this report quotes only headlines and short extracts. Not investment advice.
