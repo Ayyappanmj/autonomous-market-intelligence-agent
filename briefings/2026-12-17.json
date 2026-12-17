@@ -1,0 +1,483 @@
+{
+  "id": "29d337d2c0bf",
+  "generated_at": "2026-12-17T14:04:42.742083Z",
+  "period_start": "2026-12-16T14:04:42.742083Z",
+  "period_end": "2026-12-17T14:04:42.742083Z",
+  "topics": [
+    "ai",
+    "economy",
+    "markets",
+    "technology"
+  ],
+  "mode": "deterministic_fallback",
+  "mode_label": "Deterministic fallback (no LLM): extractive summaries and template text",
+  "executive_summary": "Between 2026-12-16 14:04 UTC and 2026-12-17 14:04 UTC, 60 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 9 positive, 38 neutral, 13 negative (mean score -0.04). The most recurring theme was \"nvidia\".",
+  "key_developments": [
+    {
+      "text": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://bbc.co.uk/news/articles/cwkgrxjz08gmo?at_campaign=rss&at_medium=RSS"
+      ],
+      "publishers": [
+        "BBC"
+      ],
+      "important": true,
+      "why_it_matters": "May inform views on growth, inflation or policy; it is not an economic forecast.",
+      "published_at": "2026-12-17T14:02:34Z"
+    },
+    {
+      "text": "What's happening to UK interest rates and what does it mean for mortgages?",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://bbc.co.uk/news/articles/c3dky111m40o?at_campaign=rss&at_medium=RSS"
+      ],
+      "publishers": [
+        "BBC"
+      ],
+      "important": true,
+      "why_it_matters": "May inform views on growth, inflation or policy; it is not an economic forecast.",
+      "published_at": "2026-12-17T13:43:08Z"
+    },
+    {
+      "text": "Bank of England holds interest rates at 4%, but hints at rate rise in February \u2013 business live",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May inform views on growth, inflation or policy; it is not an economic forecast.",
+      "published_at": "2026-12-17T13:40:39Z"
+    },
+    {
+      "text": "How Nvidia\u2019s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-17T13:34:55Z"
+    },
+    {
+      "text": "HSBC prevents AI agents from accessing customer accounts",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-17T13:33:05Z"
+    },
+    {
+      "text": "European Central Bank Raises Rates for Third Time This Year",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May inform views on growth, inflation or policy; it is not an economic forecast.",
+      "published_at": "2026-12-17T13:29:13Z"
+    },
+    {
+      "text": "What are the export controls at issue in Lutnick\u2019s testimony?",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/what-are-the-export-controls-at-issue-in-lutnicks-testimony"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May inform views on growth, inflation or policy; it is not an economic forecast.",
+      "published_at": "2026-12-17T13:16:36Z"
+    },
+    {
+      "text": "TikTok hit with record \u20ac1.9bn EU fine over impact of \u2018slot machine-like\u2019 app",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
+      "published_at": "2026-12-17T13:16:11Z"
+    }
+  ],
+  "emerging_themes": [
+    {
+      "name": "nvidia",
+      "article_count": 15,
+      "publishers": [
+        "BBC",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
+        "https://nytimes.com/2026/12/17/technology/lutnick-testimony-biden.html",
+        "https://cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html",
+        "https://cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
+        "https://nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/lutnick-took-a-softer-line-on-nvidia-as-calls-for-tougher-controls-grew"
+      ],
+      "avg_sentiment": 0.012,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "commerce secretary",
+      "article_count": 6,
+      "publishers": [
+        "BBC",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html",
+        "https://cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
+        "https://theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+        "https://nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
+        "https://nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html"
+      ],
+      "avg_sentiment": 0.082,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "lutnick",
+      "article_count": 9,
+      "publishers": [
+        "BBC",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/what-are-the-export-controls-at-issue-in-lutnicks-testimony",
+        "https://nytimes.com/2026/12/17/technology/lutnick-testimony-biden.html",
+        "https://cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html",
+        "https://cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
+        "https://nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/lutnick-took-a-softer-line-on-nvidia-as-calls-for-tougher-controls-grew"
+      ],
+      "avg_sentiment": 0.09,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "china",
+      "article_count": 8,
+      "publishers": [
+        "BBC",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://nytimes.com/2026/12/17/technology/lutnick-testimony-biden.html",
+        "https://cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
+        "https://theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+        "https://nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
+        "https://nytimes.com/2026/12/17/business/economy/chips-china-russia-nvidia.html"
+      ],
+      "avg_sentiment": -0.038,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "trump",
+      "article_count": 7,
+      "publishers": [
+        "BBC",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
+        "https://nytimes.com/2026/12/17/technology/lutnick-testimony-biden.html",
+        "https://theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+        "https://cnbc.com/2026/12/17/trump-nvidia-ceo-government-intervention-cnbc-survey.html",
+        "https://bbc.co.uk/news/articles/c61wrrqwve1do?at_campaign=rss&at_medium=RSS"
+      ],
+      "avg_sentiment": 0.006,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "continue reading",
+      "article_count": 4,
+      "publishers": [
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates",
+        "https://theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
+        "https://theguardian.com/business/2026/dec/17/poundland-sold-to-little-known-blackburn-property-investor-saving-10000-jobs",
+        "https://theguardian.com/uk-news/2026/dec/16/polar-kingdom-hyped-christmas-winter-wonderland"
+      ],
+      "avg_sentiment": -0.021,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    }
+  ],
+  "sentiment": {
+    "engine": "lexicon-baseline-v1 (rule-based, VADER-inspired)",
+    "positive": 9,
+    "neutral": 38,
+    "negative": 13,
+    "mean_score": -0.04,
+    "disclaimer": "Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations."
+  },
+  "risks": [
+    "The Guardian reported a negative-toned story: Australia\u2019s unemployment rate drops to 4.8%, reversing recent run of job losses (https://theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living)",
+    "CNBC reported a negative-toned story: Small businesses are betting against their own losses. Here\u2019s how it could pay off (https://cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html)",
+    "NYT reported a negative-toned story: Cut Off From Nvidia, China\u2019s A.I. Companies Fear Becoming \u2018Cannon Fodder\u2019 (https://nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html)"
+  ],
+  "uncertainties": [
+    "Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.",
+    "Themes reflect recurring terms in this retrieval window only, not full market coverage."
+  ],
+  "sources": [
+    {
+      "id": "5dfef1f35b05af78",
+      "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+      "publisher": "BBC",
+      "url": "https://bbc.co.uk/news/articles/cwkgrxjz08gmo?at_campaign=rss&at_medium=RSS",
+      "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
+      "published_at": "2026-12-17T14:02:34Z",
+      "collected_at": "2026-12-17T14:04:42.742083Z",
+      "feed_name": "BBC / Business",
+      "topics": [
+        "economy"
+      ],
+      "sentiment_score": -0.34,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "6bfddac5e4057d64",
+      "title": "What's happening to UK interest rates and what does it mean for mortgages?",
+      "publisher": "BBC",
+      "url": "https://bbc.co.uk/news/articles/c3dky111m40o?at_campaign=rss&at_medium=RSS",
+      "summary": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
+      "published_at": "2026-12-17T13:43:08Z",
+      "collected_at": "2026-12-17T14:04:42.742083Z",
+      "feed_name": "BBC / Business",
+      "topics": [
+        "economy"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "f27819cace297ad6",
+      "title": "Bank of England holds interest rates at 4%, but hints at rate rise in February \u2013 business live",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates",
+      "summary": "Bank of England policymakers voted 5-4 to leave rates on hold, in a \u2018knife-edge\u2019 decision Bank of England leaves interest rates on hold at 4% Andy Burnham\u2019s pledge to cap train ticket prices has hit the share price of booking site Trainline hard. Trainline are down 15% this morning, after the PM pledged to bring in a 60p-a-mile cap for long-distance \u201canytime\u201d train tickets, even if booked at the last minute \u2013 a move that would hit its revenues. Continue reading...",
+      "published_at": "2026-12-17T13:40:39Z",
+      "collected_at": "2026-12-17T14:04:42.742083Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "economy"
+      ],
+      "sentiment_score": 0.296,
+      "sentiment_label": "positive",
+      "suspicious": false
+    },
+    {
+      "id": "998111cfa3b1e24f",
+      "title": "How Nvidia\u2019s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
+      "summary": "Jensen Huang\u2019s affair with a woman linked to Chinese intelligence is only part of the story. An intense lobbying campaign by Nvidia led to major shifts in Trump administration export control policies.",
+      "published_at": "2026-12-17T13:34:55Z",
+      "collected_at": "2026-12-17T14:04:42.742083Z",
+      "feed_name": "NYT / Technology",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "079d59100c1a9439",
+      "title": "HSBC prevents AI agents from accessing customer accounts",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
+      "summary": "Lender says autonomous assistants could \u2018go astray\u2019 and banking needs \u2018safe route\u2019 before it fully embraces technology HSBC is preventing AI agents from accessing its customers\u2019 accounts after warning that autonomous assistants could \u201cgo astray\u201d. The leading British bank, which has 41 million global customers, said banking needs a \u201csafe route\u201d for agents before it fully embraces the technology and lets customers connect a third party\u2019s AI tools to their accounts. Continue reading...",
+      "published_at": "2026-12-17T13:33:05Z",
+      "collected_at": "2026-12-17T14:04:42.742083Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": -0.3818,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "3456f7bb7a8307fb",
+      "title": "European Central Bank Raises Rates for Third Time This Year",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html",
+      "summary": "The world\u2019s major central banks are battling high energy prices that threaten to ripple out into broader inflation.",
+      "published_at": "2026-12-17T13:29:13Z",
+      "collected_at": "2026-12-17T14:04:42.742083Z",
+      "feed_name": "NYT / Business",
+      "topics": [
+        "economy"
+      ],
+      "sentiment_score": -0.25,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "79537e0d0d316555",
+      "title": "What are the export controls at issue in Lutnick\u2019s testimony?",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/what-are-the-export-controls-at-issue-in-lutnicks-testimony",
+      "summary": "The restrictions have been used for years as a regulatory tool to protect national security and American economic power.",
+      "published_at": "2026-12-17T13:16:36Z",
+      "collected_at": "2026-12-17T14:04:42.742083Z",
+      "feed_name": "NYT / Technology",
+      "topics": [
+        "economy"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "f1a3645a69b279dc",
+      "title": "TikTok hit with record \u20ac1.9bn EU fine over impact of \u2018slot machine-like\u2019 app",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
+      "summary": "European Commission orders Chinese-owned social media company to change \u2018addictive design\u2019 to protect users Business live \u2013 latest updates The European Commission has fined TikTok a record \u20ac1.91bn (\u00a31.59bn) for its \u201caddictive design\u201d and ordered the social media company to make changes to its app. The EU executive body said the Chinese-owned platform had neglected the harmful impact of its \u201caddictive design\u201d on users, especially minors and vulnerable adults, leading to \u201cexcessive and compulsive ",
+      "published_at": "2026-12-17T13:16:11Z",
+      "collected_at": "2026-12-17T14:04:42.742083Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "technology"
+      ],
+      "sentiment_score": 0.0258,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "f27819cace297ad6",
+      "title": "Bank of England holds interest rates at 4%, but hints at rate rise in February \u2013 business live",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates",
+      "summary": "Bank of England policymakers voted 5-4 to leave rates on hold, in a \u2018knife-edge\u2019 decision Bank of England leaves interest rates on hold at 4% Andy Burnham\u2019s pledge to cap train ticket prices has hit the share price of booking site Trainline hard. Trainline are down 15% this morning, after the PM pledged to bring in a 60p-a-mile cap for long-distance \u201canytime\u201d train tickets, even if booked at the last minute \u2013 a move that would hit its revenues. Continue reading...",
+      "published_at": "2026-12-17T13:40:39Z",
+      "collected_at": "2026-12-17T14:04:42.742083Z",
+      "feed_name": "The Guardian / Economics",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    },
+    {
+      "id": "079d59100c1a9439",
+      "title": "HSBC prevents AI agents from accessing customer accounts",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
+      "summary": "Lender says autonomous assistants could \u2018go astray\u2019 and banking needs \u2018safe route\u2019 before it fully embraces technology HSBC is preventing AI agents from accessing its customers\u2019 accounts after warning that autonomous assistants could \u201cgo astray\u201d. The leading British bank, which has 41 million global customers, said banking needs a \u201csafe route\u201d for agents before it fully embraces the technology and lets customers connect a third party\u2019s AI tools to their accounts. Continue reading...",
+      "published_at": "2026-12-17T13:33:05Z",
+      "collected_at": "2026-12-17T14:04:42.742083Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    }
+  ],
+  "validation": {
+    "passed": true,
+    "checks": [
+      {
+        "claim": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://bbc.co.uk/news/articles/cwkgrxjz08gmo?at_campaign=rss&at_medium=RSS"
+        ]
+      },
+      {
+        "claim": "What's happening to UK interest rates and what does it mean for mortgages?",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://bbc.co.uk/news/articles/c3dky111m40o?at_campaign=rss&at_medium=RSS"
+        ]
+      },
+      {
+        "claim": "Bank of England holds interest rates at 4%, but hints at rate rise in February \u2013 business live",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates"
+        ]
+      },
+      {
+        "claim": "How Nvidia\u2019s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html"
+        ]
+      },
+      {
+        "claim": "HSBC prevents AI agents from accessing customer accounts",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts"
+        ]
+      },
+      {
+        "claim": "European Central Bank Raises Rates for Third Time This Year",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html"
+        ]
+      },
+      {
+        "claim": "What are the export controls at issue in Lutnick\u2019s testimony?",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/what-are-the-export-controls-at-issue-in-lutnicks-testimony"
+        ]
+      },
+      {
+        "claim": "TikTok hit with record \u20ac1.9bn EU fine over impact of \u2018slot machine-like\u2019 app",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission"
+        ]
+      }
+    ],
+    "flags": [],
+    "revisions": 0,
+    "unsupported_removed": 0
+  },
+  "markdown": "# Market Intelligence Briefing - 2026-12-17\n\n**Reporting period:** 2026-12-16 14:04 UTC to 2026-12-17 14:04 UTC  \n**Topics:** ai, economy, markets, technology  \n**Generation mode:** Deterministic fallback (no LLM): extractive summaries and template text\n\n## Executive summary\n\nBetween 2026-12-16 14:04 UTC and 2026-12-17 14:04 UTC, 60 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 9 positive, 38 neutral, 13 negative (mean score -0.04). The most recurring theme was \"nvidia\".\n\n## Key developments\n\n1. **Poundland rescued in last-minute deal that will save more than 10,000 jobs** - _BBC; 2026-12-17 14:02 UTC; single-source, attributed_  \n   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  \n   Sources: [1](https://bbc.co.uk/news/articles/cwkgrxjz08gmo?at_campaign=rss&at_medium=RSS)\n2. **What's happening to UK interest rates and what does it mean for mortgages?** - _BBC; 2026-12-17 13:43 UTC; single-source, attributed_  \n   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  \n   Sources: [1](https://bbc.co.uk/news/articles/c3dky111m40o?at_campaign=rss&at_medium=RSS)\n3. **Bank of England holds interest rates at 4%, but hints at rate rise in February \u2013 business live** - _The Guardian; 2026-12-17 13:40 UTC; single-source, attributed_  \n   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  \n   Sources: [1](https://theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates)\n4. **How Nvidia\u2019s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules** - _NYT; 2026-12-17 13:34 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html)\n5. **HSBC prevents AI agents from accessing customer accounts** - _The Guardian; 2026-12-17 13:33 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts)\n6. **European Central Bank Raises Rates for Third Time This Year** - _NYT; 2026-12-17 13:29 UTC; single-source, attributed_  \n   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  \n   Sources: [1](https://nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html)\n7. **What are the export controls at issue in Lutnick\u2019s testimony?** - _NYT; 2026-12-17 13:16 UTC; single-source, attributed_  \n   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  \n   Sources: [1](https://nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/what-are-the-export-controls-at-issue-in-lutnicks-testimony)\n8. **TikTok hit with record \u20ac1.9bn EU fine over impact of \u2018slot machine-like\u2019 app** - _The Guardian; 2026-12-17 13:16 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission)\n\n## Emerging themes\n\n- **nvidia** - 15 articles, 4 publisher(s), avg sentiment +0.01\n- **commerce secretary** - 6 articles, 4 publisher(s), avg sentiment +0.08\n- **lutnick** - 9 articles, 4 publisher(s), avg sentiment +0.09\n- **china** - 8 articles, 4 publisher(s), avg sentiment -0.04\n- **trump** - 7 articles, 4 publisher(s), avg sentiment +0.01\n- **continue reading** - 4 articles, 1 publisher(s), avg sentiment -0.02\n\n## Sentiment overview\n\nEngine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 9 / Neutral 38 / Negative 13; mean -0.04.\n\n_Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations._\n\n## Risks\n\n- The Guardian reported a negative-toned story: Australia\u2019s unemployment rate drops to 4.8%, reversing recent run of job losses (https://theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living)\n- CNBC reported a negative-toned story: Small businesses are betting against their own losses. Here\u2019s how it could pay off (https://cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html)\n- NYT reported a negative-toned story: Cut Off From Nvidia, China\u2019s A.I. Companies Fear Becoming \u2018Cannon Fodder\u2019 (https://nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html)\n\n## Uncertainties\n\n- Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.\n- Themes reflect recurring terms in this retrieval window only, not full market coverage.\n\n## Verification summary\n\nPassed: True; revisions: 0; unsupported claims removed: 0.\n\n## Source references\n\n- BBC - [Poundland rescued in last-minute deal that will save more than 10,000 jobs](https://bbc.co.uk/news/articles/cwkgrxjz08gmo?at_campaign=rss&at_medium=RSS) (2026-12-17 14:02 UTC; collected 2026-12-17 14:04 UTC)\n- BBC - [What's happening to UK interest rates and what does it mean for mortgages?](https://bbc.co.uk/news/articles/c3dky111m40o?at_campaign=rss&at_medium=RSS) (2026-12-17 13:43 UTC; collected 2026-12-17 14:04 UTC)\n- The Guardian - [Bank of England holds interest rates at 4%, but hints at rate rise in February \u2013 business live](https://theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates) (2026-12-17 13:40 UTC; collected 2026-12-17 14:04 UTC)\n- NYT - [How Nvidia\u2019s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules](https://nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html) (2026-12-17 13:34 UTC; collected 2026-12-17 14:04 UTC)\n- The Guardian - [HSBC prevents AI agents from accessing customer accounts](https://theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts) (2026-12-17 13:33 UTC; collected 2026-12-17 14:04 UTC)\n- NYT - [European Central Bank Raises Rates for Third Time This Year](https://nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html) (2026-12-17 13:29 UTC; collected 2026-12-17 14:04 UTC)\n- NYT - [What are the export controls at issue in Lutnick\u2019s testimony?](https://nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/what-are-the-export-controls-at-issue-in-lutnicks-testimony) (2026-12-17 13:16 UTC; collected 2026-12-17 14:04 UTC)\n- The Guardian - [TikTok hit with record \u20ac1.9bn EU fine over impact of \u2018slot machine-like\u2019 app](https://theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission) (2026-12-17 13:16 UTC; collected 2026-12-17 14:04 UTC)\n- The Guardian - [Bank of England holds interest rates at 4%, but hints at rate rise in February \u2013 business live](https://theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates) (2026-12-17 13:40 UTC; collected 2026-12-17 14:04 UTC)\n- The Guardian - [HSBC prevents AI agents from accessing customer accounts](https://theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts) (2026-12-17 13:33 UTC; collected 2026-12-17 14:04 UTC)\n\n---\nHeadlines and links belong to their publishers; this report quotes only headlines and short extracts. Not investment advice.",
+  "email_draft": "Subject: Daily Market Intelligence Briefing - 2026-12-17\n\n[DRAFT - NOT SENT. Review before sending.]\n\nHello,\n\nBetween 2026-12-16 14:04 UTC and 2026-12-17 14:04 UTC, 60 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 9 positive, 38 neutral, 13 negative (mean score -0.04). The most recurring theme was \"nvidia\".\n\nKey developments:\n- Poundland rescued in last-minute deal that will save more than 10,000 jobs (BBC) https://bbc.co.uk/news/articles/cwkgrxjz08gmo?at_campaign=rss&at_medium=RSS\n- What's happening to UK interest rates and what does it mean for mortgages? (BBC) https://bbc.co.uk/news/articles/c3dky111m40o?at_campaign=rss&at_medium=RSS\n- Bank of England holds interest rates at 4%, but hints at rate rise in February \u2013 business live (The Guardian) https://theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates\n- How Nvidia\u2019s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules (NYT) https://nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html\n- HSBC prevents AI agents from accessing customer accounts (The Guardian) https://theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts\n\nSentiment signals are analytical, not forecasts. Mode: Deterministic fallback (no LLM): extractive summaries and template text.\n\nRegards",
+  "is_sample": false
+}
