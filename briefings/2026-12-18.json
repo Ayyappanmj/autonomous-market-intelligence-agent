@@ -1,0 +1,417 @@
+{
+  "id": "c61faccbc546",
+  "generated_at": "2026-12-18T13:43:16.337579Z",
+  "period_start": "2026-12-17T13:43:16.337579Z",
+  "period_end": "2026-12-18T13:43:16.337579Z",
+  "topics": [
+    "ai",
+    "economy",
+    "markets",
+    "technology"
+  ],
+  "mode": "deterministic_fallback",
+  "mode_label": "Deterministic fallback (no LLM): extractive summaries and template text",
+  "executive_summary": "Between 2026-12-17 13:43 UTC and 2026-12-18 13:43 UTC, 60 unique articles from 6 publishers were reviewed. Headline tone measured by a rule-based baseline: 14 positive, 31 neutral, 15 negative (mean score +0.01). The most recurring theme was \"nvidia\".",
+  "key_developments": [
+    {
+      "text": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-18T13:33:23Z"
+    },
+    {
+      "text": "What\u2019s next for Nvidia after Lutnick\u2019s grilling in Congress",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-18T13:24:32Z"
+    },
+    {
+      "text": "Warby Parker\u2019s Next Big Bet: Smart Glasses",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/18/business/dealbook/warby-parker-smart-glasses.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
+      "published_at": "2026-12-18T13:01:59Z"
+    },
+    {
+      "text": "Doctors fear AI could hurt patients, but they\u2019re still training it",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/technology/2026/dec/18/doctors-training-ai"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-18T12:51:48Z"
+    },
+    {
+      "text": "How managers can coach their teams as AI changes the job",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-18T12:36:59Z"
+    },
+    {
+      "text": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_campaign=rss&at_medium=RSS"
+      ],
+      "publishers": [
+        "BBC"
+      ],
+      "important": true,
+      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
+      "published_at": "2026-12-18T12:26:05Z"
+    },
+    {
+      "text": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://bbc.co.uk/news/articles/c9n70004py6ko?at_campaign=rss&at_medium=RSS"
+      ],
+      "publishers": [
+        "BBC"
+      ],
+      "important": true,
+      "why_it_matters": "May influence investor sentiment; this briefing makes no price or return predictions.",
+      "published_at": "2026-12-18T12:20:42Z"
+    }
+  ],
+  "emerging_themes": [
+    {
+      "name": "nvidia",
+      "article_count": 13,
+      "publishers": [
+        "Ars Technica",
+        "BBC",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
+        "https://nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
+        "https://bbc.co.uk/news/articles/c5dj11rl8jz9o?at_campaign=rss&at_medium=RSS",
+        "https://nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
+        "https://nytimes.com/2026/12/17/technology/lutnick-testimony-nvidia-chip-sales-china.html"
+      ],
+      "avg_sentiment": -0.006,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "commerce secretary",
+      "article_count": 8,
+      "publishers": [
+        "BBC",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://bbc.co.uk/news/articles/c5dj11rl8jz9o?at_campaign=rss&at_medium=RSS",
+        "https://nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
+        "https://nytimes.com/2026/12/17/technology/lutnick-testimony-nvidia-chip-sales-china.html",
+        "https://nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html",
+        "https://cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html"
+      ],
+      "avg_sentiment": -0.043,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "interest rates",
+      "article_count": 5,
+      "publishers": [
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates",
+        "https://nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html",
+        "https://nytimes.com/2026/12/17/business/boj-interest-rate-hike.html",
+        "https://theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
+        "https://theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates"
+      ],
+      "avg_sentiment": 0.234,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "andy burnham",
+      "article_count": 4,
+      "publishers": [
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan",
+        "https://theguardian.com/politics/2026/dec/17/smartphone-ban-and-free-buses-among-measures-in-burnhams-10-year-plan-to-reclaim-childhood",
+        "https://theguardian.com/business/nils-pratley-on-finance/2026/dec/17/labour-cutting-energy-costs",
+        "https://theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates"
+      ],
+      "avg_sentiment": -0.0,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "thursday",
+      "article_count": 6,
+      "publishers": [
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
+        "https://theguardian.com/us-news/2026/dec/17/elizabeth-holmes-seeks-to-vacate-conviction",
+        "https://nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
+        "https://theguardian.com/us-news/2026/dec/17/nyc-amazon-delivery-bill-fees",
+        "https://cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html"
+      ],
+      "avg_sentiment": 0.101,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "company",
+      "article_count": 6,
+      "publishers": [
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://nytimes.com/2026/12/18/business/dealbook/warby-parker-smart-glasses.html",
+        "https://theguardian.com/us-news/2026/dec/17/nyc-amazon-delivery-bill-fees",
+        "https://nytimes.com/2026/12/17/technology/lutnick-testimony-nvidia-chip-sales-china.html",
+        "https://nytimes.com/2026/12/17/technology/google-ai-search-schools.html",
+        "https://cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html"
+      ],
+      "avg_sentiment": 0.153,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    }
+  ],
+  "sentiment": {
+    "engine": "lexicon-baseline-v1 (rule-based, VADER-inspired)",
+    "positive": 14,
+    "neutral": 31,
+    "negative": 15,
+    "mean_score": 0.011,
+    "disclaimer": "Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations."
+  },
+  "risks": [
+    "The Guardian reported a negative-toned story: Higher benefits for people who have paid into system under Burnham\u2019s plan (https://theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan)",
+    "The Guardian reported a negative-toned story: Britain hit by more than 100 cyber-attacks a week, watchdog says (https://theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week)",
+    "BBC reported a negative-toned story: Meta loses legal challenge against Ofcom's Online Safety Act fines (https://bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_campaign=rss&at_medium=RSS)"
+  ],
+  "uncertainties": [
+    "Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.",
+    "Themes reflect recurring terms in this retrieval window only, not full market coverage."
+  ],
+  "sources": [
+    {
+      "id": "2ab9f1b8042b155e",
+      "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+      "summary": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
+      "published_at": "2026-12-18T13:33:23Z",
+      "collected_at": "2026-12-18T13:43:16.337579Z",
+      "feed_name": "CNBC / Technology",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": -0.3612,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "35a4876d7e1970a4",
+      "title": "What\u2019s next for Nvidia after Lutnick\u2019s grilling in Congress",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
+      "summary": "Nvidia shares rose nearly 12% on Thursday, their biggest daily gain since Jensen Huang\u2019s return as chief executive was announced in November.",
+      "published_at": "2026-12-18T13:24:32Z",
+      "collected_at": "2026-12-18T13:43:16.337579Z",
+      "feed_name": "CNBC / Technology",
+      "topics": [
+        "ai",
+        "markets"
+      ],
+      "sentiment_score": 0.5859,
+      "sentiment_label": "positive",
+      "suspicious": false
+    },
+    {
+      "id": "73d05eb6378d43de",
+      "title": "Warby Parker\u2019s Next Big Bet: Smart Glasses",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/18/business/dealbook/warby-parker-smart-glasses.html",
+      "summary": "The eyewear brand has started shipping smart glasses powered by Google software, the latest shift for the company.",
+      "published_at": "2026-12-18T13:01:59Z",
+      "collected_at": "2026-12-18T13:43:16.337579Z",
+      "feed_name": "NYT / Business",
+      "topics": [
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "e23e54573330a00f",
+      "title": "Doctors fear AI could hurt patients, but they\u2019re still training it",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/18/doctors-training-ai",
+      "summary": "Through various new AI platforms, doctors are flocking to coach chatbots to give expert-approved responses, read scans and help diagnose disease For roughly 20 hours a week, Jeffrey Huang steps away from caring for patients to train artificial intelligence models to interpret CT scans and MRIs like a radiologist. Shaping the technology from the inside has its draw. \u201cI can at least try my best to ensure the safety of these models and ideally improve patient care,\u201d he said. Continue reading...",
+      "published_at": "2026-12-18T12:51:48Z",
+      "collected_at": "2026-12-18T13:43:16.337579Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": 0.2023,
+      "sentiment_label": "positive",
+      "suspicious": false
+    },
+    {
+      "id": "cb3aca4ccdaef02b",
+      "title": "How managers can coach their teams as AI changes the job",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
+      "summary": "Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.",
+      "published_at": "2026-12-18T12:36:59Z",
+      "collected_at": "2026-12-18T13:43:16.337579Z",
+      "feed_name": "CNBC / Technology",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "421e8fe7bedcb5a1",
+      "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+      "publisher": "BBC",
+      "url": "https://bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_campaign=rss&at_medium=RSS",
+      "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
+      "published_at": "2026-12-18T12:26:05Z",
+      "collected_at": "2026-12-18T13:43:16.337579Z",
+      "feed_name": "BBC / Technology",
+      "topics": [
+        "technology"
+      ],
+      "sentiment_score": -0.5859,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "44aac343fe087688",
+      "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+      "publisher": "BBC",
+      "url": "https://bbc.co.uk/news/articles/c9n70004py6ko?at_campaign=rss&at_medium=RSS",
+      "summary": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
+      "published_at": "2026-12-18T12:20:42Z",
+      "collected_at": "2026-12-18T13:43:16.337579Z",
+      "feed_name": "BBC / Business",
+      "topics": [
+        "markets"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    }
+  ],
+  "validation": {
+    "passed": true,
+    "checks": [
+      {
+        "claim": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html"
+        ]
+      },
+      {
+        "claim": "What\u2019s next for Nvidia after Lutnick\u2019s grilling in Congress",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html"
+        ]
+      },
+      {
+        "claim": "Warby Parker\u2019s Next Big Bet: Smart Glasses",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/18/business/dealbook/warby-parker-smart-glasses.html"
+        ]
+      },
+      {
+        "claim": "Doctors fear AI could hurt patients, but they\u2019re still training it",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/technology/2026/dec/18/doctors-training-ai"
+        ]
+      },
+      {
+        "claim": "How managers can coach their teams as AI changes the job",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html"
+        ]
+      },
+      {
+        "claim": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_campaign=rss&at_medium=RSS"
+        ]
+      },
+      {
+        "claim": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://bbc.co.uk/news/articles/c9n70004py6ko?at_campaign=rss&at_medium=RSS"
+        ]
+      }
+    ],
+    "flags": [],
+    "revisions": 1,
+    "unsupported_removed": 1
+  },
+  "markdown": "# Market Intelligence Briefing - 2026-12-18\n\n**Reporting period:** 2026-12-17 13:43 UTC to 2026-12-18 13:43 UTC  \n**Topics:** ai, economy, markets, technology  \n**Generation mode:** Deterministic fallback (no LLM): extractive summaries and template text\n\n## Executive summary\n\nBetween 2026-12-17 13:43 UTC and 2026-12-18 13:43 UTC, 60 unique articles from 6 publishers were reviewed. Headline tone measured by a rule-based baseline: 14 positive, 31 neutral, 15 negative (mean score +0.01). The most recurring theme was \"nvidia\".\n\n## Key developments\n\n1. **Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet** - _CNBC; 2026-12-18 13:33 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html)\n2. **What\u2019s next for Nvidia after Lutnick\u2019s grilling in Congress** - _CNBC; 2026-12-18 13:24 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html)\n3. **Warby Parker\u2019s Next Big Bet: Smart Glasses** - _NYT; 2026-12-18 13:01 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://nytimes.com/2026/12/18/business/dealbook/warby-parker-smart-glasses.html)\n4. **Doctors fear AI could hurt patients, but they\u2019re still training it** - _The Guardian; 2026-12-18 12:51 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://theguardian.com/technology/2026/dec/18/doctors-training-ai)\n5. **How managers can coach their teams as AI changes the job** - _CNBC; 2026-12-18 12:36 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html)\n6. **Meta loses legal challenge against Ofcom's Online Safety Act fines** - _BBC; 2026-12-18 12:26 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_campaign=rss&at_medium=RSS)\n7. **Cartel of building firms overcharged for schools and hospitals, regulator says** - _BBC; 2026-12-18 12:20 UTC; single-source, attributed_  \n   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  \n   Sources: [1](https://bbc.co.uk/news/articles/c9n70004py6ko?at_campaign=rss&at_medium=RSS)\n\n## Emerging themes\n\n- **nvidia** - 13 articles, 5 publisher(s), avg sentiment -0.01\n- **commerce secretary** - 8 articles, 4 publisher(s), avg sentiment -0.04\n- **interest rates** - 5 articles, 2 publisher(s), avg sentiment +0.23\n- **andy burnham** - 4 articles, 1 publisher(s), avg sentiment -0.00\n- **thursday** - 6 articles, 3 publisher(s), avg sentiment +0.10\n- **company** - 6 articles, 3 publisher(s), avg sentiment +0.15\n\n## Sentiment overview\n\nEngine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 14 / Neutral 31 / Negative 15; mean +0.01.\n\n_Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations._\n\n## Risks\n\n- The Guardian reported a negative-toned story: Higher benefits for people who have paid into system under Burnham\u2019s plan (https://theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan)\n- The Guardian reported a negative-toned story: Britain hit by more than 100 cyber-attacks a week, watchdog says (https://theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week)\n- BBC reported a negative-toned story: Meta loses legal challenge against Ofcom's Online Safety Act fines (https://bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_campaign=rss&at_medium=RSS)\n\n## Uncertainties\n\n- Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.\n- Themes reflect recurring terms in this retrieval window only, not full market coverage.\n\n## Verification summary\n\nPassed: True; revisions: 1; unsupported claims removed: 1.\n\n## Source references\n\n- CNBC - [Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet](https://cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html) (2026-12-18 13:33 UTC; collected 2026-12-18 13:43 UTC)\n- CNBC - [What\u2019s next for Nvidia after Lutnick\u2019s grilling in Congress](https://cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html) (2026-12-18 13:24 UTC; collected 2026-12-18 13:43 UTC)\n- NYT - [Warby Parker\u2019s Next Big Bet: Smart Glasses](https://nytimes.com/2026/12/18/business/dealbook/warby-parker-smart-glasses.html) (2026-12-18 13:01 UTC; collected 2026-12-18 13:43 UTC)\n- The Guardian - [Doctors fear AI could hurt patients, but they\u2019re still training it](https://theguardian.com/technology/2026/dec/18/doctors-training-ai) (2026-12-18 12:51 UTC; collected 2026-12-18 13:43 UTC)\n- CNBC - [How managers can coach their teams as AI changes the job](https://cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html) (2026-12-18 12:36 UTC; collected 2026-12-18 13:43 UTC)\n- BBC - [Meta loses legal challenge against Ofcom's Online Safety Act fines](https://bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_campaign=rss&at_medium=RSS) (2026-12-18 12:26 UTC; collected 2026-12-18 13:43 UTC)\n- BBC - [Cartel of building firms overcharged for schools and hospitals, regulator says](https://bbc.co.uk/news/articles/c9n70004py6ko?at_campaign=rss&at_medium=RSS) (2026-12-18 12:20 UTC; collected 2026-12-18 13:43 UTC)\n\n---\nHeadlines and links belong to their publishers; this report quotes only headlines and short extracts. Not investment advice.",
+  "email_draft": "Subject: Daily Market Intelligence Briefing - 2026-12-18\n\n[DRAFT - NOT SENT. Review before sending.]\n\nHello,\n\nBetween 2026-12-17 13:43 UTC and 2026-12-18 13:43 UTC, 60 unique articles from 6 publishers were reviewed. Headline tone measured by a rule-based baseline: 14 positive, 31 neutral, 15 negative (mean score +0.01). The most recurring theme was \"nvidia\".\n\nKey developments:\n- Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet (CNBC) https://cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html\n- What\u2019s next for Nvidia after Lutnick\u2019s grilling in Congress (CNBC) https://cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html\n- Warby Parker\u2019s Next Big Bet: Smart Glasses (NYT) https://nytimes.com/2026/12/18/business/dealbook/warby-parker-smart-glasses.html\n- Doctors fear AI could hurt patients, but they\u2019re still training it (The Guardian) https://theguardian.com/technology/2026/dec/18/doctors-training-ai\n- How managers can coach their teams as AI changes the job (CNBC) https://cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html\n\nSentiment signals are analytical, not forecasts. Mode: Deterministic fallback (no LLM): extractive summaries and template text.\n\nRegards",
+  "is_sample": false
+}
