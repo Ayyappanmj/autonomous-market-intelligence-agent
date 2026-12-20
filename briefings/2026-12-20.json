@@ -1,0 +1,450 @@
+{
+  "id": "64f8d92939b6",
+  "generated_at": "2026-12-20T13:08:04.870360Z",
+  "period_start": "2026-12-19T13:08:04.870360Z",
+  "period_end": "2026-12-20T13:08:04.870360Z",
+  "topics": [
+    "ai",
+    "economy",
+    "markets",
+    "technology"
+  ],
+  "mode": "deterministic_fallback",
+  "mode_label": "Deterministic fallback (no LLM): extractive summaries and template text",
+  "executive_summary": "Between 2026-12-19 13:08 UTC and 2026-12-20 13:08 UTC, 12 unique articles from 4 publishers were reviewed. Headline tone measured by a rule-based baseline: 1 positive, 5 neutral, 6 negative (mean score -0.15). The most recurring theme was \"some\".",
+  "key_developments": [
+    {
+      "text": "Forced to Take Early Retirement, and Taking a Hit to Their Savings",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/20/business/forced-retirement-laid-off.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May inform views on growth, inflation or policy; it is not an economic forecast.",
+      "published_at": "2026-12-20T12:13:03Z"
+    },
+    {
+      "text": "\u2018Bazooka\u2019? \u2018melon\u2019? It doesn\u2019t matter what it is, a family safe word could protect you from AI scams",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-20T07:00:03Z"
+    },
+    {
+      "text": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
+      "published_at": "2026-12-20T03:19:54Z"
+    },
+    {
+      "text": "Australia\u2019s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-20T02:27:23Z"
+    },
+    {
+      "text": "I asked an AI bot to make my phone calls. Here's what happened",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://bbc.co.uk/news/articles/cm0eve81dlxro?at_campaign=rss&at_medium=RSS"
+      ],
+      "publishers": [
+        "BBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-20T00:40:33Z"
+    },
+    {
+      "text": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://bbc.co.uk/news/articles/cwgklldrp8lko?at_campaign=rss&at_medium=RSS"
+      ],
+      "publishers": [
+        "BBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-19T23:05:29Z"
+    },
+    {
+      "text": "Holiday Catalogs Don\u2019t Have Prices. Why?",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
+      "published_at": "2026-12-19T19:20:42Z"
+    },
+    {
+      "text": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May influence investor sentiment; this briefing makes no price or return predictions.",
+      "published_at": "2026-12-19T18:19:58Z"
+    }
+  ],
+  "emerging_themes": [
+    {
+      "name": "some",
+      "article_count": 5,
+      "publishers": [
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://nytimes.com/2026/12/20/business/forced-retirement-laid-off.html",
+        "https://theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams",
+        "https://theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
+        "https://theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
+        "https://theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models"
+      ],
+      "avg_sentiment": -0.225,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "making",
+      "article_count": 3,
+      "publishers": [
+        "BBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams",
+        "https://bbc.co.uk/news/articles/cm0eve81dlxro?at_campaign=rss&at_medium=RSS",
+        "https://nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html"
+      ],
+      "avg_sentiment": -0.127,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "due",
+      "article_count": 3,
+      "publishers": [
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
+        "https://theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+        "https://theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models"
+      ],
+      "avg_sentiment": -0.148,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "futures",
+      "article_count": 2,
+      "publishers": [
+        "BBC",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://bbc.co.uk/news/articles/cwgklldrp8lko?at_campaign=rss&at_medium=RSS",
+        "https://theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models"
+      ],
+      "avg_sentiment": -0.17,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "expect",
+      "article_count": 2,
+      "publishers": [
+        "CNBC",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
+        "https://cnbc.com/2026/12/19/gta-6-ai-pc-builds.html"
+      ],
+      "avg_sentiment": -0.201,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "cash",
+      "article_count": 2,
+      "publishers": [
+        "CNBC",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams",
+        "https://cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html"
+      ],
+      "avg_sentiment": 0.113,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    }
+  ],
+  "sentiment": {
+    "engine": "lexicon-baseline-v1 (rule-based, VADER-inspired)",
+    "positive": 1,
+    "neutral": 5,
+    "negative": 6,
+    "mean_score": -0.153,
+    "disclaimer": "Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations."
+  },
+  "risks": [
+    "The Guardian reported a negative-toned story: A four-week hunger strike in San Francisco, over AI safety standards, comes to an end (https://theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic)",
+    "The Guardian reported a negative-toned story: Australia\u2019s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor (https://theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse)",
+    "NYT reported a negative-toned story: Forced to Take Early Retirement, and Taking a Hit to Their Savings (https://nytimes.com/2026/12/20/business/forced-retirement-laid-off.html)"
+  ],
+  "uncertainties": [
+    "Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.",
+    "Themes reflect recurring terms in this retrieval window only, not full market coverage."
+  ],
+  "sources": [
+    {
+      "id": "0c20367eb2c00ffe",
+      "title": "Forced to Take Early Retirement, and Taking a Hit to Their Savings",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/20/business/forced-retirement-laid-off.html",
+      "summary": "Some people over 55 who lose their jobs can have difficulty finding a new role, and are sometimes forced to quit working. Their retirement savings can take a big hit.",
+      "published_at": "2026-12-20T12:13:03Z",
+      "collected_at": "2026-12-20T13:08:04.870360Z",
+      "feed_name": "NYT / Business",
+      "topics": [
+        "economy"
+      ],
+      "sentiment_score": -0.3818,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "565868ad1b4a8393",
+      "title": "\u2018Bazooka\u2019? \u2018melon\u2019? It doesn\u2019t matter what it is, a family safe word could protect you from AI scams",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams",
+      "summary": "Tech is making it easier than ever for fraudsters to impersonate people, but there are ways to protect yourself Your sister calls and says her bank card has been stolen and she needs to borrow some money. It seems out of character but she sounds desperate and of course you want to help. But before you arrange to transfer the cash, you ask for your family\u2019s safe word. At that point the phone line goes dead. Continue reading...",
+      "published_at": "2026-12-20T07:00:03Z",
+      "collected_at": "2026-12-20T13:08:04.870360Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "e86641dbbb643b5e",
+      "title": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
+      "summary": "Long-running industrial dispute affects QantasLink\u2019s fleet of 18 Airbus A220 aircraft, which covers about 12% of airline\u2019s domestic flights Get our breaking news email , free app or daily news podcast Some Qantas flights over the Christmas break are being cancelled due to a long-running industrial dispute between the airline and some of its pilots. The dispute affects only QantasLink\u2019s fleet of 18 Airbus A220 aircraft, which fly to regional destinations and operate about 12% of the airline\u2019s tot",
+      "published_at": "2026-12-20T03:19:54Z",
+      "collected_at": "2026-12-20T13:08:04.870360Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "2da3a150f9952903",
+      "title": "Australia\u2019s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
+      "summary": "With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As December rolls on, the arrival each day of the now-familiar \u201cwe are informing you we have been the victim of a cyber-attack and your information was compromised\u201d email from seemingly every retailer we\u2019ve ever bought something from has some comparing it to an a",
+      "published_at": "2026-12-20T02:27:23Z",
+      "collected_at": "2026-12-20T13:08:04.870360Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": -0.4019,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "1b9a237a4cdfba7b",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "publisher": "BBC",
+      "url": "https://bbc.co.uk/news/articles/cm0eve81dlxro?at_campaign=rss&at_medium=RSS",
+      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "published_at": "2026-12-20T00:40:33Z",
+      "collected_at": "2026-12-20T13:08:04.870360Z",
+      "feed_name": "BBC / Business",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": -0.3818,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "2385c1df2e0bd071",
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "publisher": "BBC",
+      "url": "https://bbc.co.uk/news/articles/cwgklldrp8lko?at_campaign=rss&at_medium=RSS",
+      "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+      "published_at": "2026-12-19T23:05:29Z",
+      "collected_at": "2026-12-20T13:08:04.870360Z",
+      "feed_name": "BBC / Technology",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "2d58c961342affd8",
+      "title": "Holiday Catalogs Don\u2019t Have Prices. Why?",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html",
+      "summary": "Retailers like Amazon and Target are printing QR codes rather than prices, making it difficult for shoppers to know whether they are getting a bargain.",
+      "published_at": "2026-12-19T19:20:42Z",
+      "collected_at": "2026-12-20T13:08:04.870360Z",
+      "feed_name": "NYT / Business",
+      "topics": [
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "334e22468c14f7cb",
+      "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+      "summary": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
+      "published_at": "2026-12-19T18:19:58Z",
+      "collected_at": "2026-12-20T13:08:04.870360Z",
+      "feed_name": "CNBC / Technology",
+      "topics": [
+        "markets"
+      ],
+      "sentiment_score": 0.2263,
+      "sentiment_label": "positive",
+      "suspicious": false
+    },
+    {
+      "id": "1b9a237a4cdfba7b",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "publisher": "BBC",
+      "url": "https://bbc.co.uk/news/articles/cm0eve81dlxro?at_campaign=rss&at_medium=RSS",
+      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "published_at": "2026-12-20T00:40:33Z",
+      "collected_at": "2026-12-20T13:08:04.870360Z",
+      "feed_name": "BBC / Technology",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    }
+  ],
+  "validation": {
+    "passed": true,
+    "checks": [
+      {
+        "claim": "Forced to Take Early Retirement, and Taking a Hit to Their Savings",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/20/business/forced-retirement-laid-off.html"
+        ]
+      },
+      {
+        "claim": "\u2018Bazooka\u2019? \u2018melon\u2019? It doesn\u2019t matter what it is, a family safe word could protect you from AI scams",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams"
+        ]
+      },
+      {
+        "claim": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute"
+        ]
+      },
+      {
+        "claim": "Australia\u2019s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse"
+        ]
+      },
+      {
+        "claim": "I asked an AI bot to make my phone calls. Here's what happened",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://bbc.co.uk/news/articles/cm0eve81dlxro?at_campaign=rss&at_medium=RSS"
+        ]
+      },
+      {
+        "claim": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://bbc.co.uk/news/articles/cwgklldrp8lko?at_campaign=rss&at_medium=RSS"
+        ]
+      },
+      {
+        "claim": "Holiday Catalogs Don\u2019t Have Prices. Why?",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html"
+        ]
+      },
+      {
+        "claim": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html"
+        ]
+      }
+    ],
+    "flags": [],
+    "revisions": 0,
+    "unsupported_removed": 0
+  },
+  "markdown": "# Market Intelligence Briefing - 2026-12-20\n\n**Reporting period:** 2026-12-19 13:08 UTC to 2026-12-20 13:08 UTC  \n**Topics:** ai, economy, markets, technology  \n**Generation mode:** Deterministic fallback (no LLM): extractive summaries and template text\n\n## Executive summary\n\nBetween 2026-12-19 13:08 UTC and 2026-12-20 13:08 UTC, 12 unique articles from 4 publishers were reviewed. Headline tone measured by a rule-based baseline: 1 positive, 5 neutral, 6 negative (mean score -0.15). The most recurring theme was \"some\".\n\n## Key developments\n\n1. **Forced to Take Early Retirement, and Taking a Hit to Their Savings** - _NYT; 2026-12-20 12:13 UTC; single-source, attributed_  \n   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  \n   Sources: [1](https://nytimes.com/2026/12/20/business/forced-retirement-laid-off.html)\n2. **\u2018Bazooka\u2019? \u2018melon\u2019? It doesn\u2019t matter what it is, a family safe word could protect you from AI scams** - _The Guardian; 2026-12-20 07:00 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams)\n3. **Christmas flights cancelled as regional pilots battle Qantas over pay and conditions** - _The Guardian; 2026-12-20 03:19 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute)\n4. **Australia\u2019s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor** - _The Guardian; 2026-12-20 02:27 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse)\n5. **I asked an AI bot to make my phone calls. Here's what happened** - _BBC; 2026-12-20 00:40 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://bbc.co.uk/news/articles/cm0eve81dlxro?at_campaign=rss&at_medium=RSS)\n6. **His stunning exam results sparked suspicions of AI cheating - then he was found dead** - _BBC; 2026-12-19 23:05 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://bbc.co.uk/news/articles/cwgklldrp8lko?at_campaign=rss&at_medium=RSS)\n7. **Holiday Catalogs Don\u2019t Have Prices. Why?** - _NYT; 2026-12-19 19:20 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html)\n8. **From market rout to rally: How we navigated Wall Street's wild week in stocks** - _CNBC; 2026-12-19 18:19 UTC; single-source, attributed_  \n   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  \n   Sources: [1](https://cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html)\n\n## Emerging themes\n\n- **some** - 5 articles, 2 publisher(s), avg sentiment -0.23\n- **making** - 3 articles, 3 publisher(s), avg sentiment -0.13\n- **due** - 3 articles, 1 publisher(s), avg sentiment -0.15\n- **futures** - 2 articles, 2 publisher(s), avg sentiment -0.17\n- **expect** - 2 articles, 2 publisher(s), avg sentiment -0.20\n- **cash** - 2 articles, 2 publisher(s), avg sentiment +0.11\n\n## Sentiment overview\n\nEngine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 1 / Neutral 5 / Negative 6; mean -0.15.\n\n_Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations._\n\n## Risks\n\n- The Guardian reported a negative-toned story: A four-week hunger strike in San Francisco, over AI safety standards, comes to an end (https://theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic)\n- The Guardian reported a negative-toned story: Australia\u2019s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor (https://theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse)\n- NYT reported a negative-toned story: Forced to Take Early Retirement, and Taking a Hit to Their Savings (https://nytimes.com/2026/12/20/business/forced-retirement-laid-off.html)\n\n## Uncertainties\n\n- Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.\n- Themes reflect recurring terms in this retrieval window only, not full market coverage.\n\n## Verification summary\n\nPassed: True; revisions: 0; unsupported claims removed: 0.\n\n## Source references\n\n- NYT - [Forced to Take Early Retirement, and Taking a Hit to Their Savings](https://nytimes.com/2026/12/20/business/forced-retirement-laid-off.html) (2026-12-20 12:13 UTC; collected 2026-12-20 13:08 UTC)\n- The Guardian - [\u2018Bazooka\u2019? \u2018melon\u2019? It doesn\u2019t matter what it is, a family safe word could protect you from AI scams](https://theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams) (2026-12-20 07:00 UTC; collected 2026-12-20 13:08 UTC)\n- The Guardian - [Christmas flights cancelled as regional pilots battle Qantas over pay and conditions](https://theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute) (2026-12-20 03:19 UTC; collected 2026-12-20 13:08 UTC)\n- The Guardian - [Australia\u2019s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor](https://theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse) (2026-12-20 02:27 UTC; collected 2026-12-20 13:08 UTC)\n- BBC - [I asked an AI bot to make my phone calls. Here's what happened](https://bbc.co.uk/news/articles/cm0eve81dlxro?at_campaign=rss&at_medium=RSS) (2026-12-20 00:40 UTC; collected 2026-12-20 13:08 UTC)\n- BBC - [His stunning exam results sparked suspicions of AI cheating - then he was found dead](https://bbc.co.uk/news/articles/cwgklldrp8lko?at_campaign=rss&at_medium=RSS) (2026-12-19 23:05 UTC; collected 2026-12-20 13:08 UTC)\n- NYT - [Holiday Catalogs Don\u2019t Have Prices. Why?](https://nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html) (2026-12-19 19:20 UTC; collected 2026-12-20 13:08 UTC)\n- CNBC - [From market rout to rally: How we navigated Wall Street's wild week in stocks](https://cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html) (2026-12-19 18:19 UTC; collected 2026-12-20 13:08 UTC)\n- BBC - [I asked an AI bot to make my phone calls. Here's what happened](https://bbc.co.uk/news/articles/cm0eve81dlxro?at_campaign=rss&at_medium=RSS) (2026-12-20 00:40 UTC; collected 2026-12-20 13:08 UTC)\n\n---\nHeadlines and links belong to their publishers; this report quotes only headlines and short extracts. Not investment advice.",
+  "email_draft": "Subject: Daily Market Intelligence Briefing - 2026-12-20\n\n[DRAFT - NOT SENT. Review before sending.]\n\nHello,\n\nBetween 2026-12-19 13:08 UTC and 2026-12-20 13:08 UTC, 12 unique articles from 4 publishers were reviewed. Headline tone measured by a rule-based baseline: 1 positive, 5 neutral, 6 negative (mean score -0.15). The most recurring theme was \"some\".\n\nKey developments:\n- Forced to Take Early Retirement, and Taking a Hit to Their Savings (NYT) https://nytimes.com/2026/12/20/business/forced-retirement-laid-off.html\n- \u2018Bazooka\u2019? \u2018melon\u2019? It doesn\u2019t matter what it is, a family safe word could protect you from AI scams (The Guardian) https://theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams\n- Christmas flights cancelled as regional pilots battle Qantas over pay and conditions (The Guardian) https://theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute\n- Australia\u2019s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor (The Guardian) https://theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse\n- I asked an AI bot to make my phone calls. Here's what happened (BBC) https://bbc.co.uk/news/articles/cm0eve81dlxro?at_campaign=rss&at_medium=RSS\n\nSentiment signals are analytical, not forecasts. Mode: Deterministic fallback (no LLM): extractive summaries and template text.\n\nRegards",
+  "is_sample": false
+}
