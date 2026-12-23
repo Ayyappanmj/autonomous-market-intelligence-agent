@@ -1,0 +1,504 @@
+{
+  "id": "8d585cb2c266",
+  "generated_at": "2026-12-23T14:43:50.022572Z",
+  "period_start": "2026-12-22T14:43:50.022572Z",
+  "period_end": "2026-12-23T14:43:50.022572Z",
+  "topics": [
+    "ai",
+    "economy",
+    "markets",
+    "technology"
+  ],
+  "mode": "deterministic_fallback",
+  "mode_label": "Deterministic fallback (no LLM): extractive summaries and template text",
+  "executive_summary": "Between 2026-12-22 14:43 UTC and 2026-12-23 14:43 UTC, 43 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 6 positive, 25 neutral, 12 negative (mean score -0.04). The most recurring theme was \"controls\".",
+  "key_developments": [
+    {
+      "text": "Prices Remained Elevated in November Despite Falling Energy Costs",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May influence investor sentiment; this briefing makes no price or return predictions.",
+      "published_at": "2026-12-23T14:24:36Z"
+    },
+    {
+      "text": "Imperial Brands receives \u2018best and final\u2019 takeover offer, as Santa rally drives FTSE 100 higher \u2013 business live",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
+      "published_at": "2026-12-23T14:11:55Z"
+    },
+    {
+      "text": "Home Bargains pays out near \u00a360m dividend to one of Britain\u2019s richest families",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/business/2026/dec/23/home-bargains-morris-divdend-payout-retail"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May influence investor sentiment; this briefing makes no price or return predictions.",
+      "published_at": "2026-12-23T13:28:20Z"
+    },
+    {
+      "text": "Pension provider Fidelity says customer data stolen in cyber-attack",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
+      "published_at": "2026-12-23T12:48:31Z"
+    },
+    {
+      "text": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://bbc.co.uk/news/articles/cq622mjrxxrdo?at_campaign=rss&at_medium=RSS"
+      ],
+      "publishers": [
+        "BBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-23T12:36:17Z"
+    },
+    {
+      "text": "This Christmas, Americans are spending like Santa but feeling like Scrooge",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/business/2026/dec/23/christmas-shopping-income-inequality"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May inform views on growth, inflation or policy; it is not an economic forecast.",
+      "published_at": "2026-12-23T12:30:32Z"
+    },
+    {
+      "text": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-23T12:00:01Z"
+    },
+    {
+      "text": "Trump reportedly warns AI chip export curbs risk \u2018large-scale trade war\u2019",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-23T11:06:44Z"
+    }
+  ],
+  "emerging_themes": [
+    {
+      "name": "controls",
+      "article_count": 9,
+      "publishers": [
+        "Ars Technica",
+        "BBC",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/business/2026/dec/23/home-bargains-morris-divdend-payout-retail",
+        "https://bbc.co.uk/news/articles/cq622mjrxxrdo?at_campaign=rss&at_medium=RSS",
+        "https://theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+        "https://bbc.co.uk/news/articles/cm200p74pq3eo?at_campaign=rss&at_medium=RSS",
+        "https://nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html"
+      ],
+      "avg_sentiment": -0.158,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "china",
+      "article_count": 9,
+      "publishers": [
+        "Ars Technica",
+        "BBC",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+        "https://theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+        "https://bbc.co.uk/news/articles/cm200p74pq3eo?at_campaign=rss&at_medium=RSS",
+        "https://nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
+        "https://cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+      ],
+      "avg_sentiment": -0.193,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "trump",
+      "article_count": 9,
+      "publishers": [
+        "Ars Technica",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+        "https://theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
+        "https://cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+        "https://theguardian.com/commentisfree/2026/dec/22/the-guardian-view-on-javier-mileis-recession-the-familiar-failures-of-free-market-fundamentalism",
+        "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china"
+      ],
+      "avg_sentiment": -0.067,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "chip",
+      "article_count": 7,
+      "publishers": [
+        "BBC",
+        "CNBC",
+        "NYT"
+      ],
+      "evidence": [
+        "https://cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+        "https://bbc.co.uk/news/articles/cm200p74pq3eo?at_campaign=rss&at_medium=RSS",
+        "https://cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+        "https://nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
+        "https://cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+      ],
+      "avg_sentiment": -0.132,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "artificial intelligence",
+      "article_count": 4,
+      "publishers": [
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/film/2026/dec/23/sam-altman-artificial-movie",
+        "https://nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html",
+        "https://theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
+        "https://theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips"
+      ],
+      "avg_sentiment": -0.095,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "company",
+      "article_count": 6,
+      "publishers": [
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/business/2026/dec/23/home-bargains-morris-divdend-payout-retail",
+        "https://theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
+        "https://cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
+        "https://nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html",
+        "https://nytimes.com/2026/12/22/business/media/brian-roberts-versant-stake-len-blavatnik.html"
+      ],
+      "avg_sentiment": -0.038,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    }
+  ],
+  "sentiment": {
+    "engine": "lexicon-baseline-v1 (rule-based, VADER-inspired)",
+    "positive": 6,
+    "neutral": 25,
+    "negative": 12,
+    "mean_score": -0.037,
+    "disclaimer": "Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations."
+  },
+  "risks": [
+    "The Guardian reported a negative-toned story: The Guardian view on Javier Milei\u2019s recession: the familiar failures of free-market fundamentalism | Editorial (https://theguardian.com/commentisfree/2026/dec/22/the-guardian-view-on-javier-mileis-recession-the-familiar-failures-of-free-market-fundamentalism)",
+    "The Guardian reported a negative-toned story: Federal government joins states for first time in lawsuit against Roblox (https://theguardian.com/games/2026/dec/22/roblox-utah-pennsylvania-federal-government-lawsuit)",
+    "The Guardian reported a negative-toned story: China reportedly considering rare earth export ban after US curbs on AI chips (https://theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips)"
+  ],
+  "uncertainties": [
+    "Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.",
+    "Themes reflect recurring terms in this retrieval window only, not full market coverage."
+  ],
+  "sources": [
+    {
+      "id": "1f4710492fe4b8ac",
+      "title": "Prices Remained Elevated in November Despite Falling Energy Costs",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
+      "summary": "The Personal Consumption Expenditures index, the Federal Reserve\u2019s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier.",
+      "published_at": "2026-12-23T14:24:36Z",
+      "collected_at": "2026-12-23T14:43:50.022572Z",
+      "feed_name": "NYT / Business",
+      "topics": [
+        "markets",
+        "economy"
+      ],
+      "sentiment_score": -0.25,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "430cf2bc81552d03",
+      "title": "Imperial Brands receives \u2018best and final\u2019 takeover offer, as Santa rally drives FTSE 100 higher \u2013 business live",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
+      "summary": "Rolling coverage of the latest economic and financial news, on the final full trading day before Christmas in London Stocks are continuing to rally in London, lifting the FTSE 100 share index up by 0.75%. The blue-chip Footsie is now up 82 points at 10,884, the highest since 10 December. Continue reading...",
+      "published_at": "2026-12-23T14:11:55Z",
+      "collected_at": "2026-12-23T14:43:50.022572Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "technology",
+        "markets",
+        "economy"
+      ],
+      "sentiment_score": 0.7506,
+      "sentiment_label": "positive",
+      "suspicious": false
+    },
+    {
+      "id": "b07b276605cd1b8e",
+      "title": "Home Bargains pays out near \u00a360m dividend to one of Britain\u2019s richest families",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/2026/dec/23/home-bargains-morris-divdend-payout-retail",
+      "summary": "Majority of \u00a358m went to billionaire founder Tom Morris, who set up first store in Liverpool in 1976 One of Britain\u2019s richest families has received a near \u00a360m dividend from Home Bargains, the Liverpool-based budget retailer which has thrived while rivals such as Poundland struggled. The vast majority of the payment from TJ Morris, the company behind the chain, went to Tom Morris, the 72-year-old billionaire founder who controls more than 90% of its shares. The rest is owned by family trusts. Co",
+      "published_at": "2026-12-23T13:28:20Z",
+      "collected_at": "2026-12-23T14:43:50.022572Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "markets"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "bf21f4f64928a37a",
+      "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
+      "summary": "Names, emails, dates of birth and postcodes obtained, and firm will contact people affected directly Business live \u2013 latest updates The pension provider Fidelity International has become the latest major corporate business to experience a cyber-attack after it said customer data had been stolen by hackers. Fidelity said the names, email addresses, dates of birth and postcodes had been obtained but did not specify the number of people affected. Although Fidelity International has 1.7 million cust",
+      "published_at": "2026-12-23T12:48:31Z",
+      "collected_at": "2026-12-23T14:43:50.022572Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "da5dfceaa8b1ade7",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "publisher": "BBC",
+      "url": "https://bbc.co.uk/news/articles/cq622mjrxxrdo?at_campaign=rss&at_medium=RSS",
+      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+      "published_at": "2026-12-23T12:36:17Z",
+      "collected_at": "2026-12-23T14:43:50.022572Z",
+      "feed_name": "BBC / Business",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": -0.25,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "b2a9c8f544172287",
+      "title": "This Christmas, Americans are spending like Santa but feeling like Scrooge",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/2026/dec/23/christmas-shopping-income-inequality",
+      "summary": "Income inequality is rising, but everyone is still shopping \u2013 some on luxuries, some on necessities. How long can it last? If there\u2019s any place to escape the gloominess of today\u2019s economy, it would be here: on Madison Avenue in New York City, even the shopping bags glitter. Lipsticked women walk down Manhattan\u2019s famous retail corridor bundled in long fur coats or luxuriously thick down jackets, toting their holiday purchases on one arm. Behind designer storefronts, handbags and heels are on disp",
+      "published_at": "2026-12-23T12:30:32Z",
+      "collected_at": "2026-12-23T14:43:50.022572Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "economy"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "411d05fc9c77ca8b",
+      "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+      "summary": "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.",
+      "published_at": "2026-12-23T12:00:01Z",
+      "collected_at": "2026-12-23T14:43:50.022572Z",
+      "feed_name": "CNBC / Technology",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": 0.3818,
+      "sentiment_label": "positive",
+      "suspicious": false
+    },
+    {
+      "id": "af26206b9d47ef71",
+      "title": "Trump reportedly warns AI chip export curbs risk \u2018large-scale trade war\u2019",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+      "summary": "U.S. President Donald Trump has reportedly warned new legislation restricting the export of advanced AI chips to China could cause a \"large-scale trade war.\"",
+      "published_at": "2026-12-23T11:06:44Z",
+      "collected_at": "2026-12-23T14:43:50.022572Z",
+      "feed_name": "CNBC / Technology",
+      "topics": [
+        "ai",
+        "technology",
+        "economy"
+      ],
+      "sentiment_score": -0.5574,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "430cf2bc81552d03",
+      "title": "Imperial Brands receives \u2018best and final\u2019 takeover offer, as Santa rally drives FTSE 100 higher \u2013 business live",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
+      "summary": "Rolling coverage of the latest economic and financial news, on the final full trading day before Christmas in London Stocks are continuing to rally in London, lifting the FTSE 100 share index up by 0.75%. The blue-chip Footsie is now up 82 points at 10,884, the highest since 10 December. Continue reading...",
+      "published_at": "2026-12-23T14:11:55Z",
+      "collected_at": "2026-12-23T14:43:50.022572Z",
+      "feed_name": "The Guardian / Economics",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    },
+    {
+      "id": "bf21f4f64928a37a",
+      "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
+      "summary": "Names, emails, dates of birth and postcodes obtained, and firm will contact people affected directly Business live \u2013 latest updates The pension provider Fidelity International has become the latest major corporate business to experience a cyber-attack after it said customer data had been stolen by hackers. Fidelity said the names, email addresses, dates of birth and postcodes had been obtained but did not specify the number of people affected. Although Fidelity International has 1.7 million cust",
+      "published_at": "2026-12-23T12:48:31Z",
+      "collected_at": "2026-12-23T14:43:50.022572Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    },
+    {
+      "id": "da5dfceaa8b1ade7",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "publisher": "BBC",
+      "url": "https://bbc.co.uk/news/articles/cq622mjrxxrdo?at_campaign=rss&at_medium=RSS",
+      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+      "published_at": "2026-12-23T12:36:17Z",
+      "collected_at": "2026-12-23T14:43:50.022572Z",
+      "feed_name": "BBC / Technology",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    }
+  ],
+  "validation": {
+    "passed": true,
+    "checks": [
+      {
+        "claim": "Prices Remained Elevated in November Despite Falling Energy Costs",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html"
+        ]
+      },
+      {
+        "claim": "Imperial Brands receives \u2018best and final\u2019 takeover offer, as Santa rally drives FTSE 100 higher \u2013 business live",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates"
+        ]
+      },
+      {
+        "claim": "Home Bargains pays out near \u00a360m dividend to one of Britain\u2019s richest families",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/business/2026/dec/23/home-bargains-morris-divdend-payout-retail"
+        ]
+      },
+      {
+        "claim": "Pension provider Fidelity says customer data stolen in cyber-attack",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack"
+        ]
+      },
+      {
+        "claim": "Anthropic's internal AI agents could cheat safety controls, report says",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://bbc.co.uk/news/articles/cq622mjrxxrdo?at_campaign=rss&at_medium=RSS"
+        ]
+      },
+      {
+        "claim": "This Christmas, Americans are spending like Santa but feeling like Scrooge",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/business/2026/dec/23/christmas-shopping-income-inequality"
+        ]
+      },
+      {
+        "claim": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html"
+        ]
+      },
+      {
+        "claim": "Trump reportedly warns AI chip export curbs risk \u2018large-scale trade war\u2019",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+        ]
+      }
+    ],
+    "flags": [],
+    "revisions": 0,
+    "unsupported_removed": 0
+  },
+  "markdown": "# Market Intelligence Briefing - 2026-12-23\n\n**Reporting period:** 2026-12-22 14:43 UTC to 2026-12-23 14:43 UTC  \n**Topics:** ai, economy, markets, technology  \n**Generation mode:** Deterministic fallback (no LLM): extractive summaries and template text\n\n## Executive summary\n\nBetween 2026-12-22 14:43 UTC and 2026-12-23 14:43 UTC, 43 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 6 positive, 25 neutral, 12 negative (mean score -0.04). The most recurring theme was \"controls\".\n\n## Key developments\n\n1. **Prices Remained Elevated in November Despite Falling Energy Costs** - _NYT; 2026-12-23 14:24 UTC; single-source, attributed_  \n   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  \n   Sources: [1](https://nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html)\n2. **Imperial Brands receives \u2018best and final\u2019 takeover offer, as Santa rally drives FTSE 100 higher \u2013 business live** - _The Guardian; 2026-12-23 14:11 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates)\n3. **Home Bargains pays out near \u00a360m dividend to one of Britain\u2019s richest families** - _The Guardian; 2026-12-23 13:28 UTC; single-source, attributed_  \n   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  \n   Sources: [1](https://theguardian.com/business/2026/dec/23/home-bargains-morris-divdend-payout-retail)\n4. **Pension provider Fidelity says customer data stolen in cyber-attack** - _The Guardian; 2026-12-23 12:48 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack)\n5. **Anthropic's internal AI agents could cheat safety controls, report says** - _BBC; 2026-12-23 12:36 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://bbc.co.uk/news/articles/cq622mjrxxrdo?at_campaign=rss&at_medium=RSS)\n6. **This Christmas, Americans are spending like Santa but feeling like Scrooge** - _The Guardian; 2026-12-23 12:30 UTC; single-source, attributed_  \n   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  \n   Sources: [1](https://theguardian.com/business/2026/dec/23/christmas-shopping-income-inequality)\n7. **AI enters its voice era as OpenAI, Anthropic and Meta vie to win users** - _CNBC; 2026-12-23 12:00 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html)\n8. **Trump reportedly warns AI chip export curbs risk \u2018large-scale trade war\u2019** - _CNBC; 2026-12-23 11:06 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html)\n\n## Emerging themes\n\n- **controls** - 9 articles, 5 publisher(s), avg sentiment -0.16\n- **china** - 9 articles, 5 publisher(s), avg sentiment -0.19\n- **trump** - 9 articles, 4 publisher(s), avg sentiment -0.07\n- **chip** - 7 articles, 3 publisher(s), avg sentiment -0.13\n- **artificial intelligence** - 4 articles, 2 publisher(s), avg sentiment -0.10\n- **company** - 6 articles, 3 publisher(s), avg sentiment -0.04\n\n## Sentiment overview\n\nEngine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 6 / Neutral 25 / Negative 12; mean -0.04.\n\n_Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations._\n\n## Risks\n\n- The Guardian reported a negative-toned story: The Guardian view on Javier Milei\u2019s recession: the familiar failures of free-market fundamentalism | Editorial (https://theguardian.com/commentisfree/2026/dec/22/the-guardian-view-on-javier-mileis-recession-the-familiar-failures-of-free-market-fundamentalism)\n- The Guardian reported a negative-toned story: Federal government joins states for first time in lawsuit against Roblox (https://theguardian.com/games/2026/dec/22/roblox-utah-pennsylvania-federal-government-lawsuit)\n- The Guardian reported a negative-toned story: China reportedly considering rare earth export ban after US curbs on AI chips (https://theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips)\n\n## Uncertainties\n\n- Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.\n- Themes reflect recurring terms in this retrieval window only, not full market coverage.\n\n## Verification summary\n\nPassed: True; revisions: 0; unsupported claims removed: 0.\n\n## Source references\n\n- NYT - [Prices Remained Elevated in November Despite Falling Energy Costs](https://nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html) (2026-12-23 14:24 UTC; collected 2026-12-23 14:43 UTC)\n- The Guardian - [Imperial Brands receives \u2018best and final\u2019 takeover offer, as Santa rally drives FTSE 100 higher \u2013 business live](https://theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates) (2026-12-23 14:11 UTC; collected 2026-12-23 14:43 UTC)\n- The Guardian - [Home Bargains pays out near \u00a360m dividend to one of Britain\u2019s richest families](https://theguardian.com/business/2026/dec/23/home-bargains-morris-divdend-payout-retail) (2026-12-23 13:28 UTC; collected 2026-12-23 14:43 UTC)\n- The Guardian - [Pension provider Fidelity says customer data stolen in cyber-attack](https://theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack) (2026-12-23 12:48 UTC; collected 2026-12-23 14:43 UTC)\n- BBC - [Anthropic's internal AI agents could cheat safety controls, report says](https://bbc.co.uk/news/articles/cq622mjrxxrdo?at_campaign=rss&at_medium=RSS) (2026-12-23 12:36 UTC; collected 2026-12-23 14:43 UTC)\n- The Guardian - [This Christmas, Americans are spending like Santa but feeling like Scrooge](https://theguardian.com/business/2026/dec/23/christmas-shopping-income-inequality) (2026-12-23 12:30 UTC; collected 2026-12-23 14:43 UTC)\n- CNBC - [AI enters its voice era as OpenAI, Anthropic and Meta vie to win users](https://cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html) (2026-12-23 12:00 UTC; collected 2026-12-23 14:43 UTC)\n- CNBC - [Trump reportedly warns AI chip export curbs risk \u2018large-scale trade war\u2019](https://cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html) (2026-12-23 11:06 UTC; collected 2026-12-23 14:43 UTC)\n- The Guardian - [Imperial Brands receives \u2018best and final\u2019 takeover offer, as Santa rally drives FTSE 100 higher \u2013 business live](https://theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates) (2026-12-23 14:11 UTC; collected 2026-12-23 14:43 UTC)\n- The Guardian - [Pension provider Fidelity says customer data stolen in cyber-attack](https://theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack) (2026-12-23 12:48 UTC; collected 2026-12-23 14:43 UTC)\n- BBC - [Anthropic's internal AI agents could cheat safety controls, report says](https://bbc.co.uk/news/articles/cq622mjrxxrdo?at_campaign=rss&at_medium=RSS) (2026-12-23 12:36 UTC; collected 2026-12-23 14:43 UTC)\n\n---\nHeadlines and links belong to their publishers; this report quotes only headlines and short extracts. Not investment advice.",
+  "email_draft": "Subject: Daily Market Intelligence Briefing - 2026-12-23\n\n[DRAFT - NOT SENT. Review before sending.]\n\nHello,\n\nBetween 2026-12-22 14:43 UTC and 2026-12-23 14:43 UTC, 43 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 6 positive, 25 neutral, 12 negative (mean score -0.04). The most recurring theme was \"controls\".\n\nKey developments:\n- Prices Remained Elevated in November Despite Falling Energy Costs (NYT) https://nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html\n- Imperial Brands receives \u2018best and final\u2019 takeover offer, as Santa rally drives FTSE 100 higher \u2013 business live (The Guardian) https://theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates\n- Home Bargains pays out near \u00a360m dividend to one of Britain\u2019s richest families (The Guardian) https://theguardian.com/business/2026/dec/23/home-bargains-morris-divdend-payout-retail\n- Pension provider Fidelity says customer data stolen in cyber-attack (The Guardian) https://theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack\n- Anthropic's internal AI agents could cheat safety controls, report says (BBC) https://bbc.co.uk/news/articles/cq622mjrxxrdo?at_campaign=rss&at_medium=RSS\n\nSentiment signals are analytical, not forecasts. Mode: Deterministic fallback (no LLM): extractive summaries and template text.\n\nRegards",
+  "is_sample": false
+}
