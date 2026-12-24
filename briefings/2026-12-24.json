@@ -1,0 +1,525 @@
+{
+  "id": "bfa255ebe1d8",
+  "generated_at": "2026-12-24T14:44:11.990188Z",
+  "period_start": "2026-12-23T14:44:11.990188Z",
+  "period_end": "2026-12-24T14:44:11.990188Z",
+  "topics": [
+    "ai",
+    "economy",
+    "markets",
+    "technology"
+  ],
+  "mode": "deterministic_fallback",
+  "mode_label": "Deterministic fallback (no LLM): extractive summaries and template text",
+  "executive_summary": "Between 2026-12-23 14:44 UTC and 2026-12-24 14:44 UTC, 39 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 8 positive, 20 neutral, 11 negative (mean score -0.02). The most recurring theme was \"china\".",
+  "key_developments": [
+    {
+      "text": "US and China agree to extend trade truce by six months",
+      "kind": "verified_fact",
+      "source_urls": [
+        "https://bbc.co.uk/news/articles/cwr55m6j35r9o?at_campaign=rss&at_medium=RSS",
+        "https://theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce"
+      ],
+      "publishers": [
+        "BBC",
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
+      "published_at": "2026-12-24T14:25:11Z"
+    },
+    {
+      "text": "Santa rally lifts Wall Street, after London stock market hits two-week closing high \u2013 business live",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May influence investor sentiment; this briefing makes no price or return predictions.",
+      "published_at": "2026-12-24T14:39:15Z"
+    },
+    {
+      "text": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
+      "published_at": "2026-12-24T14:01:14Z"
+    },
+    {
+      "text": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May influence investor sentiment; this briefing makes no price or return predictions.",
+      "published_at": "2026-12-24T13:43:10Z"
+    },
+    {
+      "text": "What is a Santa rally and why does it happen?",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/business/2026/dec/24/santa-rally-ftse-100-stock-markets"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May influence investor sentiment; this briefing makes no price or return predictions.",
+      "published_at": "2026-12-24T13:09:06Z"
+    },
+    {
+      "text": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less"
+      ],
+      "publishers": [
+        "Ars Technica"
+      ],
+      "important": true,
+      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
+      "published_at": "2026-12-24T13:00:41Z"
+    },
+    {
+      "text": "Sale of Meta smart glasses banned in Netherlands",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://bbc.co.uk/news/articles/cqdrrd642v36o?at_campaign=rss&at_medium=RSS"
+      ],
+      "publishers": [
+        "BBC"
+      ],
+      "important": true,
+      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
+      "published_at": "2026-12-24T12:32:00Z"
+    },
+    {
+      "text": "How Super Micro, Nvidia\u2019s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-24T12:27:23Z"
+    }
+  ],
+  "emerging_themes": [
+    {
+      "name": "china",
+      "article_count": 9,
+      "publishers": [
+        "Ars Technica",
+        "BBC",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
+        "https://bbc.co.uk/news/articles/cwr55m6j35r9o?at_campaign=rss&at_medium=RSS",
+        "https://nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
+        "https://nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html",
+        "https://cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+      ],
+      "avg_sentiment": -0.03,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "trump",
+      "article_count": 8,
+      "publishers": [
+        "Ars Technica",
+        "BBC",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://bbc.co.uk/news/articles/cwr55m6j35r9o?at_campaign=rss&at_medium=RSS",
+        "https://theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
+        "https://cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+        "https://nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html",
+        "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war"
+      ],
+      "avg_sentiment": 0.124,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "chip",
+      "article_count": 8,
+      "publishers": [
+        "Ars Technica",
+        "BBC",
+        "CNBC",
+        "NYT"
+      ],
+      "evidence": [
+        "https://bbc.co.uk/news/articles/cwr55m6j35r9o?at_campaign=rss&at_medium=RSS",
+        "https://nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+        "https://nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html",
+        "https://cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+        "https://cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+      ],
+      "avg_sentiment": -0.09,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "continue reading",
+      "article_count": 3,
+      "publishers": [
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/business/2026/dec/24/santa-rally-ftse-100-stock-markets",
+        "https://theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
+        "https://theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates"
+      ],
+      "avg_sentiment": 0.644,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "stock market",
+      "article_count": 3,
+      "publishers": [
+        "BBC",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
+        "https://theguardian.com/business/2026/dec/24/santa-rally-ftse-100-stock-markets",
+        "https://bbc.co.uk/news/articles/crpddvjpyx50o?at_campaign=rss&at_medium=RSS"
+      ],
+      "avg_sentiment": 0.617,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "christmas",
+      "article_count": 4,
+      "publishers": [
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
+        "https://theguardian.com/business/2026/dec/24/santa-rally-ftse-100-stock-markets",
+        "https://nytimes.com/2026/12/23/technology/xbox-outages-christmas-technology.html",
+        "https://theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates"
+      ],
+      "avg_sentiment": 0.675,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    }
+  ],
+  "sentiment": {
+    "engine": "lexicon-baseline-v1 (rule-based, VADER-inspired)",
+    "positive": 8,
+    "neutral": 20,
+    "negative": 11,
+    "mean_score": -0.016,
+    "disclaimer": "Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations."
+  },
+  "risks": [
+    "The Guardian reported a negative-toned story: Dutch court bans sale of Meta smart glasses over personal privacy concerns (https://theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns)",
+    "The Guardian reported a negative-toned story: UK faces biggest drop in real wages since Liz Truss premiership, economists warn (https://theguardian.com/money/2026/dec/24/biggest-drop-real-wages-since-liz-truss-economists-warn)",
+    "CNBC reported a negative-toned story: AI is accelerating cyberattacks \u2014 experts warn of even more damage in 2027 (https://cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html)"
+  ],
+  "uncertainties": [
+    "Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.",
+    "Themes reflect recurring terms in this retrieval window only, not full market coverage."
+  ],
+  "sources": [
+    {
+      "id": "1e5b1289b882455a",
+      "title": "Santa rally lifts Wall Street, after London stock market hits two-week closing high \u2013 business live",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
+      "summary": "Rolling coverage of the latest economic and financial news US and China agree to extend trade truce for another six months Today\u2019s Santa rally means the FTSE 100 is heading towards a sixth consecutive year of gains \u2013 something it has only managed once before, between 1984 and 1989. So reports Susannah Streeter, chief investment strategist at Wealth Club: The Santa rally has gathered pace on Christmas Eve, with the Footsie edging higher and adding fresh sparkle to a remarkable year for the blue-c",
+      "published_at": "2026-12-24T14:39:15Z",
+      "collected_at": "2026-12-24T14:44:11.990188Z",
+      "feed_name": "The Guardian / Economics",
+      "topics": [
+        "markets",
+        "economy"
+      ],
+      "sentiment_score": 0.9201,
+      "sentiment_label": "positive",
+      "suspicious": false
+    },
+    {
+      "id": "90c92116babcb1d7",
+      "title": "US and China agree to extend trade truce by six months",
+      "publisher": "BBC",
+      "url": "https://bbc.co.uk/news/articles/cwr55m6j35r9o?at_campaign=rss&at_medium=RSS",
+      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "published_at": "2026-12-24T14:25:11Z",
+      "collected_at": "2026-12-24T14:44:11.990188Z",
+      "feed_name": "BBC / Business",
+      "topics": [
+        "technology",
+        "economy"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "0d436bd210841ba6",
+      "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+      "summary": "Campaigners hail legal victory after ruling finds the tech would prevent people from living \u2018without inhibition\u2019 A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the smart glasses with built-in cameras can lead to \u201clarge-scale and structural\u201d privacy breaches. Meta said it fundamentally disagreed with the findings and would appeal. Meta Ray-Ban smart glasses, which were rolled out in 2021, have swiftly grown in popularity around",
+      "published_at": "2026-12-24T14:01:14Z",
+      "collected_at": "2026-12-24T14:44:11.990188Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "technology"
+      ],
+      "sentiment_score": -0.8126,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "8d27bf5d460dc32e",
+      "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+      "summary": "Bitmine is down about 51% this year, while ether has fallen 48%.",
+      "published_at": "2026-12-24T13:43:10Z",
+      "collected_at": "2026-12-24T14:44:11.990188Z",
+      "feed_name": "CNBC / Technology",
+      "topics": [
+        "markets"
+      ],
+      "sentiment_score": -0.4215,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "ae22127744d9e08c",
+      "title": "What is a Santa rally and why does it happen?",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/2026/dec/24/santa-rally-ftse-100-stock-markets",
+      "summary": "The lowdown on the effect that drove the FTSE 100 towards a record high on Christmas Eve Business live \u2013 latest updates A \u201cSanta rally\u201d drove the UK\u2019s stock market towards a record high on Christmas Eve, the last trading day before Christmas. The FTSE 100 share index \u2013 which tracks the biggest listed companies in the UK \u2013 rose by more than 0.3% on Thursdayto a two-week closing high and towards its record high of 11,025 points set earlier this month. Continue reading...",
+      "published_at": "2026-12-24T13:09:06Z",
+      "collected_at": "2026-12-24T14:44:11.990188Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "markets"
+      ],
+      "sentiment_score": 0.93,
+      "sentiment_label": "positive",
+      "suspicious": false
+    },
+    {
+      "id": "e535d6cdaae93baf",
+      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+      "publisher": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less",
+      "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+      "published_at": "2026-12-24T13:00:41Z",
+      "collected_at": "2026-12-24T14:44:11.990188Z",
+      "feed_name": "Ars Technica / Main",
+      "topics": [
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "d2f704c5ae1dd6d7",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "publisher": "BBC",
+      "url": "https://bbc.co.uk/news/articles/cqdrrd642v36o?at_campaign=rss&at_medium=RSS",
+      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "published_at": "2026-12-24T12:32:00Z",
+      "collected_at": "2026-12-24T14:44:11.990188Z",
+      "feed_name": "BBC / Business",
+      "topics": [
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "eb374e6586571460",
+      "title": "How Super Micro, Nvidia\u2019s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+      "summary": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
+      "published_at": "2026-12-24T12:27:23Z",
+      "collected_at": "2026-12-24T14:44:11.990188Z",
+      "feed_name": "NYT / Business",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "1e5b1289b882455a",
+      "title": "Santa rally lifts London stock market to two-week closing high; Imperial Brands takeover offer is \u2018thin gruel\u2019 \u2013 business live",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
+      "summary": "Rolling coverage of the latest economic and financial news US and China agree to extend trade truce for another six months Today\u2019s Santa rally means the FTSE 100 is heading towards a sixth consecutive year of gains \u2013 something it has only managed once before, between 1984 and 1989. So reports Susannah Streeter, chief investment strategist at Wealth Club: The Santa rally has gathered pace on Christmas Eve, with the Footsie edging higher and adding fresh sparkle to a remarkable year for the blue-c",
+      "published_at": "2026-12-24T14:20:58Z",
+      "collected_at": "2026-12-24T14:44:11.990188Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    },
+    {
+      "id": "0693f1188a7aed78",
+      "title": "US and China agree to extend trade truce for another six months",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+      "summary": "Busan agreement, which keeps tariff rate low and eases export restrictions, now to expire in July 2027 The United States and China have agreed to extend a trade truce for another six months, the Trump administration announced on Wednesday, weeks before it had been due to expire. The Busan agreement, first struck in October 2025 following a bilateral meeting between Donald Trump and Xi Jinping in South Korea, saw Washington and Beijing agree to keep the tariff rate low and ease export restriction",
+      "published_at": "2026-12-23T22:48:12Z",
+      "collected_at": "2026-12-24T14:44:11.990188Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    },
+    {
+      "id": "0d436bd210841ba6",
+      "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+      "summary": "Campaigners hail legal victory after ruling finds the tech would prevent people from living \u2018without inhibition\u2019 A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the smart glasses with built-in cameras can lead to \u201clarge-scale and structural\u201d privacy breaches. Meta said it fundamentally disagreed with the findings and would appeal. Meta Ray-Ban smart glasses, which were rolled out in 2021, have swiftly grown in popularity around",
+      "published_at": "2026-12-24T14:01:14Z",
+      "collected_at": "2026-12-24T14:44:11.990188Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    },
+    {
+      "id": "d2f704c5ae1dd6d7",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "publisher": "BBC",
+      "url": "https://bbc.co.uk/news/articles/cqdrrd642v36o?at_campaign=rss&at_medium=RSS",
+      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "published_at": "2026-12-24T12:32:00Z",
+      "collected_at": "2026-12-24T14:44:11.990188Z",
+      "feed_name": "BBC / Technology",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    },
+    {
+      "id": "eb374e6586571460",
+      "title": "How Super Micro, Nvidia\u2019s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+      "summary": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
+      "published_at": "2026-12-24T12:27:23Z",
+      "collected_at": "2026-12-24T14:44:11.990188Z",
+      "feed_name": "NYT / Technology",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    }
+  ],
+  "validation": {
+    "passed": true,
+    "checks": [
+      {
+        "claim": "US and China agree to extend trade truce by six months",
+        "status": "supported",
+        "detail": "corroborated by 2 publishers",
+        "source_urls": [
+          "https://bbc.co.uk/news/articles/cwr55m6j35r9o?at_campaign=rss&at_medium=RSS",
+          "https://theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce"
+        ]
+      },
+      {
+        "claim": "Santa rally lifts Wall Street, after London stock market hits two-week closing high \u2013 business live",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates"
+        ]
+      },
+      {
+        "claim": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
+        ]
+      },
+      {
+        "claim": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html"
+        ]
+      },
+      {
+        "claim": "What is a Santa rally and why does it happen?",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/business/2026/dec/24/santa-rally-ftse-100-stock-markets"
+        ]
+      },
+      {
+        "claim": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less"
+        ]
+      },
+      {
+        "claim": "Sale of Meta smart glasses banned in Netherlands",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://bbc.co.uk/news/articles/cqdrrd642v36o?at_campaign=rss&at_medium=RSS"
+        ]
+      },
+      {
+        "claim": "How Super Micro, Nvidia\u2019s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html"
+        ]
+      }
+    ],
+    "flags": [],
+    "revisions": 0,
+    "unsupported_removed": 0
+  },
+  "markdown": "# Market Intelligence Briefing - 2026-12-24\n\n**Reporting period:** 2026-12-23 14:44 UTC to 2026-12-24 14:44 UTC  \n**Topics:** ai, economy, markets, technology  \n**Generation mode:** Deterministic fallback (no LLM): extractive summaries and template text\n\n## Executive summary\n\nBetween 2026-12-23 14:44 UTC and 2026-12-24 14:44 UTC, 39 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 8 positive, 20 neutral, 11 negative (mean score -0.02). The most recurring theme was \"china\".\n\n## Key developments\n\n1. **US and China agree to extend trade truce by six months** - _BBC, The Guardian; 2026-12-24 14:25 UTC; corroborated by multiple publishers_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://bbc.co.uk/news/articles/cwr55m6j35r9o?at_campaign=rss&at_medium=RSS), [2](https://theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce)\n2. **Santa rally lifts Wall Street, after London stock market hits two-week closing high \u2013 business live** - _The Guardian; 2026-12-24 14:39 UTC; single-source, attributed_  \n   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  \n   Sources: [1](https://theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates)\n3. **Dutch court bans sale of Meta smart glasses over personal privacy concerns** - _The Guardian; 2026-12-24 14:01 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns)\n4. **Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses** - _CNBC; 2026-12-24 13:43 UTC; single-source, attributed_  \n   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  \n   Sources: [1](https://cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html)\n5. **What is a Santa rally and why does it happen?** - _The Guardian; 2026-12-24 13:09 UTC; single-source, attributed_  \n   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  \n   Sources: [1](https://theguardian.com/business/2026/dec/24/santa-rally-ftse-100-stock-markets)\n6. **The best tech of 2026 wasn't the stuff companies wanted me to buy** - _Ars Technica; 2026-12-24 13:00 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less)\n7. **Sale of Meta smart glasses banned in Netherlands** - _BBC; 2026-12-24 12:32 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://bbc.co.uk/news/articles/cqdrrd642v36o?at_campaign=rss&at_medium=RSS)\n8. **How Super Micro, Nvidia\u2019s Oldest Ally, Became a Back Door For Chinese Chip Smuggling** - _NYT; 2026-12-24 12:27 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html)\n\n## Emerging themes\n\n- **china** - 9 articles, 5 publisher(s), avg sentiment -0.03\n- **trump** - 8 articles, 5 publisher(s), avg sentiment +0.12\n- **chip** - 8 articles, 4 publisher(s), avg sentiment -0.09\n- **continue reading** - 3 articles, 1 publisher(s), avg sentiment +0.64\n- **stock market** - 3 articles, 2 publisher(s), avg sentiment +0.62\n- **christmas** - 4 articles, 2 publisher(s), avg sentiment +0.68\n\n## Sentiment overview\n\nEngine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 8 / Neutral 20 / Negative 11; mean -0.02.\n\n_Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations._\n\n## Risks\n\n- The Guardian reported a negative-toned story: Dutch court bans sale of Meta smart glasses over personal privacy concerns (https://theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns)\n- The Guardian reported a negative-toned story: UK faces biggest drop in real wages since Liz Truss premiership, economists warn (https://theguardian.com/money/2026/dec/24/biggest-drop-real-wages-since-liz-truss-economists-warn)\n- CNBC reported a negative-toned story: AI is accelerating cyberattacks \u2014 experts warn of even more damage in 2027 (https://cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html)\n\n## Uncertainties\n\n- Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.\n- Themes reflect recurring terms in this retrieval window only, not full market coverage.\n\n## Verification summary\n\nPassed: True; revisions: 0; unsupported claims removed: 0.\n\n## Source references\n\n- The Guardian - [Santa rally lifts Wall Street, after London stock market hits two-week closing high \u2013 business live](https://theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates) (2026-12-24 14:39 UTC; collected 2026-12-24 14:44 UTC)\n- BBC - [US and China agree to extend trade truce by six months](https://bbc.co.uk/news/articles/cwr55m6j35r9o?at_campaign=rss&at_medium=RSS) (2026-12-24 14:25 UTC; collected 2026-12-24 14:44 UTC)\n- The Guardian - [Dutch court bans sale of Meta smart glasses over personal privacy concerns](https://theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns) (2026-12-24 14:01 UTC; collected 2026-12-24 14:44 UTC)\n- CNBC - [Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses](https://cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html) (2026-12-24 13:43 UTC; collected 2026-12-24 14:44 UTC)\n- The Guardian - [What is a Santa rally and why does it happen?](https://theguardian.com/business/2026/dec/24/santa-rally-ftse-100-stock-markets) (2026-12-24 13:09 UTC; collected 2026-12-24 14:44 UTC)\n- Ars Technica - [The best tech of 2026 wasn't the stuff companies wanted me to buy](https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less) (2026-12-24 13:00 UTC; collected 2026-12-24 14:44 UTC)\n- BBC - [Sale of Meta smart glasses banned in Netherlands](https://bbc.co.uk/news/articles/cqdrrd642v36o?at_campaign=rss&at_medium=RSS) (2026-12-24 12:32 UTC; collected 2026-12-24 14:44 UTC)\n- NYT - [How Super Micro, Nvidia\u2019s Oldest Ally, Became a Back Door For Chinese Chip Smuggling](https://nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html) (2026-12-24 12:27 UTC; collected 2026-12-24 14:44 UTC)\n- The Guardian - [Santa rally lifts London stock market to two-week closing high; Imperial Brands takeover offer is \u2018thin gruel\u2019 \u2013 business live](https://theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates) (2026-12-24 14:20 UTC; collected 2026-12-24 14:44 UTC)\n- The Guardian - [US and China agree to extend trade truce for another six months](https://theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce) (2026-12-23 22:48 UTC; collected 2026-12-24 14:44 UTC)\n- The Guardian - [Dutch court bans sale of Meta smart glasses over personal privacy concerns](https://theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns) (2026-12-24 14:01 UTC; collected 2026-12-24 14:44 UTC)\n- BBC - [Sale of Meta smart glasses banned in Netherlands](https://bbc.co.uk/news/articles/cqdrrd642v36o?at_campaign=rss&at_medium=RSS) (2026-12-24 12:32 UTC; collected 2026-12-24 14:44 UTC)\n- NYT - [How Super Micro, Nvidia\u2019s Oldest Ally, Became a Back Door For Chinese Chip Smuggling](https://nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html) (2026-12-24 12:27 UTC; collected 2026-12-24 14:44 UTC)\n\n---\nHeadlines and links belong to their publishers; this report quotes only headlines and short extracts. Not investment advice.",
+  "email_draft": "Subject: Daily Market Intelligence Briefing - 2026-12-24\n\n[DRAFT - NOT SENT. Review before sending.]\n\nHello,\n\nBetween 2026-12-23 14:44 UTC and 2026-12-24 14:44 UTC, 39 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 8 positive, 20 neutral, 11 negative (mean score -0.02). The most recurring theme was \"china\".\n\nKey developments:\n- US and China agree to extend trade truce by six months (BBC, The Guardian) https://bbc.co.uk/news/articles/cwr55m6j35r9o?at_campaign=rss&at_medium=RSS\n- Santa rally lifts Wall Street, after London stock market hits two-week closing high \u2013 business live (The Guardian) https://theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates\n- Dutch court bans sale of Meta smart glasses over personal privacy concerns (The Guardian) https://theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns\n- Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses (CNBC) https://cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html\n- What is a Santa rally and why does it happen? (The Guardian) https://theguardian.com/business/2026/dec/24/santa-rally-ftse-100-stock-markets\n\nSentiment signals are analytical, not forecasts. Mode: Deterministic fallback (no LLM): extractive summaries and template text.\n\nRegards",
+  "is_sample": false
+}
