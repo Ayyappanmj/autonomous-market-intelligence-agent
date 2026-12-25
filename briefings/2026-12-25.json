@@ -1,0 +1,465 @@
+{
+  "id": "c4a0df4b0c71",
+  "generated_at": "2026-12-25T14:37:19.609157Z",
+  "period_start": "2026-12-24T14:37:19.609157Z",
+  "period_end": "2026-12-25T14:37:19.609157Z",
+  "topics": [
+    "ai",
+    "economy",
+    "markets",
+    "technology"
+  ],
+  "mode": "deterministic_fallback",
+  "mode_label": "Deterministic fallback (no LLM): extractive summaries and template text",
+  "executive_summary": "Between 2026-12-24 14:37 UTC and 2026-12-25 14:37 UTC, 24 unique articles from 4 publishers were reviewed. Headline tone measured by a rule-based baseline: 8 positive, 9 neutral, 7 negative (mean score +0.02). The most recurring theme was \"christmas\".",
+  "key_developments": [
+    {
+      "text": "China warns of global economic chaos over US chip law",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://bbc.co.uk/news/articles/c9x22ny8pjpno?at_campaign=rss&at_medium=RSS"
+      ],
+      "publishers": [
+        "BBC"
+      ],
+      "important": true,
+      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
+      "published_at": "2026-12-25T14:01:20Z"
+    },
+    {
+      "text": "Why the UK property market\u2019s \u2018tale of two halves\u2019 is expected to continue in 2027",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May influence investor sentiment; this briefing makes no price or return predictions.",
+      "published_at": "2026-12-25T13:00:53Z"
+    },
+    {
+      "text": "Floating drones use UV light to clear US lakes of dangerous algae",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/environment/2026/dec/25/great-lakes-algae-drones"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
+      "published_at": "2026-12-25T12:00:53Z"
+    },
+    {
+      "text": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-25T12:00:01Z"
+    },
+    {
+      "text": "\u2018Artificial\u2019 Movie Cast Guide: Who Plays Sam Altman and More",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-25T11:58:54Z"
+    },
+    {
+      "text": "HMRC was owed \u00a327bn in overdue tax this autumn amid economic squeeze",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May inform views on growth, inflation or policy; it is not an economic forecast.",
+      "published_at": "2026-12-25T08:00:47Z"
+    },
+    {
+      "text": "Most Britons uncomfortable over use of smart glasses, poll finds",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-25T06:00:45Z"
+    },
+    {
+      "text": "Former head of civil service says he is \u2018big into\u2019 power of AI to transform state",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-25T05:00:45Z"
+    }
+  ],
+  "emerging_themes": [
+    {
+      "name": "christmas",
+      "article_count": 4,
+      "publishers": [
+        "CNBC",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+        "https://cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+        "https://cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+        "https://theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates"
+      ],
+      "avg_sentiment": 0.445,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "continue",
+      "article_count": 4,
+      "publishers": [
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
+        "https://theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+        "https://theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
+        "https://theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+      ],
+      "avg_sentiment": 0.01,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "artificial intelligence",
+      "article_count": 2,
+      "publishers": [
+        "CNBC",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+        "https://theguardian.com/technology/2026/dec/24/openai-sam-altman-ai"
+      ],
+      "avg_sentiment": 0.051,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "scandal involving",
+      "article_count": 2,
+      "publishers": [
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+        "https://nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html"
+      ],
+      "avg_sentiment": 0.132,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "smart glasses",
+      "article_count": 2,
+      "publishers": [
+        "BBC",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+        "https://bbc.co.uk/news/articles/cqdrrd642v36o?at_campaign=rss&at_medium=RSS"
+      ],
+      "avg_sentiment": 0.17,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "extend trade",
+      "article_count": 2,
+      "publishers": [
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
+        "https://theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates"
+      ],
+      "avg_sentiment": 0.36,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    }
+  ],
+  "sentiment": {
+    "engine": "lexicon-baseline-v1 (rule-based, VADER-inspired)",
+    "positive": 8,
+    "neutral": 9,
+    "negative": 7,
+    "mean_score": 0.023,
+    "disclaimer": "Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations."
+  },
+  "risks": [
+    "The Guardian reported a negative-toned story: Why the UK property market\u2019s \u2018tale of two halves\u2019 is expected to continue in 2027 (https://theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027)",
+    "BBC reported a negative-toned story: China warns of global economic chaos over US chip law (https://bbc.co.uk/news/articles/c9x22ny8pjpno?at_campaign=rss&at_medium=RSS)",
+    "BBC reported a negative-toned story: Demand for cash jumps in Canada after cyber-attack warning (https://bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_campaign=rss&at_medium=RSS)"
+  ],
+  "uncertainties": [
+    "Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.",
+    "Themes reflect recurring terms in this retrieval window only, not full market coverage."
+  ],
+  "sources": [
+    {
+      "id": "a575b27bd51d31d5",
+      "title": "China warns of global economic chaos over US chip law",
+      "publisher": "BBC",
+      "url": "https://bbc.co.uk/news/articles/c9x22ny8pjpno?at_campaign=rss&at_medium=RSS",
+      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "published_at": "2026-12-25T14:01:20Z",
+      "collected_at": "2026-12-25T14:37:19.609157Z",
+      "feed_name": "BBC / Technology",
+      "topics": [
+        "technology",
+        "economy"
+      ],
+      "sentiment_score": -0.3818,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "640092b953d0c52d",
+      "title": "Why the UK property market\u2019s \u2018tale of two halves\u2019 is expected to continue in 2027",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
+      "summary": "Inflation has stymied sales in southern England as talk of a \u2018quiet property crash\u2019 in London splits opinion The \u201ctale of two halves\u201d in the British property market is forecast to carry on into 2027, with prices in northern England and Scotland expected to keep rising \u2013 but warnings of a \u201csilent housing crash\u201d in London. The housing market got off to a buoyant start in 2026, but lost momentum after the Iran war sharply drove up inflation and interest rates, increasing the cost of mortgages. The ",
+      "published_at": "2026-12-25T13:00:53Z",
+      "collected_at": "2026-12-25T14:37:19.609157Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "markets",
+        "economy"
+      ],
+      "sentiment_score": -0.9062,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "a4299f17a2bba790",
+      "title": "Floating drones use UV light to clear US lakes of dangerous algae",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
+      "summary": "Algal blooms, exacerbated by climate change and intensive agriculture, usually require toxic chemicals to treat In a tiny office west of downtown Columbus, three researchers are watching a screen relaying thousands of data points from a floating drone that\u2019s been cleaning lake water in northern Ohio. Kendall Byrd and his colleagues at startup Caddis Technologies, have developed an autonomous drone that uses Ultra Violet (UV) light to destroy algal blooms, widespread slicks which kill aquatic lif",
+      "published_at": "2026-12-25T12:00:53Z",
+      "collected_at": "2026-12-25T14:37:19.609157Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "a02f8a8914064ae0",
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "summary": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
+      "published_at": "2026-12-25T12:00:01Z",
+      "collected_at": "2026-12-25T14:37:19.609157Z",
+      "feed_name": "CNBC / Technology",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "1461d12061416fe8",
+      "title": "\u2018Artificial\u2019 Movie Cast Guide: Who Plays Sam Altman and More",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html",
+      "summary": "Luca Guadagnino\u2019s new film about the rise of OpenAI, with Andrew Garfield as Sam Altman, is packed with tech-world heavy-hitters.",
+      "published_at": "2026-12-25T11:58:54Z",
+      "collected_at": "2026-12-25T14:37:19.609157Z",
+      "feed_name": "NYT / Business",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": 0.296,
+      "sentiment_label": "positive",
+      "suspicious": false
+    },
+    {
+      "id": "e6a7085fcbff9119",
+      "title": "HMRC was owed \u00a327bn in overdue tax this autumn amid economic squeeze",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
+      "summary": "Exclusive: Corporation tax, VAT and PAYE outstanding shows UK \u2018running on very thin margins\u2019, says expert Britain\u2019s tax authority was owed \u00a327bn in overdue payments this autumn despite continued attempts to crack down on the issue, suggesting many organisations are still struggling to find money to pay their bill. The figure includes overdue corporation tax, VAT and pay as you earn, the system used by HM Revenue and Customs to collect income tax and national insurance from employees\u2019 salaries. C",
+      "published_at": "2026-12-25T08:00:47Z",
+      "collected_at": "2026-12-25T14:37:19.609157Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "economy"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "13035b1ccc6a0cc6",
+      "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+      "summary": "Exclusive: Only a third of people at ease with tech-enabled spectacles being used by neighbours or in local shops If you\u2019re unwrapping a pair of smart glasses this Christmas, prepare for some awkward encounters. The tech-enabled, camera-fitted spectacles that can record and analyse what the wearer sees are becoming a lightning rod for public antipathy towards AI, with the majority of the British public saying they make them feel uncomfortable. Continue reading...",
+      "published_at": "2026-12-25T06:00:45Z",
+      "collected_at": "2026-12-25T14:37:19.609157Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": 0.34,
+      "sentiment_label": "positive",
+      "suspicious": false
+    },
+    {
+      "id": "614db818247e039a",
+      "title": "Former head of civil service says he is \u2018big into\u2019 power of AI to transform state",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
+      "summary": "Technology can help deal with outdated IT systems and raise productivity, says crossbench peer Gus O\u2019Donnell Whitehall needs to embrace the power of AI to transform its outdated computer systems at a time of increasing worry about resilience against cyber-attacks, a former head of the civil service has said. Gus O\u2019Donnell, now a crossbench peer, told the Guardian that there must be a \u201csustained focus\u201d on using AI to deal with outdated IT systems \u201cin the light of growing cyber threats\u201d. Continue ",
+      "published_at": "2026-12-25T05:00:45Z",
+      "collected_at": "2026-12-25T14:37:19.609157Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "1461d12061416fe8",
+      "title": "\u2018Artificial\u2019 Movie Cast Guide: Who Plays Sam Altman and More",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html",
+      "summary": "Luca Guadagnino\u2019s new film about the rise of OpenAI, with Andrew Garfield as Sam Altman, is packed with tech-world heavy-hitters.",
+      "published_at": "2026-12-25T11:58:54Z",
+      "collected_at": "2026-12-25T14:37:19.609157Z",
+      "feed_name": "NYT / Technology",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    },
+    {
+      "id": "13035b1ccc6a0cc6",
+      "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+      "summary": "Exclusive: Only a third of people at ease with tech-enabled spectacles being used by neighbours or in local shops If you\u2019re unwrapping a pair of smart glasses this Christmas, prepare for some awkward encounters. The tech-enabled, camera-fitted spectacles that can record and analyse what the wearer sees are becoming a lightning rod for public antipathy towards AI, with the majority of the British public saying they make them feel uncomfortable. Continue reading...",
+      "published_at": "2026-12-25T06:00:45Z",
+      "collected_at": "2026-12-25T14:37:19.609157Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    }
+  ],
+  "validation": {
+    "passed": true,
+    "checks": [
+      {
+        "claim": "China warns of global economic chaos over US chip law",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://bbc.co.uk/news/articles/c9x22ny8pjpno?at_campaign=rss&at_medium=RSS"
+        ]
+      },
+      {
+        "claim": "Why the UK property market\u2019s \u2018tale of two halves\u2019 is expected to continue in 2027",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027"
+        ]
+      },
+      {
+        "claim": "Floating drones use UV light to clear US lakes of dangerous algae",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/environment/2026/dec/25/great-lakes-algae-drones"
+        ]
+      },
+      {
+        "claim": "AI is accelerating cyberattacks. The playbook looks familiar",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html"
+        ]
+      },
+      {
+        "claim": "\u2018Artificial\u2019 Movie Cast Guide: Who Plays Sam Altman and More",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html"
+        ]
+      },
+      {
+        "claim": "HMRC was owed \u00a327bn in overdue tax this autumn amid economic squeeze",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye"
+        ]
+      },
+      {
+        "claim": "Most Britons uncomfortable over use of smart glasses, poll finds",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds"
+        ]
+      },
+      {
+        "claim": "Former head of civil service says he is \u2018big into\u2019 power of AI to transform state",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai"
+        ]
+      }
+    ],
+    "flags": [],
+    "revisions": 0,
+    "unsupported_removed": 0
+  },
+  "markdown": "# Market Intelligence Briefing - 2026-12-25\n\n**Reporting period:** 2026-12-24 14:37 UTC to 2026-12-25 14:37 UTC  \n**Topics:** ai, economy, markets, technology  \n**Generation mode:** Deterministic fallback (no LLM): extractive summaries and template text\n\n## Executive summary\n\nBetween 2026-12-24 14:37 UTC and 2026-12-25 14:37 UTC, 24 unique articles from 4 publishers were reviewed. Headline tone measured by a rule-based baseline: 8 positive, 9 neutral, 7 negative (mean score +0.02). The most recurring theme was \"christmas\".\n\n## Key developments\n\n1. **China warns of global economic chaos over US chip law** - _BBC; 2026-12-25 14:01 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://bbc.co.uk/news/articles/c9x22ny8pjpno?at_campaign=rss&at_medium=RSS)\n2. **Why the UK property market\u2019s \u2018tale of two halves\u2019 is expected to continue in 2027** - _The Guardian; 2026-12-25 13:00 UTC; single-source, attributed_  \n   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  \n   Sources: [1](https://theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027)\n3. **Floating drones use UV light to clear US lakes of dangerous algae** - _The Guardian; 2026-12-25 12:00 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://theguardian.com/environment/2026/dec/25/great-lakes-algae-drones)\n4. **AI is accelerating cyberattacks. The playbook looks familiar** - _CNBC; 2026-12-25 12:00 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html)\n5. **\u2018Artificial\u2019 Movie Cast Guide: Who Plays Sam Altman and More** - _NYT; 2026-12-25 11:58 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html)\n6. **HMRC was owed \u00a327bn in overdue tax this autumn amid economic squeeze** - _The Guardian; 2026-12-25 08:00 UTC; single-source, attributed_  \n   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  \n   Sources: [1](https://theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye)\n7. **Most Britons uncomfortable over use of smart glasses, poll finds** - _The Guardian; 2026-12-25 06:00 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds)\n8. **Former head of civil service says he is \u2018big into\u2019 power of AI to transform state** - _The Guardian; 2026-12-25 05:00 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai)\n\n## Emerging themes\n\n- **christmas** - 4 articles, 2 publisher(s), avg sentiment +0.45\n- **continue** - 4 articles, 1 publisher(s), avg sentiment +0.01\n- **artificial intelligence** - 2 articles, 2 publisher(s), avg sentiment +0.05\n- **scandal involving** - 2 articles, 2 publisher(s), avg sentiment +0.13\n- **smart glasses** - 2 articles, 2 publisher(s), avg sentiment +0.17\n- **extend trade** - 2 articles, 2 publisher(s), avg sentiment +0.36\n\n## Sentiment overview\n\nEngine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 8 / Neutral 9 / Negative 7; mean +0.02.\n\n_Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations._\n\n## Risks\n\n- The Guardian reported a negative-toned story: Why the UK property market\u2019s \u2018tale of two halves\u2019 is expected to continue in 2027 (https://theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027)\n- BBC reported a negative-toned story: China warns of global economic chaos over US chip law (https://bbc.co.uk/news/articles/c9x22ny8pjpno?at_campaign=rss&at_medium=RSS)\n- BBC reported a negative-toned story: Demand for cash jumps in Canada after cyber-attack warning (https://bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_campaign=rss&at_medium=RSS)\n\n## Uncertainties\n\n- Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.\n- Themes reflect recurring terms in this retrieval window only, not full market coverage.\n\n## Verification summary\n\nPassed: True; revisions: 0; unsupported claims removed: 0.\n\n## Source references\n\n- BBC - [China warns of global economic chaos over US chip law](https://bbc.co.uk/news/articles/c9x22ny8pjpno?at_campaign=rss&at_medium=RSS) (2026-12-25 14:01 UTC; collected 2026-12-25 14:37 UTC)\n- The Guardian - [Why the UK property market\u2019s \u2018tale of two halves\u2019 is expected to continue in 2027](https://theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027) (2026-12-25 13:00 UTC; collected 2026-12-25 14:37 UTC)\n- The Guardian - [Floating drones use UV light to clear US lakes of dangerous algae](https://theguardian.com/environment/2026/dec/25/great-lakes-algae-drones) (2026-12-25 12:00 UTC; collected 2026-12-25 14:37 UTC)\n- CNBC - [AI is accelerating cyberattacks. The playbook looks familiar](https://cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html) (2026-12-25 12:00 UTC; collected 2026-12-25 14:37 UTC)\n- NYT - [\u2018Artificial\u2019 Movie Cast Guide: Who Plays Sam Altman and More](https://nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html) (2026-12-25 11:58 UTC; collected 2026-12-25 14:37 UTC)\n- The Guardian - [HMRC was owed \u00a327bn in overdue tax this autumn amid economic squeeze](https://theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye) (2026-12-25 08:00 UTC; collected 2026-12-25 14:37 UTC)\n- The Guardian - [Most Britons uncomfortable over use of smart glasses, poll finds](https://theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds) (2026-12-25 06:00 UTC; collected 2026-12-25 14:37 UTC)\n- The Guardian - [Former head of civil service says he is \u2018big into\u2019 power of AI to transform state](https://theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai) (2026-12-25 05:00 UTC; collected 2026-12-25 14:37 UTC)\n- NYT - [\u2018Artificial\u2019 Movie Cast Guide: Who Plays Sam Altman and More](https://nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html) (2026-12-25 11:58 UTC; collected 2026-12-25 14:37 UTC)\n- The Guardian - [Most Britons uncomfortable over use of smart glasses, poll finds](https://theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds) (2026-12-25 06:00 UTC; collected 2026-12-25 14:37 UTC)\n\n---\nHeadlines and links belong to their publishers; this report quotes only headlines and short extracts. Not investment advice.",
+  "email_draft": "Subject: Daily Market Intelligence Briefing - 2026-12-25\n\n[DRAFT - NOT SENT. Review before sending.]\n\nHello,\n\nBetween 2026-12-24 14:37 UTC and 2026-12-25 14:37 UTC, 24 unique articles from 4 publishers were reviewed. Headline tone measured by a rule-based baseline: 8 positive, 9 neutral, 7 negative (mean score +0.02). The most recurring theme was \"christmas\".\n\nKey developments:\n- China warns of global economic chaos over US chip law (BBC) https://bbc.co.uk/news/articles/c9x22ny8pjpno?at_campaign=rss&at_medium=RSS\n- Why the UK property market\u2019s \u2018tale of two halves\u2019 is expected to continue in 2027 (The Guardian) https://theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027\n- Floating drones use UV light to clear US lakes of dangerous algae (The Guardian) https://theguardian.com/environment/2026/dec/25/great-lakes-algae-drones\n- AI is accelerating cyberattacks. The playbook looks familiar (CNBC) https://cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html\n- \u2018Artificial\u2019 Movie Cast Guide: Who Plays Sam Altman and More (NYT) https://nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html\n\nSentiment signals are analytical, not forecasts. Mode: Deterministic fallback (no LLM): extractive summaries and template text.\n\nRegards",
+  "is_sample": false
+}
