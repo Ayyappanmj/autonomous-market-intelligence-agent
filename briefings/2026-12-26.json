@@ -1,0 +1,517 @@
+{
+  "id": "883bbd1be08c",
+  "generated_at": "2026-12-26T14:01:21.316829Z",
+  "period_start": "2026-12-25T14:01:21.316829Z",
+  "period_end": "2026-12-26T14:01:21.316829Z",
+  "topics": [
+    "ai",
+    "economy",
+    "markets",
+    "technology"
+  ],
+  "mode": "deterministic_fallback",
+  "mode_label": "Deterministic fallback (no LLM): extractive summaries and template text",
+  "executive_summary": "Between 2026-12-25 14:01 UTC and 2026-12-26 14:01 UTC, 11 unique articles from 3 publishers were reviewed. Headline tone measured by a rule-based baseline: 1 positive, 7 neutral, 3 negative (mean score -0.09). The most recurring theme was \"artificial intelligence\".",
+  "key_developments": [
+    {
+      "text": "Boxing Day sales off to steady start, early data suggests",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://bbc.co.uk/news/articles/cvy00939y8ydo?at_campaign=rss&at_medium=RSS"
+      ],
+      "publishers": [
+        "BBC"
+      ],
+      "important": true,
+      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
+      "published_at": "2026-12-26T13:45:48Z"
+    },
+    {
+      "text": "If AI is so good, why is no one using it? | Eduardo Porter",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/technology/2026/dec/26/artificial-intelligence-economy"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-26T13:00:23Z"
+    },
+    {
+      "text": "\u2018We all need a bit more love in this world\u2019: the English town home to two new romance bookshops",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/books/2026/dec/26/english-town-cirencester-two-new-romance-bookshops"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May influence investor sentiment; this briefing makes no price or return predictions.",
+      "published_at": "2026-12-26T13:00:22Z"
+    },
+    {
+      "text": "Cash for cachet: tech bros are buying their way into fashion and film",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-26T11:00:22Z"
+    },
+    {
+      "text": "China hopes boosting childcare will address looming demographic crisis",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May inform views on growth, inflation or policy; it is not an economic forecast.",
+      "published_at": "2026-12-26T10:00:18Z"
+    },
+    {
+      "text": "Western public opinion towards AI defined by distrust, survey finds",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-26T08:08:11Z"
+    },
+    {
+      "text": "From AI crash to El Ni\u00f1o: five threats to the global economy in 2027",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-26T08:00:16Z"
+    },
+    {
+      "text": "German voice actors who fear being dubbed out of existence by AI",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://bbc.co.uk/news/articles/c3rrr5gdreveo?at_campaign=rss&at_medium=RSS"
+      ],
+      "publishers": [
+        "BBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-26T00:15:05Z"
+    }
+  ],
+  "emerging_themes": [
+    {
+      "name": "artificial intelligence",
+      "article_count": 3,
+      "publishers": [
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+        "https://theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+        "https://theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
+      ],
+      "avg_sentiment": 0.081,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "tech",
+      "article_count": 4,
+      "publishers": [
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+        "https://theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
+        "https://theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
+        "https://nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html"
+      ],
+      "avg_sentiment": 0.156,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "ambitions",
+      "article_count": 2,
+      "publishers": [
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
+        "https://nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html"
+      ],
+      "avg_sentiment": -0.039,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "across",
+      "article_count": 2,
+      "publishers": [
+        "BBC",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://bbc.co.uk/news/articles/cvy00939y8ydo?at_campaign=rss&at_medium=RSS",
+        "https://theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds"
+      ],
+      "avg_sentiment": 0.0,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "world",
+      "article_count": 2,
+      "publishers": [
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/books/2026/dec/26/english-town-cirencester-two-new-romance-bookshops",
+        "https://theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027"
+      ],
+      "avg_sentiment": -0.238,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "them",
+      "article_count": 2,
+      "publishers": [
+        "BBC",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
+        "https://bbc.co.uk/news/articles/c3rrr5gdreveo?at_campaign=rss&at_medium=RSS"
+      ],
+      "avg_sentiment": -0.389,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    }
+  ],
+  "sentiment": {
+    "engine": "lexicon-baseline-v1 (rule-based, VADER-inspired)",
+    "positive": 1,
+    "neutral": 7,
+    "negative": 3,
+    "mean_score": -0.092,
+    "disclaimer": "Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations."
+  },
+  "risks": [
+    "BBC reported a negative-toned story: German voice actors who fear being dubbed out of existence by AI (https://bbc.co.uk/news/articles/c3rrr5gdreveo?at_campaign=rss&at_medium=RSS)",
+    "The Guardian reported a negative-toned story: From AI crash to El Ni\u00f1o: five threats to the global economy in 2027 (https://theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027)",
+    "The Guardian reported a negative-toned story: King\u2019s Christmas address warns against letting \u2018white heat\u2019 of AI eclipse \u2018light of humanity\u2019 (https://theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity)"
+  ],
+  "uncertainties": [
+    "Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.",
+    "Themes reflect recurring terms in this retrieval window only, not full market coverage."
+  ],
+  "sources": [
+    {
+      "id": "e1028ef7652122be",
+      "title": "Boxing Day sales off to steady start, early data suggests",
+      "publisher": "BBC",
+      "url": "https://bbc.co.uk/news/articles/cvy00939y8ydo?at_campaign=rss&at_medium=RSS",
+      "summary": "Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.",
+      "published_at": "2026-12-26T13:45:48Z",
+      "collected_at": "2026-12-26T14:01:21.316829Z",
+      "feed_name": "BBC / Business",
+      "topics": [
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "0356183d565b9a3e",
+      "title": "If AI is so good, why is no one using it? | Eduardo Porter",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+      "summary": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people Artificial intelligence\u2019s capabilities are mind-boggling and improving at breakneck speed. Generative AI has been found to boost workers\u2019 completion of legal tasks by somewhere between 50% and 130%, raise productivity in professional writing by 40% to 60%, and improve performance in business consulting by 40%. More recent studies suggest that agentic AI can r",
+      "published_at": "2026-12-26T13:00:23Z",
+      "collected_at": "2026-12-26T14:01:21.316829Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": 0.6249,
+      "sentiment_label": "positive",
+      "suspicious": false
+    },
+    {
+      "id": "08876431cd7ec219",
+      "title": "\u2018We all need a bit more love in this world\u2019: the English town home to two new romance bookshops",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/books/2026/dec/26/english-town-cirencester-two-new-romance-bookshops",
+      "summary": "Hollyhocks and Fully Booked opened within a few weeks of each other, making Cirencester a destination for romantic fiction Britain is the land of the bonkbuster and the Aga saga. A place of rolling hills and picture postcard villages where Jilly Cooper and Joanna Trollope set their tales of sex and love. Even so, it was a turn-up this summer when two independent specialist bookshops devoted exclusively to romance fiction opened within a few weeks of each other in the same Cotswolds market town. ",
+      "published_at": "2026-12-26T13:00:22Z",
+      "collected_at": "2026-12-26T14:01:21.316829Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "markets"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "f531101557160e9e",
+      "title": "Cash for cachet: tech bros are buying their way into fashion and film",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
+      "summary": "As Silicon Valley moguls bankroll cash-poor creative industries, are they hoping a mastery of fashion can buy legitimacy amid AI disruption? The tech moguls of Silicon Valley already have unimaginable wealth and unprecedented political influence. Now they want to be the beautiful people too. The imminent arrival in cinemas of Artificial , Luca Guadagnino\u2019s film about Sam Altman\u2019s 2023 firing and rehiring at OpenAI, kicks off a year in which Silicon Valley style will be in the spotlight. Costume ",
+      "published_at": "2026-12-26T11:00:22Z",
+      "collected_at": "2026-12-26T14:01:21.316829Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "a63b2f484fa86321",
+      "title": "China hopes boosting childcare will address looming demographic crisis",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
+      "summary": "Birthrate halves to a record low, putting Beijing\u2019s political and economic ambitions at risk On a rainy morning in the southern Chinese city of Shenzhen, 20 or so toddlers shriek delightedly as their minders lead them around a play area to a tinkling nursery rhyme, while a medic in a white coat looks on. The bright, airy daycare centre is operated by one of the city\u2019s top maternity hospitals. It is a showcase of the type of support China\u2019s government hopes will persuade would-be parents to boost",
+      "published_at": "2026-12-26T10:00:18Z",
+      "collected_at": "2026-12-26T14:01:21.316829Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "economy"
+      ],
+      "sentiment_score": -0.0772,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "facc8d4d8adf3bf6",
+      "title": "Western public opinion towards AI defined by distrust, survey finds",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+      "summary": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building it and united in demanding tighter restrictions and slower development, according to an international survey. The YouGov poll, conducted in December across Denmark, France, Germany, Italy, the UK and the US, reveals a striking transatlantic consensus, with public",
+      "published_at": "2026-12-26T08:08:11Z",
+      "collected_at": "2026-12-26T14:01:21.316829Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "ca3888f08f4af01c",
+      "title": "From AI crash to El Ni\u00f1o: five threats to the global economy in 2027",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+      "summary": "The world showed more resilience than expected in 2026, but a range of forces could upset its stability The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we look at some of the key questions that will determine whether that resilience can continue into the new year. Continue reading...",
+      "published_at": "2026-12-26T08:00:16Z",
+      "collected_at": "2026-12-26T14:01:21.316829Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "ai",
+        "economy"
+      ],
+      "sentiment_score": -0.4767,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "ee3b0d6b3f99693d",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "publisher": "BBC",
+      "url": "https://bbc.co.uk/news/articles/c3rrr5gdreveo?at_campaign=rss&at_medium=RSS",
+      "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+      "published_at": "2026-12-26T00:15:05Z",
+      "collected_at": "2026-12-26T14:01:21.316829Z",
+      "feed_name": "BBC / Technology",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": -0.7003,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "0356183d565b9a3e",
+      "title": "If AI is so good, why is no one using it? | Eduardo Porter",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+      "summary": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people Artificial intelligence\u2019s capabilities are mind-boggling and improving at breakneck speed. Generative AI has been found to boost workers\u2019 completion of legal tasks by somewhere between 50% and 130%, raise productivity in professional writing by 40% to 60%, and improve performance in business consulting by 40%. More recent studies suggest that agentic AI can r",
+      "published_at": "2026-12-26T13:00:23Z",
+      "collected_at": "2026-12-26T14:01:21.316829Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    },
+    {
+      "id": "0356183d565b9a3e",
+      "title": "If AI is so good, why is no one using it? | Eduardo Porter",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+      "summary": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people Artificial intelligence\u2019s capabilities are mind-boggling and improving at breakneck speed. Generative AI has been found to boost workers\u2019 completion of legal tasks by somewhere between 50% and 130%, raise productivity in professional writing by 40% to 60%, and improve performance in business consulting by 40%. More recent studies suggest that agentic AI can r",
+      "published_at": "2026-12-26T13:00:23Z",
+      "collected_at": "2026-12-26T14:01:21.316829Z",
+      "feed_name": "The Guardian / Economics",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    },
+    {
+      "id": "f531101557160e9e",
+      "title": "Cash for cachet: tech bros are buying their way into fashion and film",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
+      "summary": "As Silicon Valley moguls bankroll cash-poor creative industries, are they hoping a mastery of fashion can buy legitimacy amid AI disruption? The tech moguls of Silicon Valley already have unimaginable wealth and unprecedented political influence. Now they want to be the beautiful people too. The imminent arrival in cinemas of Artificial , Luca Guadagnino\u2019s film about Sam Altman\u2019s 2023 firing and rehiring at OpenAI, kicks off a year in which Silicon Valley style will be in the spotlight. Costume ",
+      "published_at": "2026-12-26T11:00:22Z",
+      "collected_at": "2026-12-26T14:01:21.316829Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    },
+    {
+      "id": "facc8d4d8adf3bf6",
+      "title": "Western public opinion towards AI defined by distrust, survey finds",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+      "summary": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building it and united in demanding tighter restrictions and slower development, according to an international survey. The YouGov poll, conducted in December across Denmark, France, Germany, Italy, the UK and the US, reveals a striking transatlantic consensus, with public",
+      "published_at": "2026-12-26T08:08:11Z",
+      "collected_at": "2026-12-26T14:01:21.316829Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    },
+    {
+      "id": "ca3888f08f4af01c",
+      "title": "From AI crash to El Ni\u00f1o: five threats to the global economy in 2027",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+      "summary": "The world showed more resilience than expected in 2026, but a range of forces could upset its stability The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we look at some of the key questions that will determine whether that resilience can continue into the new year. Continue reading...",
+      "published_at": "2026-12-26T08:00:16Z",
+      "collected_at": "2026-12-26T14:01:21.316829Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    },
+    {
+      "id": "ca3888f08f4af01c",
+      "title": "From AI crash to El Ni\u00f1o: five threats to the global economy in 2027",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+      "summary": "The world showed more resilience than expected in 2026, but a range of forces could upset its stability The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we look at some of the key questions that will determine whether that resilience can continue into the new year. Continue reading...",
+      "published_at": "2026-12-26T08:00:16Z",
+      "collected_at": "2026-12-26T14:01:21.316829Z",
+      "feed_name": "The Guardian / Economics",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    }
+  ],
+  "validation": {
+    "passed": true,
+    "checks": [
+      {
+        "claim": "Boxing Day sales off to steady start, early data suggests",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://bbc.co.uk/news/articles/cvy00939y8ydo?at_campaign=rss&at_medium=RSS"
+        ]
+      },
+      {
+        "claim": "If AI is so good, why is no one using it? | Eduardo Porter",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/technology/2026/dec/26/artificial-intelligence-economy"
+        ]
+      },
+      {
+        "claim": "\u2018We all need a bit more love in this world\u2019: the English town home to two new romance bookshops",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/books/2026/dec/26/english-town-cirencester-two-new-romance-bookshops"
+        ]
+      },
+      {
+        "claim": "Cash for cachet: tech bros are buying their way into fashion and film",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley"
+        ]
+      },
+      {
+        "claim": "China hopes boosting childcare will address looming demographic crisis",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline"
+        ]
+      },
+      {
+        "claim": "Western public opinion towards AI defined by distrust, survey finds",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds"
+        ]
+      },
+      {
+        "claim": "From AI crash to El Ni\u00f1o: five threats to the global economy in 2027",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027"
+        ]
+      },
+      {
+        "claim": "German voice actors who fear being dubbed out of existence by AI",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://bbc.co.uk/news/articles/c3rrr5gdreveo?at_campaign=rss&at_medium=RSS"
+        ]
+      }
+    ],
+    "flags": [],
+    "revisions": 0,
+    "unsupported_removed": 0
+  },
+  "markdown": "# Market Intelligence Briefing - 2026-12-26\n\n**Reporting period:** 2026-12-25 14:01 UTC to 2026-12-26 14:01 UTC  \n**Topics:** ai, economy, markets, technology  \n**Generation mode:** Deterministic fallback (no LLM): extractive summaries and template text\n\n## Executive summary\n\nBetween 2026-12-25 14:01 UTC and 2026-12-26 14:01 UTC, 11 unique articles from 3 publishers were reviewed. Headline tone measured by a rule-based baseline: 1 positive, 7 neutral, 3 negative (mean score -0.09). The most recurring theme was \"artificial intelligence\".\n\n## Key developments\n\n1. **Boxing Day sales off to steady start, early data suggests** - _BBC; 2026-12-26 13:45 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://bbc.co.uk/news/articles/cvy00939y8ydo?at_campaign=rss&at_medium=RSS)\n2. **If AI is so good, why is no one using it? | Eduardo Porter** - _The Guardian; 2026-12-26 13:00 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://theguardian.com/technology/2026/dec/26/artificial-intelligence-economy)\n3. **\u2018We all need a bit more love in this world\u2019: the English town home to two new romance bookshops** - _The Guardian; 2026-12-26 13:00 UTC; single-source, attributed_  \n   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  \n   Sources: [1](https://theguardian.com/books/2026/dec/26/english-town-cirencester-two-new-romance-bookshops)\n4. **Cash for cachet: tech bros are buying their way into fashion and film** - _The Guardian; 2026-12-26 11:00 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley)\n5. **China hopes boosting childcare will address looming demographic crisis** - _The Guardian; 2026-12-26 10:00 UTC; single-source, attributed_  \n   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  \n   Sources: [1](https://theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline)\n6. **Western public opinion towards AI defined by distrust, survey finds** - _The Guardian; 2026-12-26 08:08 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds)\n7. **From AI crash to El Ni\u00f1o: five threats to the global economy in 2027** - _The Guardian; 2026-12-26 08:00 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027)\n8. **German voice actors who fear being dubbed out of existence by AI** - _BBC; 2026-12-26 00:15 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://bbc.co.uk/news/articles/c3rrr5gdreveo?at_campaign=rss&at_medium=RSS)\n\n## Emerging themes\n\n- **artificial intelligence** - 3 articles, 1 publisher(s), avg sentiment +0.08\n- **tech** - 4 articles, 2 publisher(s), avg sentiment +0.16\n- **ambitions** - 2 articles, 2 publisher(s), avg sentiment -0.04\n- **across** - 2 articles, 2 publisher(s), avg sentiment +0.00\n- **world** - 2 articles, 1 publisher(s), avg sentiment -0.24\n- **them** - 2 articles, 2 publisher(s), avg sentiment -0.39\n\n## Sentiment overview\n\nEngine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 1 / Neutral 7 / Negative 3; mean -0.09.\n\n_Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations._\n\n## Risks\n\n- BBC reported a negative-toned story: German voice actors who fear being dubbed out of existence by AI (https://bbc.co.uk/news/articles/c3rrr5gdreveo?at_campaign=rss&at_medium=RSS)\n- The Guardian reported a negative-toned story: From AI crash to El Ni\u00f1o: five threats to the global economy in 2027 (https://theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027)\n- The Guardian reported a negative-toned story: King\u2019s Christmas address warns against letting \u2018white heat\u2019 of AI eclipse \u2018light of humanity\u2019 (https://theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity)\n\n## Uncertainties\n\n- Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.\n- Themes reflect recurring terms in this retrieval window only, not full market coverage.\n\n## Verification summary\n\nPassed: True; revisions: 0; unsupported claims removed: 0.\n\n## Source references\n\n- BBC - [Boxing Day sales off to steady start, early data suggests](https://bbc.co.uk/news/articles/cvy00939y8ydo?at_campaign=rss&at_medium=RSS) (2026-12-26 13:45 UTC; collected 2026-12-26 14:01 UTC)\n- The Guardian - [If AI is so good, why is no one using it? | Eduardo Porter](https://theguardian.com/technology/2026/dec/26/artificial-intelligence-economy) (2026-12-26 13:00 UTC; collected 2026-12-26 14:01 UTC)\n- The Guardian - [\u2018We all need a bit more love in this world\u2019: the English town home to two new romance bookshops](https://theguardian.com/books/2026/dec/26/english-town-cirencester-two-new-romance-bookshops) (2026-12-26 13:00 UTC; collected 2026-12-26 14:01 UTC)\n- The Guardian - [Cash for cachet: tech bros are buying their way into fashion and film](https://theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley) (2026-12-26 11:00 UTC; collected 2026-12-26 14:01 UTC)\n- The Guardian - [China hopes boosting childcare will address looming demographic crisis](https://theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline) (2026-12-26 10:00 UTC; collected 2026-12-26 14:01 UTC)\n- The Guardian - [Western public opinion towards AI defined by distrust, survey finds](https://theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds) (2026-12-26 08:08 UTC; collected 2026-12-26 14:01 UTC)\n- The Guardian - [From AI crash to El Ni\u00f1o: five threats to the global economy in 2027](https://theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027) (2026-12-26 08:00 UTC; collected 2026-12-26 14:01 UTC)\n- BBC - [German voice actors who fear being dubbed out of existence by AI](https://bbc.co.uk/news/articles/c3rrr5gdreveo?at_campaign=rss&at_medium=RSS) (2026-12-26 00:15 UTC; collected 2026-12-26 14:01 UTC)\n- The Guardian - [If AI is so good, why is no one using it? | Eduardo Porter](https://theguardian.com/technology/2026/dec/26/artificial-intelligence-economy) (2026-12-26 13:00 UTC; collected 2026-12-26 14:01 UTC)\n- The Guardian - [If AI is so good, why is no one using it? | Eduardo Porter](https://theguardian.com/technology/2026/dec/26/artificial-intelligence-economy) (2026-12-26 13:00 UTC; collected 2026-12-26 14:01 UTC)\n- The Guardian - [Cash for cachet: tech bros are buying their way into fashion and film](https://theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley) (2026-12-26 11:00 UTC; collected 2026-12-26 14:01 UTC)\n- The Guardian - [Western public opinion towards AI defined by distrust, survey finds](https://theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds) (2026-12-26 08:08 UTC; collected 2026-12-26 14:01 UTC)\n- The Guardian - [From AI crash to El Ni\u00f1o: five threats to the global economy in 2027](https://theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027) (2026-12-26 08:00 UTC; collected 2026-12-26 14:01 UTC)\n- The Guardian - [From AI crash to El Ni\u00f1o: five threats to the global economy in 2027](https://theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027) (2026-12-26 08:00 UTC; collected 2026-12-26 14:01 UTC)\n\n---\nHeadlines and links belong to their publishers; this report quotes only headlines and short extracts. Not investment advice.",
+  "email_draft": "Subject: Daily Market Intelligence Briefing - 2026-12-26\n\n[DRAFT - NOT SENT. Review before sending.]\n\nHello,\n\nBetween 2026-12-25 14:01 UTC and 2026-12-26 14:01 UTC, 11 unique articles from 3 publishers were reviewed. Headline tone measured by a rule-based baseline: 1 positive, 7 neutral, 3 negative (mean score -0.09). The most recurring theme was \"artificial intelligence\".\n\nKey developments:\n- Boxing Day sales off to steady start, early data suggests (BBC) https://bbc.co.uk/news/articles/cvy00939y8ydo?at_campaign=rss&at_medium=RSS\n- If AI is so good, why is no one using it? | Eduardo Porter (The Guardian) https://theguardian.com/technology/2026/dec/26/artificial-intelligence-economy\n- \u2018We all need a bit more love in this world\u2019: the English town home to two new romance bookshops (The Guardian) https://theguardian.com/books/2026/dec/26/english-town-cirencester-two-new-romance-bookshops\n- Cash for cachet: tech bros are buying their way into fashion and film (The Guardian) https://theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley\n- China hopes boosting childcare will address looming demographic crisis (The Guardian) https://theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline\n\nSentiment signals are analytical, not forecasts. Mode: Deterministic fallback (no LLM): extractive summaries and template text.\n\nRegards",
+  "is_sample": false
+}
