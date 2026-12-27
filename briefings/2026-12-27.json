@@ -1,0 +1,446 @@
+{
+  "id": "cfef2f6a2655",
+  "generated_at": "2026-12-27T14:19:55.709617Z",
+  "period_start": "2026-12-26T14:19:55.709617Z",
+  "period_end": "2026-12-27T14:19:55.709617Z",
+  "topics": [
+    "ai",
+    "economy",
+    "markets",
+    "technology"
+  ],
+  "mode": "deterministic_fallback",
+  "mode_label": "Deterministic fallback (no LLM): extractive summaries and template text",
+  "executive_summary": "Between 2026-12-26 14:19 UTC and 2026-12-27 14:19 UTC, 11 unique articles from 3 publishers were reviewed. Headline tone measured by a rule-based baseline: 2 positive, 7 neutral, 2 negative (mean score +0.06). The most recurring theme was \"retail destinations\".",
+  "key_developments": [
+    {
+      "text": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-27T14:00:53Z"
+    },
+    {
+      "text": "Boxing Day shopper numbers down almost 10% in UK compared with 2025",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
+      "published_at": "2026-12-27T13:21:26Z"
+    },
+    {
+      "text": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May influence investor sentiment; this briefing makes no price or return predictions.",
+      "published_at": "2026-12-27T12:00:52Z"
+    },
+    {
+      "text": "\u2018These jobs can\u2019t be done by AI\u2019: UK construction in crisis as sector hit by ageing workforce",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/business/2026/dec/27/uk-construction-shortage-ageing-workforce"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-27T12:00:51Z"
+    },
+    {
+      "text": "Writers Facing a Shrinking TV Industry Find a New Home: Advertising",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/27/business/media/writers-room-shows-advertising.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
+      "published_at": "2026-12-27T10:00:40Z"
+    },
+    {
+      "text": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May inform views on growth, inflation or policy; it is not an economic forecast.",
+      "published_at": "2026-12-27T08:00:45Z"
+    },
+    {
+      "text": "Boxing Day sales footfall down 11% year on year",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://bbc.co.uk/news/articles/cvy00939y8ydo?at_campaign=rss&at_medium=RSS"
+      ],
+      "publishers": [
+        "BBC"
+      ],
+      "important": true,
+      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
+      "published_at": "2026-12-26T18:08:04Z"
+    },
+    {
+      "text": "Drugs are a drain on Britain\u2019s economy. Politicians must tackle the issue head on",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May inform views on growth, inflation or policy; it is not an economic forecast.",
+      "published_at": "2026-12-26T16:00:26Z"
+    }
+  ],
+  "emerging_themes": [
+    {
+      "name": "retail destinations",
+      "article_count": 2,
+      "publishers": [
+        "BBC",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather",
+        "https://bbc.co.uk/news/articles/cvy00939y8ydo?at_campaign=rss&at_medium=RSS"
+      ],
+      "avg_sentiment": 0.0,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "continue reading",
+      "article_count": 2,
+      "publishers": [
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather",
+        "https://theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists"
+      ],
+      "avg_sentiment": 0.318,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "sales",
+      "article_count": 3,
+      "publishers": [
+        "BBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format",
+        "https://bbc.co.uk/news/articles/cvy00939y8ydo?at_campaign=rss&at_medium=RSS",
+        "https://nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html"
+      ],
+      "avg_sentiment": 0.28,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "hit",
+      "article_count": 3,
+      "publishers": [
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather",
+        "https://theguardian.com/business/2026/dec/27/uk-construction-shortage-ageing-workforce",
+        "https://theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format"
+      ],
+      "avg_sentiment": 0.104,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "industry",
+      "article_count": 2,
+      "publishers": [
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://nytimes.com/2026/12/27/business/media/writers-room-shows-advertising.html",
+        "https://theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real"
+      ],
+      "avg_sentiment": 0.0,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "economy",
+      "article_count": 2,
+      "publishers": [
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists",
+        "https://theguardian.com/business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan"
+      ],
+      "avg_sentiment": 0.193,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    }
+  ],
+  "sentiment": {
+    "engine": "lexicon-baseline-v1 (rule-based, VADER-inspired)",
+    "positive": 2,
+    "neutral": 7,
+    "negative": 2,
+    "mean_score": 0.064,
+    "disclaimer": "Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations."
+  },
+  "risks": [
+    "The Guardian reported a negative-toned story: \u2018These jobs can\u2019t be done by AI\u2019: UK construction in crisis as sector hit by ageing workforce (https://theguardian.com/business/2026/dec/27/uk-construction-shortage-ageing-workforce)",
+    "The Guardian reported a negative-toned story: Drugs are a drain on Britain\u2019s economy. Politicians must tackle the issue head on (https://theguardian.com/business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan)"
+  ],
+  "uncertainties": [
+    "Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.",
+    "Themes reflect recurring terms in this retrieval window only, not full market coverage."
+  ],
+  "sources": [
+    {
+      "id": "491e4401e7ff5415",
+      "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+      "summary": "We\u2019ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternative For years, we\u2019ve been told that an AI future is inevitable \u2013 by science-fiction films, by tech-obsessed uncles and now by the very people who \u2013 purely coincidentally, I\u2019m sure \u2013 stand to reap mind-boggling financial benefits from it. The forward march of technology is unstoppable, we have long understood, as though the cotton gin and silicon chips and Pok\u00e9mon Go were formed spo",
+      "published_at": "2026-12-27T14:00:53Z",
+      "collected_at": "2026-12-27T14:19:55.709617Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "883439ca288ed749",
+      "title": "Boxing Day shopper numbers down almost 10% in UK compared with 2025",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather",
+      "summary": "Squeezed budgets and poor weather deterred people at all retail destinations, with high streets down 13% Almost 10% fewer people hit the shops on Boxing Day than last year, as UK household budgets remained stretched and worsening weather deterred consumers from making a dash later in the day. Shopper numbers were down 9.4% on Boxing Day compared with last year, according to the retail footfall measuring company MRI Software. Continue reading...",
+      "published_at": "2026-12-27T13:21:26Z",
+      "collected_at": "2026-12-27T14:19:55.709617Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "415d7a4df24ef5c4",
+      "title": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists",
+      "summary": "Faster growth, stronger rights, lower energy prices, better productivity and poverty alleviation have offset harsh global forces The UK economy was battered by harsh global forces in 2026, from Donald Trump\u2019s war against Iran to yo-yoing bond markets. But it has continued to defy the pessimists and \u2013 in a festive spirit \u2013 here are a few reasons to be (cautiously) cheerful. Continue reading...",
+      "published_at": "2026-12-27T12:00:52Z",
+      "collected_at": "2026-12-27T14:19:55.709617Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "markets",
+        "economy"
+      ],
+      "sentiment_score": 0.6369,
+      "sentiment_label": "positive",
+      "suspicious": false
+    },
+    {
+      "id": "bf6271bfc530f76d",
+      "title": "\u2018These jobs can\u2019t be done by AI\u2019: UK construction in crisis as sector hit by ageing workforce",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/2026/dec/27/uk-construction-shortage-ageing-workforce",
+      "summary": "With about a third of workers over 50 and many retiring in next decade, data suggests nearly 1.1m new workers will be needed by 2035 Sam knows he is one of the lucky ones. The 21-year-old from Norfolk has worked in construction since he was 16, picking up qualifications and knowledge from the senior workers as he progressed. \u201cI\u2019m young, I\u2019ve got a lot to learn,\u201d he says. \u201cThe older boys have got their ways of doing stuff: their little tricks that make a job go smoother and quicker. It\u2019s a hard j",
+      "published_at": "2026-12-27T12:00:51Z",
+      "collected_at": "2026-12-27T14:19:55.709617Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "ai",
+        "economy"
+      ],
+      "sentiment_score": -0.5267,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "2065c6d93390e273",
+      "title": "Writers Facing a Shrinking TV Industry Find a New Home: Advertising",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/27/business/media/writers-room-shows-advertising.html",
+      "summary": "As streaming and consolidation squeeze TV jobs, Hollywood writers turn to brainstorming ads for appliance and app makers.",
+      "published_at": "2026-12-27T10:00:40Z",
+      "collected_at": "2026-12-27T14:19:55.709617Z",
+      "feed_name": "NYT / Business",
+      "topics": [
+        "technology",
+        "economy"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "e902211df9d81755",
+      "title": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format",
+      "summary": "After almost two decades of growth, records could overtake CDs as biggest-selling physical music format next year This year will mark almost two decades of annual growth in vinyl record sales, matching a streak not seen since official charts were introduced in the mid-1950s and putting it on track to overtake the number of CDs sold for the first time since the 1980s. When the final numbers are officially released in the new year the volume of vinyl sales is likely to have hit about 8.3m, as much",
+      "published_at": "2026-12-27T08:00:45Z",
+      "collected_at": "2026-12-27T14:19:55.709617Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "economy"
+      ],
+      "sentiment_score": 0.8402,
+      "sentiment_label": "positive",
+      "suspicious": false
+    },
+    {
+      "id": "e1028ef7652122be",
+      "title": "Boxing Day sales footfall down 11% year on year",
+      "publisher": "BBC",
+      "url": "https://bbc.co.uk/news/articles/cvy00939y8ydo?at_campaign=rss&at_medium=RSS",
+      "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
+      "published_at": "2026-12-26T18:08:04Z",
+      "collected_at": "2026-12-27T14:19:55.709617Z",
+      "feed_name": "BBC / Business",
+      "topics": [
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "cd5e1b499a319b66",
+      "title": "Drugs are a drain on Britain\u2019s economy. Politicians must tackle the issue head on",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan",
+      "summary": "From health to homelessness, vicious trade permeates so many parts of society \u2013 and risks undermining Burnham\u2019s 10-year plan Successive governments have run scared of tackling Britain\u2019s drug epidemic, and it\u2019s harming the economy. Drug dealing may be a profitable subject for TV drama, but in every other way, from the cost of policing to the terrible health outcomes for a growing number of users, the trade is corrosive and undermines many of Andy Burnham\u2019s goals in the 10-year plan. Continue read",
+      "published_at": "2026-12-26T16:00:26Z",
+      "collected_at": "2026-12-27T14:19:55.709617Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "economy"
+      ],
+      "sentiment_score": -0.25,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "415d7a4df24ef5c4",
+      "title": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists",
+      "summary": "Faster growth, stronger rights, lower energy prices, better productivity and poverty alleviation have offset harsh global forces The UK economy was battered by harsh global forces in 2026, from Donald Trump\u2019s war against Iran to yo-yoing bond markets. But it has continued to defy the pessimists and \u2013 in a festive spirit \u2013 here are a few reasons to be (cautiously) cheerful. Continue reading...",
+      "published_at": "2026-12-27T12:00:52Z",
+      "collected_at": "2026-12-27T14:19:55.709617Z",
+      "feed_name": "The Guardian / Economics",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    }
+  ],
+  "validation": {
+    "passed": true,
+    "checks": [
+      {
+        "claim": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not"
+        ]
+      },
+      {
+        "claim": "Boxing Day shopper numbers down almost 10% in UK compared with 2025",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather"
+        ]
+      },
+      {
+        "claim": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists"
+        ]
+      },
+      {
+        "claim": "\u2018These jobs can\u2019t be done by AI\u2019: UK construction in crisis as sector hit by ageing workforce",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/business/2026/dec/27/uk-construction-shortage-ageing-workforce"
+        ]
+      },
+      {
+        "claim": "Writers Facing a Shrinking TV Industry Find a New Home: Advertising",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/27/business/media/writers-room-shows-advertising.html"
+        ]
+      },
+      {
+        "claim": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format"
+        ]
+      },
+      {
+        "claim": "Boxing Day sales footfall down 11% year on year",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://bbc.co.uk/news/articles/cvy00939y8ydo?at_campaign=rss&at_medium=RSS"
+        ]
+      },
+      {
+        "claim": "Drugs are a drain on Britain\u2019s economy. Politicians must tackle the issue head on",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan"
+        ]
+      }
+    ],
+    "flags": [],
+    "revisions": 0,
+    "unsupported_removed": 0
+  },
+  "markdown": "# Market Intelligence Briefing - 2026-12-27\n\n**Reporting period:** 2026-12-26 14:19 UTC to 2026-12-27 14:19 UTC  \n**Topics:** ai, economy, markets, technology  \n**Generation mode:** Deterministic fallback (no LLM): extractive summaries and template text\n\n## Executive summary\n\nBetween 2026-12-26 14:19 UTC and 2026-12-27 14:19 UTC, 11 unique articles from 3 publishers were reviewed. Headline tone measured by a rule-based baseline: 2 positive, 7 neutral, 2 negative (mean score +0.06). The most recurring theme was \"retail destinations\".\n\n## Key developments\n\n1. **Can we just not? A manifesto on defeating the AI apocalypse with laziness** - _The Guardian; 2026-12-27 14:00 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not)\n2. **Boxing Day shopper numbers down almost 10% in UK compared with 2025** - _The Guardian; 2026-12-27 13:21 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather)\n3. **Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart** - _The Guardian; 2026-12-27 12:00 UTC; single-source, attributed_  \n   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  \n   Sources: [1](https://theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists)\n4. **\u2018These jobs can\u2019t be done by AI\u2019: UK construction in crisis as sector hit by ageing workforce** - _The Guardian; 2026-12-27 12:00 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://theguardian.com/business/2026/dec/27/uk-construction-shortage-ageing-workforce)\n5. **Writers Facing a Shrinking TV Industry Find a New Home: Advertising** - _NYT; 2026-12-27 10:00 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://nytimes.com/2026/12/27/business/media/writers-room-shows-advertising.html)\n6. **Vinyl revival: UK record sales on track to have risen by up to 10% this year** - _The Guardian; 2026-12-27 08:00 UTC; single-source, attributed_  \n   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  \n   Sources: [1](https://theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format)\n7. **Boxing Day sales footfall down 11% year on year** - _BBC; 2026-12-26 18:08 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://bbc.co.uk/news/articles/cvy00939y8ydo?at_campaign=rss&at_medium=RSS)\n8. **Drugs are a drain on Britain\u2019s economy. Politicians must tackle the issue head on** - _The Guardian; 2026-12-26 16:00 UTC; single-source, attributed_  \n   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  \n   Sources: [1](https://theguardian.com/business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan)\n\n## Emerging themes\n\n- **retail destinations** - 2 articles, 2 publisher(s), avg sentiment +0.00\n- **continue reading** - 2 articles, 1 publisher(s), avg sentiment +0.32\n- **sales** - 3 articles, 3 publisher(s), avg sentiment +0.28\n- **hit** - 3 articles, 1 publisher(s), avg sentiment +0.10\n- **industry** - 2 articles, 2 publisher(s), avg sentiment +0.00\n- **economy** - 2 articles, 1 publisher(s), avg sentiment +0.19\n\n## Sentiment overview\n\nEngine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 2 / Neutral 7 / Negative 2; mean +0.06.\n\n_Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations._\n\n## Risks\n\n- The Guardian reported a negative-toned story: \u2018These jobs can\u2019t be done by AI\u2019: UK construction in crisis as sector hit by ageing workforce (https://theguardian.com/business/2026/dec/27/uk-construction-shortage-ageing-workforce)\n- The Guardian reported a negative-toned story: Drugs are a drain on Britain\u2019s economy. Politicians must tackle the issue head on (https://theguardian.com/business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan)\n\n## Uncertainties\n\n- Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.\n- Themes reflect recurring terms in this retrieval window only, not full market coverage.\n\n## Verification summary\n\nPassed: True; revisions: 0; unsupported claims removed: 0.\n\n## Source references\n\n- The Guardian - [Can we just not? A manifesto on defeating the AI apocalypse with laziness](https://theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not) (2026-12-27 14:00 UTC; collected 2026-12-27 14:19 UTC)\n- The Guardian - [Boxing Day shopper numbers down almost 10% in UK compared with 2025](https://theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather) (2026-12-27 13:21 UTC; collected 2026-12-27 14:19 UTC)\n- The Guardian - [Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart](https://theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists) (2026-12-27 12:00 UTC; collected 2026-12-27 14:19 UTC)\n- The Guardian - [\u2018These jobs can\u2019t be done by AI\u2019: UK construction in crisis as sector hit by ageing workforce](https://theguardian.com/business/2026/dec/27/uk-construction-shortage-ageing-workforce) (2026-12-27 12:00 UTC; collected 2026-12-27 14:19 UTC)\n- NYT - [Writers Facing a Shrinking TV Industry Find a New Home: Advertising](https://nytimes.com/2026/12/27/business/media/writers-room-shows-advertising.html) (2026-12-27 10:00 UTC; collected 2026-12-27 14:19 UTC)\n- The Guardian - [Vinyl revival: UK record sales on track to have risen by up to 10% this year](https://theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format) (2026-12-27 08:00 UTC; collected 2026-12-27 14:19 UTC)\n- BBC - [Boxing Day sales footfall down 11% year on year](https://bbc.co.uk/news/articles/cvy00939y8ydo?at_campaign=rss&at_medium=RSS) (2026-12-26 18:08 UTC; collected 2026-12-27 14:19 UTC)\n- The Guardian - [Drugs are a drain on Britain\u2019s economy. Politicians must tackle the issue head on](https://theguardian.com/business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan) (2026-12-26 16:00 UTC; collected 2026-12-27 14:19 UTC)\n- The Guardian - [Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart](https://theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists) (2026-12-27 12:00 UTC; collected 2026-12-27 14:19 UTC)\n\n---\nHeadlines and links belong to their publishers; this report quotes only headlines and short extracts. Not investment advice.",
+  "email_draft": "Subject: Daily Market Intelligence Briefing - 2026-12-27\n\n[DRAFT - NOT SENT. Review before sending.]\n\nHello,\n\nBetween 2026-12-26 14:19 UTC and 2026-12-27 14:19 UTC, 11 unique articles from 3 publishers were reviewed. Headline tone measured by a rule-based baseline: 2 positive, 7 neutral, 2 negative (mean score +0.06). The most recurring theme was \"retail destinations\".\n\nKey developments:\n- Can we just not? A manifesto on defeating the AI apocalypse with laziness (The Guardian) https://theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not\n- Boxing Day shopper numbers down almost 10% in UK compared with 2025 (The Guardian) https://theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather\n- Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart (The Guardian) https://theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists\n- \u2018These jobs can\u2019t be done by AI\u2019: UK construction in crisis as sector hit by ageing workforce (The Guardian) https://theguardian.com/business/2026/dec/27/uk-construction-shortage-ageing-workforce\n- Writers Facing a Shrinking TV Industry Find a New Home: Advertising (NYT) https://nytimes.com/2026/12/27/business/media/writers-room-shows-advertising.html\n\nSentiment signals are analytical, not forecasts. Mode: Deterministic fallback (no LLM): extractive summaries and template text.\n\nRegards",
+  "is_sample": false
+}
