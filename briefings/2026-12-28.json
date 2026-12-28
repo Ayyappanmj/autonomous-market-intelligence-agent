@@ -1,0 +1,474 @@
+{
+  "id": "5d7bdfd3ec38",
+  "generated_at": "2026-12-28T17:36:55.183809Z",
+  "period_start": "2026-12-27T17:36:55.183809Z",
+  "period_end": "2026-12-28T17:36:55.183809Z",
+  "topics": [
+    "ai",
+    "economy",
+    "markets",
+    "technology"
+  ],
+  "mode": "deterministic_fallback",
+  "mode_label": "Deterministic fallback (no LLM): extractive summaries and template text",
+  "executive_summary": "Between 2026-12-27 17:36 UTC and 2026-12-28 17:36 UTC, 22 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 3 positive, 14 neutral, 5 negative (mean score -0.07). The most recurring theme was \"chip\".",
+  "key_developments": [
+    {
+      "text": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-28T17:16:45Z"
+    },
+    {
+      "text": "The Tech That Was Fixed in 2026, and Tech That Still Needs Fixing",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/28/technology/personaltech/2026-tech-fixes.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-28T17:08:17Z"
+    },
+    {
+      "text": "We\u2019re starting positions in what Jim Cramer calls two generational stocks",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/investingclub/2026/12/28/were-starting-positions-in-what-jim-cramer-calls-two-generational-stocks.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May influence investor sentiment; this briefing makes no price or return predictions.",
+      "published_at": "2026-12-28T16:39:30Z"
+    },
+    {
+      "text": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-28T14:35:19Z"
+    },
+    {
+      "text": "Bayer to resume scheme giving UK patients early access to cancer drugs",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May inform views on growth, inflation or policy; it is not an economic forecast.",
+      "published_at": "2026-12-28T14:22:56Z"
+    },
+    {
+      "text": "Trump says he will let export control bill become law without his signature",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
+      "published_at": "2026-12-28T14:21:13Z"
+    },
+    {
+      "text": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May influence investor sentiment; this briefing makes no price or return predictions.",
+      "published_at": "2026-12-28T14:15:21Z"
+    },
+    {
+      "text": "Labour\u2019s Darren Jones creates \u2018apocalypse app\u2019 to help people stockpile",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-28T13:41:11Z"
+    }
+  ],
+  "emerging_themes": [
+    {
+      "name": "chip",
+      "article_count": 7,
+      "publishers": [
+        "BBC",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+        "https://cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+        "https://nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
+        "https://bbc.co.uk/news/articles/cr4ggw79p2qvo?at_campaign=rss&at_medium=RSS",
+        "https://cnbc.com/2026/12/24/south-korea-ai-boom-2026.html"
+      ],
+      "avg_sentiment": -0.049,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "government",
+      "article_count": 5,
+      "publishers": [
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
+        "https://theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
+        "https://theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready",
+        "https://theguardian.com/business/2026/dec/28/steel-industry-government-promised-investment",
+        "https://theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts"
+      ],
+      "avg_sentiment": -0.132,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "nvidia",
+      "article_count": 5,
+      "publishers": [
+        "BBC",
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+        "https://theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+        "https://nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
+        "https://nytimes.com/2026/12/28/business/nvidia-retail-investors.html",
+        "https://bbc.co.uk/news/articles/c6wyy9080x2mo?at_campaign=rss&at_medium=RSS"
+      ],
+      "avg_sentiment": -0.118,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "artificial intelligence",
+      "article_count": 3,
+      "publishers": [
+        "NYT"
+      ],
+      "evidence": [
+        "https://nytimes.com/2026/12/28/technology/personaltech/2026-tech-fixes.html",
+        "https://nytimes.com/2026/12/28/business/dealbook/year-in-deals.html",
+        "https://nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html"
+      ],
+      "avg_sentiment": 0.14,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "andy burnham",
+      "article_count": 2,
+      "publishers": [
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+        "https://theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts"
+      ],
+      "avg_sentiment": -0.716,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "million",
+      "article_count": 3,
+      "publishers": [
+        "BBC",
+        "CNBC",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+        "https://theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+        "https://bbc.co.uk/news/articles/cj93rx4wy4dro?at_campaign=rss&at_medium=RSS"
+      ],
+      "avg_sentiment": -0.227,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    }
+  ],
+  "sentiment": {
+    "engine": "lexicon-baseline-v1 (rule-based, VADER-inspired)",
+    "positive": 3,
+    "neutral": 14,
+    "negative": 5,
+    "mean_score": -0.069,
+    "disclaimer": "Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations."
+  },
+  "risks": [
+    "The Guardian reported a negative-toned story: TUC: government cannot solve cost of living crisis \u2018by giving workers real-terms pay cuts\u2019 (https://theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts)",
+    "The Guardian reported a negative-toned story: London has had biggest exodus of residents among global capitals, says OECD (https://theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham)",
+    "The Guardian reported a negative-toned story: Was 2026 the year that bitcoin ran out of hype? | Nils Pratley (https://theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype)"
+  ],
+  "uncertainties": [
+    "Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.",
+    "Themes reflect recurring terms in this retrieval window only, not full market coverage."
+  ],
+  "sources": [
+    {
+      "id": "0f6a8ff921d32048",
+      "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+      "summary": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
+      "published_at": "2026-12-28T17:16:45Z",
+      "collected_at": "2026-12-28T17:36:55.183809Z",
+      "feed_name": "CNBC / Technology",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "2a3f0ef57fafae97",
+      "title": "The Tech That Was Fixed in 2026, and Tech That Still Needs Fixing",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/28/technology/personaltech/2026-tech-fixes.html",
+      "summary": "The year encapsulated the highs and lows of technology powered by artificial intelligence, from competent A.I. assistants to \u201cpervert glasses.\u201d",
+      "published_at": "2026-12-28T17:08:17Z",
+      "collected_at": "2026-12-28T17:36:55.183809Z",
+      "feed_name": "NYT / Technology",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "7c6a2d19c29730dc",
+      "title": "We\u2019re starting positions in what Jim Cramer calls two generational stocks",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/investingclub/2026/12/28/were-starting-positions-in-what-jim-cramer-calls-two-generational-stocks.html",
+      "summary": "Here's why Jim wanted to pull the trigger on this year's two largest IPOs on Monday morning.",
+      "published_at": "2026-12-28T16:39:30Z",
+      "collected_at": "2026-12-28T17:36:55.183809Z",
+      "feed_name": "CNBC / Technology",
+      "topics": [
+        "markets"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "4809c5a60fffc743",
+      "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+      "summary": "Scrutiny intensifies after revelations \u200bNvidia CEO Jensen Huang had an \u200baffair with alleged Chinese spy Singapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping to smuggle advanced Nvidia AI chips to China. The spotlight has turned on Megaspeed after revelations that a former executive, Alice Huang, who US intelligence officials suspect may be a Chinese spy, had an affair with the chief executive of \u200bNvidia, Jensen Huang, who is no relati",
+      "published_at": "2026-12-28T14:35:19Z",
+      "collected_at": "2026-12-28T17:36:55.183809Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": -0.34,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "710b54de1ba99359",
+      "title": "Bayer to resume scheme giving UK patients early access to cancer drugs",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
+      "summary": "Moves follows Treasury decision to lift tax on free \u2018innovative treatments\u2019, as UK seeks pharma investment The drug company Bayer has said it will start accepting new patients again on a scheme to give free early access to medicines, after the government removed VAT charges following lobbying from the industry. The German pharmaceutical and agricultural chemicals company said it would be able to give out certain cancer drugs in the UK free of charge after the government changed tax laws in Octob",
+      "published_at": "2026-12-28T14:22:56Z",
+      "collected_at": "2026-12-28T17:36:55.183809Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "economy"
+      ],
+      "sentiment_score": 0.2263,
+      "sentiment_label": "positive",
+      "suspicious": false
+    },
+    {
+      "id": "d076a56fc1bc764a",
+      "title": "Trump says he will let export control bill become law without his signature",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "summary": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
+      "published_at": "2026-12-28T14:21:13Z",
+      "collected_at": "2026-12-28T17:36:55.183809Z",
+      "feed_name": "CNBC / Technology",
+      "topics": [
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "b4c91aed991b236f",
+      "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
+      "summary": "Conditions were ostensibly great for the cryptocurrency, and yet it lost almost half of its value in dollar terms Financial conditions, you might think, were terrific for bitcoin in 2026. If the cryptocurrency is meant to be a store of value in this uncertain world of currency debasement, inflation, reckless government spending and general geopolitical turmoil, the newsflow was excellent. The International Monetary Fund continued to warn of the profligate ways of the US government and said globa",
+      "published_at": "2026-12-28T14:15:21Z",
+      "collected_at": "2026-12-28T17:36:55.183809Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "markets",
+        "economy"
+      ],
+      "sentiment_score": -0.5574,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "5cf68ec32c4eff93",
+      "title": "Labour\u2019s Darren Jones creates \u2018apocalypse app\u2019 to help people stockpile",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready",
+      "summary": "Ex-minister says government\u2019s Be Ready campaign was motivation for app but he also wants to show potential of AI The former cabinet minister Darren Jones has built an \u201capocalypse app\u201d that lists preparations people should make for emergencies, saying he was concerned about increasing cyber-attacks. Jones, who was chief secretary to the prime minister under Keir Starmer, said he built the app within a few hours using an AI tool to help people build shopping lists and complete tasks to help prepar",
+      "published_at": "2026-12-28T13:41:11Z",
+      "collected_at": "2026-12-28T17:36:55.183809Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "4809c5a60fffc743",
+      "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+      "summary": "Scrutiny intensifies after revelations \u200bNvidia CEO Jensen Huang had an \u200baffair with alleged Chinese spy Singapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping to smuggle advanced Nvidia AI chips to China. The spotlight has turned on Megaspeed after revelations that a former executive, Alice Huang, who US intelligence officials suspect may be a Chinese spy, had an affair with the chief executive of \u200bNvidia, Jensen Huang, who is no relati",
+      "published_at": "2026-12-28T14:35:19Z",
+      "collected_at": "2026-12-28T17:36:55.183809Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    },
+    {
+      "id": "b4c91aed991b236f",
+      "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
+      "summary": "Conditions were ostensibly great for the cryptocurrency, and yet it lost almost half of its value in dollar terms Financial conditions, you might think, were terrific for bitcoin in 2026. If the cryptocurrency is meant to be a store of value in this uncertain world of currency debasement, inflation, reckless government spending and general geopolitical turmoil, the newsflow was excellent. The International Monetary Fund continued to warn of the profligate ways of the US government and said globa",
+      "published_at": "2026-12-28T14:15:21Z",
+      "collected_at": "2026-12-28T17:36:55.183809Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    }
+  ],
+  "validation": {
+    "passed": true,
+    "checks": [
+      {
+        "claim": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+        ]
+      },
+      {
+        "claim": "The Tech That Was Fixed in 2026, and Tech That Still Needs Fixing",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/28/technology/personaltech/2026-tech-fixes.html"
+        ]
+      },
+      {
+        "claim": "We\u2019re starting positions in what Jim Cramer calls two generational stocks",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://cnbc.com/investingclub/2026/12/28/were-starting-positions-in-what-jim-cramer-calls-two-generational-stocks.html"
+        ]
+      },
+      {
+        "claim": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china"
+        ]
+      },
+      {
+        "claim": "Bayer to resume scheme giving UK patients early access to cancer drugs",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma"
+        ]
+      },
+      {
+        "claim": "Trump says he will let export control bill become law without his signature",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+        ]
+      },
+      {
+        "claim": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype"
+        ]
+      },
+      {
+        "claim": "Labour\u2019s Darren Jones creates \u2018apocalypse app\u2019 to help people stockpile",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready"
+        ]
+      }
+    ],
+    "flags": [],
+    "revisions": 0,
+    "unsupported_removed": 0
+  },
+  "markdown": "# Market Intelligence Briefing - 2026-12-28\n\n**Reporting period:** 2026-12-27 17:36 UTC to 2026-12-28 17:36 UTC  \n**Topics:** ai, economy, markets, technology  \n**Generation mode:** Deterministic fallback (no LLM): extractive summaries and template text\n\n## Executive summary\n\nBetween 2026-12-27 17:36 UTC and 2026-12-28 17:36 UTC, 22 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 3 positive, 14 neutral, 5 negative (mean score -0.07). The most recurring theme was \"chip\".\n\n## Key developments\n\n1. **Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds** - _CNBC; 2026-12-28 17:16 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html)\n2. **The Tech That Was Fixed in 2026, and Tech That Still Needs Fixing** - _NYT; 2026-12-28 17:08 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://nytimes.com/2026/12/28/technology/personaltech/2026-tech-fixes.html)\n3. **We\u2019re starting positions in what Jim Cramer calls two generational stocks** - _CNBC; 2026-12-28 16:39 UTC; single-source, attributed_  \n   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  \n   Sources: [1](https://cnbc.com/investingclub/2026/12/28/were-starting-positions-in-what-jim-cramer-calls-two-generational-stocks.html)\n4. **Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling** - _The Guardian; 2026-12-28 14:35 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china)\n5. **Bayer to resume scheme giving UK patients early access to cancer drugs** - _The Guardian; 2026-12-28 14:22 UTC; single-source, attributed_  \n   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  \n   Sources: [1](https://theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma)\n6. **Trump says he will let export control bill become law without his signature** - _CNBC; 2026-12-28 14:21 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://cnbc.com/2026/12/27/trump-chip-export-control-bill.html)\n7. **Was 2026 the year that bitcoin ran out of hype? | Nils Pratley** - _The Guardian; 2026-12-28 14:15 UTC; single-source, attributed_  \n   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  \n   Sources: [1](https://theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype)\n8. **Labour\u2019s Darren Jones creates \u2018apocalypse app\u2019 to help people stockpile** - _The Guardian; 2026-12-28 13:41 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready)\n\n## Emerging themes\n\n- **chip** - 7 articles, 4 publisher(s), avg sentiment -0.05\n- **government** - 5 articles, 1 publisher(s), avg sentiment -0.13\n- **nvidia** - 5 articles, 4 publisher(s), avg sentiment -0.12\n- **artificial intelligence** - 3 articles, 1 publisher(s), avg sentiment +0.14\n- **andy burnham** - 2 articles, 1 publisher(s), avg sentiment -0.72\n- **million** - 3 articles, 3 publisher(s), avg sentiment -0.23\n\n## Sentiment overview\n\nEngine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 3 / Neutral 14 / Negative 5; mean -0.07.\n\n_Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations._\n\n## Risks\n\n- The Guardian reported a negative-toned story: TUC: government cannot solve cost of living crisis \u2018by giving workers real-terms pay cuts\u2019 (https://theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts)\n- The Guardian reported a negative-toned story: London has had biggest exodus of residents among global capitals, says OECD (https://theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham)\n- The Guardian reported a negative-toned story: Was 2026 the year that bitcoin ran out of hype? | Nils Pratley (https://theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype)\n\n## Uncertainties\n\n- Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.\n- Themes reflect recurring terms in this retrieval window only, not full market coverage.\n\n## Verification summary\n\nPassed: True; revisions: 0; unsupported claims removed: 0.\n\n## Source references\n\n- CNBC - [Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds](https://cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html) (2026-12-28 17:16 UTC; collected 2026-12-28 17:36 UTC)\n- NYT - [The Tech That Was Fixed in 2026, and Tech That Still Needs Fixing](https://nytimes.com/2026/12/28/technology/personaltech/2026-tech-fixes.html) (2026-12-28 17:08 UTC; collected 2026-12-28 17:36 UTC)\n- CNBC - [We\u2019re starting positions in what Jim Cramer calls two generational stocks](https://cnbc.com/investingclub/2026/12/28/were-starting-positions-in-what-jim-cramer-calls-two-generational-stocks.html) (2026-12-28 16:39 UTC; collected 2026-12-28 17:36 UTC)\n- The Guardian - [Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling](https://theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china) (2026-12-28 14:35 UTC; collected 2026-12-28 17:36 UTC)\n- The Guardian - [Bayer to resume scheme giving UK patients early access to cancer drugs](https://theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma) (2026-12-28 14:22 UTC; collected 2026-12-28 17:36 UTC)\n- CNBC - [Trump says he will let export control bill become law without his signature](https://cnbc.com/2026/12/27/trump-chip-export-control-bill.html) (2026-12-28 14:21 UTC; collected 2026-12-28 17:36 UTC)\n- The Guardian - [Was 2026 the year that bitcoin ran out of hype? | Nils Pratley](https://theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype) (2026-12-28 14:15 UTC; collected 2026-12-28 17:36 UTC)\n- The Guardian - [Labour\u2019s Darren Jones creates \u2018apocalypse app\u2019 to help people stockpile](https://theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready) (2026-12-28 13:41 UTC; collected 2026-12-28 17:36 UTC)\n- The Guardian - [Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling](https://theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china) (2026-12-28 14:35 UTC; collected 2026-12-28 17:36 UTC)\n- The Guardian - [Was 2026 the year that bitcoin ran out of hype? | Nils Pratley](https://theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype) (2026-12-28 14:15 UTC; collected 2026-12-28 17:36 UTC)\n\n---\nHeadlines and links belong to their publishers; this report quotes only headlines and short extracts. Not investment advice.",
+  "email_draft": "Subject: Daily Market Intelligence Briefing - 2026-12-28\n\n[DRAFT - NOT SENT. Review before sending.]\n\nHello,\n\nBetween 2026-12-27 17:36 UTC and 2026-12-28 17:36 UTC, 22 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 3 positive, 14 neutral, 5 negative (mean score -0.07). The most recurring theme was \"chip\".\n\nKey developments:\n- Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds (CNBC) https://cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html\n- The Tech That Was Fixed in 2026, and Tech That Still Needs Fixing (NYT) https://nytimes.com/2026/12/28/technology/personaltech/2026-tech-fixes.html\n- We\u2019re starting positions in what Jim Cramer calls two generational stocks (CNBC) https://cnbc.com/investingclub/2026/12/28/were-starting-positions-in-what-jim-cramer-calls-two-generational-stocks.html\n- Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling (The Guardian) https://theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china\n- Bayer to resume scheme giving UK patients early access to cancer drugs (The Guardian) https://theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma\n\nSentiment signals are analytical, not forecasts. Mode: Deterministic fallback (no LLM): extractive summaries and template text.\n\nRegards",
+  "is_sample": false
+}
