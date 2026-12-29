@@ -1,0 +1,470 @@
+{
+  "id": "d913939df56a",
+  "generated_at": "2026-12-29T15:41:04.274598Z",
+  "period_start": "2026-12-28T15:41:04.274598Z",
+  "period_end": "2026-12-29T15:41:04.274598Z",
+  "topics": [
+    "ai",
+    "economy",
+    "markets",
+    "technology"
+  ],
+  "mode": "deterministic_fallback",
+  "mode_label": "Deterministic fallback (no LLM): extractive summaries and template text",
+  "executive_summary": "Between 2026-12-28 15:41 UTC and 2026-12-29 15:41 UTC, 25 unique articles from 3 publishers were reviewed. Headline tone measured by a rule-based baseline: 4 positive, 13 neutral, 8 negative (mean score -0.12). The most recurring theme was \"economic\".",
+  "key_developments": [
+    {
+      "text": "London has had biggest exodus of residents among global capitals, says OECD",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May inform views on growth, inflation or policy; it is not an economic forecast.",
+      "published_at": "2026-12-29T15:24:45Z"
+    },
+    {
+      "text": "Google says hackers stole code linked to Gemini AI models over Christmas",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-29T15:15:20Z"
+    },
+    {
+      "text": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
+      "published_at": "2026-12-29T15:03:19Z"
+    },
+    {
+      "text": "Europe needs cohesion and courage to tackle China\u2019s economic threat and avoid further tilt to right | George Magnus",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May inform views on growth, inflation or policy; it is not an economic forecast.",
+      "published_at": "2026-12-29T15:00:02Z"
+    },
+    {
+      "text": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-29T14:59:31Z"
+    },
+    {
+      "text": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May inform views on growth, inflation or policy; it is not an economic forecast.",
+      "published_at": "2026-12-29T14:57:05Z"
+    },
+    {
+      "text": "Three petrochemical companies produce \u2018staggering concentration of toxic pollution\u2019",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/environment/2026/dec/29/petrochemical-companies-toxic-pollution-ineos-dow-basf-analysis"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May influence investor sentiment; this briefing makes no price or return predictions.",
+      "published_at": "2026-12-29T14:37:50Z"
+    },
+    {
+      "text": "\u2018Attacked from all sides\u2019: inside the pricing tactics that betray American consumers",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/us-news/ng-interactive/2026/dec/29/american-consumers-squeezed"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May inform views on growth, inflation or policy; it is not an economic forecast.",
+      "published_at": "2026-12-29T14:00:54Z"
+    }
+  ],
+  "emerging_themes": [
+    {
+      "name": "economic",
+      "article_count": 6,
+      "publishers": [
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+        "https://theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
+        "https://theguardian.com/us-news/ng-interactive/2026/dec/29/american-consumers-squeezed",
+        "https://theguardian.com/us-news/2026/dec/29/trump-methane-epa-deaths",
+        "https://theguardian.com/business/2026/dec/29/us-economy-in-charts-2026"
+      ],
+      "avg_sentiment": -0.111,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "artificial intelligence",
+      "article_count": 3,
+      "publishers": [
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+        "https://nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html",
+        "https://nytimes.com/2026/12/28/technology/personaltech/2026-tech-fixes.html"
+      ],
+      "avg_sentiment": -0.212,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "technology",
+      "article_count": 4,
+      "publishers": [
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+        "https://theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+        "https://nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
+        "https://nytimes.com/2026/12/28/technology/personaltech/2026-tech-fixes.html"
+      ],
+      "avg_sentiment": -0.159,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "between",
+      "article_count": 4,
+      "publishers": [
+        "CNBC",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+        "https://theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
+        "https://theguardian.com/environment/2026/dec/29/petrochemical-companies-toxic-pollution-ineos-dow-basf-analysis",
+        "https://cnbc.com/2026/12/29/chip-export-bill-us-china.html"
+      ],
+      "avg_sentiment": -0.17,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "company",
+      "article_count": 4,
+      "publishers": [
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+        "https://cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+        "https://theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+        "https://nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html"
+      ],
+      "avg_sentiment": -0.159,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "largest",
+      "article_count": 4,
+      "publishers": [
+        "CNBC",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+        "https://theguardian.com/environment/2026/dec/29/petrochemical-companies-toxic-pollution-ineos-dow-basf-analysis",
+        "https://theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
+        "https://cnbc.com/investingclub/2026/12/28/were-starting-positions-in-what-jim-cramer-calls-two-generational-stocks.html"
+      ],
+      "avg_sentiment": -0.065,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    }
+  ],
+  "sentiment": {
+    "engine": "lexicon-baseline-v1 (rule-based, VADER-inspired)",
+    "positive": 4,
+    "neutral": 13,
+    "negative": 8,
+    "mean_score": -0.123,
+    "disclaimer": "Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations."
+  },
+  "risks": [
+    "The Guardian reported a negative-toned story: In Ireland, we desperately need more homes. But we don\u2019t need them dotted across the countryside | Cian Ginty (https://theguardian.com/commentisfree/2026/dec/29/ireland-build-rural-houses-housing-crisis-homes)",
+    "The Guardian reported a negative-toned story: London has had biggest exodus of residents among global capitals, says OECD (https://theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham)",
+    "The Guardian reported a negative-toned story: UK jobs being \u2018devoured\u2019 by AI, says boss of recruitment firm Reed (https://theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed)"
+  ],
+  "uncertainties": [
+    "Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.",
+    "Themes reflect recurring terms in this retrieval window only, not full market coverage."
+  ],
+  "sources": [
+    {
+      "id": "eaf2ec4f2d0b046b",
+      "title": "London has had biggest exodus of residents among global capitals, says OECD",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+      "summary": "Economists call for Andy Burnham to back city\u2019s revival after net loss of 1.8 million people to other parts of UK London has experienced the largest exodus of residents among capital cities in the industrialised world since 2006, the Organisation for Economic Co-operation and Development has found. There was a net loss of about 1.8 million domestic residents to the rest of the UK between 2006 and 2025, including more than 130,000 in the year to mid-2025 alone, according to the OECD report, as th",
+      "published_at": "2026-12-29T15:24:45Z",
+      "collected_at": "2026-12-29T15:41:04.274598Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "economy"
+      ],
+      "sentiment_score": -0.6808,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "6038f903f7935d46",
+      "title": "Google says hackers stole code linked to Gemini AI models over Christmas",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+      "summary": "Gemini models 4 Hydrogen and 4 Carbon suffered cyber-attack involving \u2018employee credential\u2019, Alphabet-owned company says Google has said it was the victim of a cyber-attack on a \u201ccloud testing environment\u201d, which hosts its popular Gemini AI models over the Christmas holidays. The tech company, which is owned by Alphabet, said on Tuesday that a hacker broke into \u2060the system hosting its Gemini models on Christmas Eve and Christmas Day. They \u2060stole copies of code from two of its widely available AI",
+      "published_at": "2026-12-29T15:15:20Z",
+      "collected_at": "2026-12-29T15:41:04.274598Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "e9eb12d296c7dc0e",
+      "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+      "summary": "In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology.",
+      "published_at": "2026-12-29T15:03:19Z",
+      "collected_at": "2026-12-29T15:41:04.274598Z",
+      "feed_name": "NYT / Technology",
+      "topics": [
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "db2ed467b3c0e8ce",
+      "title": "Europe needs cohesion and courage to tackle China\u2019s economic threat and avoid further tilt to right | George Magnus",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
+      "summary": "Unfair Chinese import competition is undermining European businesses and jobs \u2013 and creating malaise in communities The consequences of cheap and often unfair Chinese import competition are undermining European businesses, jobs and communities and contributing to a malaise that has brought the right into local or national government in Germany, France and most recently Spain. Research has identified links between cheap Chinese imports and rightward voting patterns in several countries, including",
+      "published_at": "2026-12-29T15:00:02Z",
+      "collected_at": "2026-12-29T15:41:04.274598Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "economy"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "5bb498c09f8a616e",
+      "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+      "summary": "Anthropic ended a Claude Desktop fraud test that collected device data from less than 10% of users on eligible plans, the company said.",
+      "published_at": "2026-12-29T14:59:31Z",
+      "collected_at": "2026-12-29T15:41:04.274598Z",
+      "feed_name": "CNBC / Technology",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "b279563ee5dedad2",
+      "title": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
+      "summary": "Directors of retailer, owned by US private equity firm Fortress, file notice of intention after failing to find buyer Poundstretcher says it intends to appoint administrators, putting about 3,000 high street jobs at risk across the UK. The directors of the budget retailer, which is owned by the US private equity firm Fortress, have filed a notice of intention to appoint administrators after failing to find a buyer. Continue reading...",
+      "published_at": "2026-12-29T14:57:05Z",
+      "collected_at": "2026-12-29T15:41:04.274598Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "economy"
+      ],
+      "sentiment_score": -0.4588,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "bf6f4614ec123ac8",
+      "title": "Three petrochemical companies produce \u2018staggering concentration of toxic pollution\u2019",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/environment/2026/dec/29/petrochemical-companies-toxic-pollution-ineos-dow-basf-analysis",
+      "summary": "Ineos, Dow and BASF accounted for over 80% of toxic chemical pollution from sector\u2019s 10 biggest companies between 2019 and 2023, analysis finds Just three petrochemical companies are responsible for over 80% of the toxic chemical pollution released by 10 of the world\u2019s largest petrochemical companies, analysis shows. An assessment of the chemical pollution emitted from 770 facilities operated by the 10 petrochemical companies found that Ineos, Dow and BASF accounted for 82.9% of the total toxici",
+      "published_at": "2026-12-29T14:37:50Z",
+      "collected_at": "2026-12-29T15:41:04.274598Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "markets"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "4bbf4b70ed67fc2d",
+      "title": "\u2018Attacked from all sides\u2019: inside the pricing tactics that betray American consumers",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/us-news/ng-interactive/2026/dec/29/american-consumers-squeezed",
+      "summary": "A Guardian investigation over the past year shows that millions of Americans are being squeezed by tricks, traps and overcharges This story was supported and co-published by the journalism non-profit the Economic Hardship Reporting Project Last December, a mom in Virginia visited JetBlue.com to buy tickets to Puerto Rico for herself and her son. Her transaction was delayed, a lawsuit says, while she called JetBlue\u2019s hotline for some info. By the time she returned to the website, the suit claims ",
+      "published_at": "2026-12-29T14:00:54Z",
+      "collected_at": "2026-12-29T15:41:04.274598Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [
+        "economy"
+      ],
+      "sentiment_score": -0.3612,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "eaf2ec4f2d0b046b",
+      "title": "London has had biggest exodus of residents among global capitals, says OECD",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+      "summary": "Economists call for Andy Burnham to back city\u2019s revival after net loss of 1.8 million people to other parts of UK London has experienced the largest exodus of residents among capital cities in the industrialised world since 2006, the Organisation for Economic Co-operation and Development has found. There was a net loss of about 1.8 million domestic residents to the rest of the UK between 2006 and 2025, including more than 130,000 in the year to mid-2025 alone, according to the OECD report, as th",
+      "published_at": "2026-12-29T15:24:45Z",
+      "collected_at": "2026-12-29T15:41:04.274598Z",
+      "feed_name": "The Guardian / Economics",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    },
+    {
+      "id": "db2ed467b3c0e8ce",
+      "title": "Europe needs cohesion and courage to tackle China\u2019s economic threat and avoid further tilt to right | George Magnus",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
+      "summary": "Unfair Chinese import competition is undermining European businesses and jobs \u2013 and creating malaise in communities The consequences of cheap and often unfair Chinese import competition are undermining European businesses, jobs and communities and contributing to a malaise that has brought the right into local or national government in Germany, France and most recently Spain. Research has identified links between cheap Chinese imports and rightward voting patterns in several countries, including",
+      "published_at": "2026-12-29T15:00:02Z",
+      "collected_at": "2026-12-29T15:41:04.274598Z",
+      "feed_name": "The Guardian / Economics",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    }
+  ],
+  "validation": {
+    "passed": true,
+    "checks": [
+      {
+        "claim": "London has had biggest exodus of residents among global capitals, says OECD",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham"
+        ]
+      },
+      {
+        "claim": "Google says hackers stole code linked to Gemini AI models over Christmas",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
+        ]
+      },
+      {
+        "claim": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html"
+        ]
+      },
+      {
+        "claim": "Europe needs cohesion and courage to tackle China\u2019s economic threat and avoid further tilt to right | George Magnus",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right"
+        ]
+      },
+      {
+        "claim": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html"
+        ]
+      },
+      {
+        "claim": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk"
+        ]
+      },
+      {
+        "claim": "Three petrochemical companies produce \u2018staggering concentration of toxic pollution\u2019",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/environment/2026/dec/29/petrochemical-companies-toxic-pollution-ineos-dow-basf-analysis"
+        ]
+      },
+      {
+        "claim": "\u2018Attacked from all sides\u2019: inside the pricing tactics that betray American consumers",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/us-news/ng-interactive/2026/dec/29/american-consumers-squeezed"
+        ]
+      }
+    ],
+    "flags": [],
+    "revisions": 0,
+    "unsupported_removed": 0
+  },
+  "markdown": "# Market Intelligence Briefing - 2026-12-29\n\n**Reporting period:** 2026-12-28 15:41 UTC to 2026-12-29 15:41 UTC  \n**Topics:** ai, economy, markets, technology  \n**Generation mode:** Deterministic fallback (no LLM): extractive summaries and template text\n\n## Executive summary\n\nBetween 2026-12-28 15:41 UTC and 2026-12-29 15:41 UTC, 25 unique articles from 3 publishers were reviewed. Headline tone measured by a rule-based baseline: 4 positive, 13 neutral, 8 negative (mean score -0.12). The most recurring theme was \"economic\".\n\n## Key developments\n\n1. **London has had biggest exodus of residents among global capitals, says OECD** - _The Guardian; 2026-12-29 15:24 UTC; single-source, attributed_  \n   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  \n   Sources: [1](https://theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham)\n2. **Google says hackers stole code linked to Gemini AI models over Christmas** - _The Guardian; 2026-12-29 15:15 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas)\n3. **Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety** - _NYT; 2026-12-29 15:03 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html)\n4. **Europe needs cohesion and courage to tackle China\u2019s economic threat and avoid further tilt to right | George Magnus** - _The Guardian; 2026-12-29 15:00 UTC; single-source, attributed_  \n   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  \n   Sources: [1](https://theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right)\n5. **Anthropic ends Claude data collection test from desktops after privacy backlash** - _CNBC; 2026-12-29 14:59 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html)\n6. **Poundstretcher puts administrators on notice, with 3,000 jobs at risk** - _The Guardian; 2026-12-29 14:57 UTC; single-source, attributed_  \n   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  \n   Sources: [1](https://theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk)\n7. **Three petrochemical companies produce \u2018staggering concentration of toxic pollution\u2019** - _The Guardian; 2026-12-29 14:37 UTC; single-source, attributed_  \n   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  \n   Sources: [1](https://theguardian.com/environment/2026/dec/29/petrochemical-companies-toxic-pollution-ineos-dow-basf-analysis)\n8. **\u2018Attacked from all sides\u2019: inside the pricing tactics that betray American consumers** - _The Guardian; 2026-12-29 14:00 UTC; single-source, attributed_  \n   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  \n   Sources: [1](https://theguardian.com/us-news/ng-interactive/2026/dec/29/american-consumers-squeezed)\n\n## Emerging themes\n\n- **economic** - 6 articles, 1 publisher(s), avg sentiment -0.11\n- **artificial intelligence** - 3 articles, 2 publisher(s), avg sentiment -0.21\n- **technology** - 4 articles, 2 publisher(s), avg sentiment -0.16\n- **between** - 4 articles, 2 publisher(s), avg sentiment -0.17\n- **company** - 4 articles, 3 publisher(s), avg sentiment -0.16\n- **largest** - 4 articles, 2 publisher(s), avg sentiment -0.07\n\n## Sentiment overview\n\nEngine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 4 / Neutral 13 / Negative 8; mean -0.12.\n\n_Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations._\n\n## Risks\n\n- The Guardian reported a negative-toned story: In Ireland, we desperately need more homes. But we don\u2019t need them dotted across the countryside | Cian Ginty (https://theguardian.com/commentisfree/2026/dec/29/ireland-build-rural-houses-housing-crisis-homes)\n- The Guardian reported a negative-toned story: London has had biggest exodus of residents among global capitals, says OECD (https://theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham)\n- The Guardian reported a negative-toned story: UK jobs being \u2018devoured\u2019 by AI, says boss of recruitment firm Reed (https://theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed)\n\n## Uncertainties\n\n- Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.\n- Themes reflect recurring terms in this retrieval window only, not full market coverage.\n\n## Verification summary\n\nPassed: True; revisions: 0; unsupported claims removed: 0.\n\n## Source references\n\n- The Guardian - [London has had biggest exodus of residents among global capitals, says OECD](https://theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham) (2026-12-29 15:24 UTC; collected 2026-12-29 15:41 UTC)\n- The Guardian - [Google says hackers stole code linked to Gemini AI models over Christmas](https://theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas) (2026-12-29 15:15 UTC; collected 2026-12-29 15:41 UTC)\n- NYT - [Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety](https://nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html) (2026-12-29 15:03 UTC; collected 2026-12-29 15:41 UTC)\n- The Guardian - [Europe needs cohesion and courage to tackle China\u2019s economic threat and avoid further tilt to right | George Magnus](https://theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right) (2026-12-29 15:00 UTC; collected 2026-12-29 15:41 UTC)\n- CNBC - [Anthropic ends Claude data collection test from desktops after privacy backlash](https://cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html) (2026-12-29 14:59 UTC; collected 2026-12-29 15:41 UTC)\n- The Guardian - [Poundstretcher puts administrators on notice, with 3,000 jobs at risk](https://theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk) (2026-12-29 14:57 UTC; collected 2026-12-29 15:41 UTC)\n- The Guardian - [Three petrochemical companies produce \u2018staggering concentration of toxic pollution\u2019](https://theguardian.com/environment/2026/dec/29/petrochemical-companies-toxic-pollution-ineos-dow-basf-analysis) (2026-12-29 14:37 UTC; collected 2026-12-29 15:41 UTC)\n- The Guardian - [\u2018Attacked from all sides\u2019: inside the pricing tactics that betray American consumers](https://theguardian.com/us-news/ng-interactive/2026/dec/29/american-consumers-squeezed) (2026-12-29 14:00 UTC; collected 2026-12-29 15:41 UTC)\n- The Guardian - [London has had biggest exodus of residents among global capitals, says OECD](https://theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham) (2026-12-29 15:24 UTC; collected 2026-12-29 15:41 UTC)\n- The Guardian - [Europe needs cohesion and courage to tackle China\u2019s economic threat and avoid further tilt to right | George Magnus](https://theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right) (2026-12-29 15:00 UTC; collected 2026-12-29 15:41 UTC)\n\n---\nHeadlines and links belong to their publishers; this report quotes only headlines and short extracts. Not investment advice.",
+  "email_draft": "Subject: Daily Market Intelligence Briefing - 2026-12-29\n\n[DRAFT - NOT SENT. Review before sending.]\n\nHello,\n\nBetween 2026-12-28 15:41 UTC and 2026-12-29 15:41 UTC, 25 unique articles from 3 publishers were reviewed. Headline tone measured by a rule-based baseline: 4 positive, 13 neutral, 8 negative (mean score -0.12). The most recurring theme was \"economic\".\n\nKey developments:\n- London has had biggest exodus of residents among global capitals, says OECD (The Guardian) https://theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham\n- Google says hackers stole code linked to Gemini AI models over Christmas (The Guardian) https://theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas\n- Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety (NYT) https://nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html\n- Europe needs cohesion and courage to tackle China\u2019s economic threat and avoid further tilt to right | George Magnus (The Guardian) https://theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right\n- Anthropic ends Claude data collection test from desktops after privacy backlash (CNBC) https://cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html\n\nSentiment signals are analytical, not forecasts. Mode: Deterministic fallback (no LLM): extractive summaries and template text.\n\nRegards",
+  "is_sample": false
+}

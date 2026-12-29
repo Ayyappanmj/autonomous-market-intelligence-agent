@@ -1,60 +1,60 @@
-# Market Intelligence Briefing - 2026-12-28
+# Market Intelligence Briefing - 2026-12-29
 
-**Reporting period:** 2026-12-27 17:36 UTC to 2026-12-28 17:36 UTC  
+**Reporting period:** 2026-12-28 15:41 UTC to 2026-12-29 15:41 UTC  
 **Topics:** ai, economy, markets, technology  
 **Generation mode:** Deterministic fallback (no LLM): extractive summaries and template text
 
 ## Executive summary
 
-Between 2026-12-27 17:36 UTC and 2026-12-28 17:36 UTC, 22 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 3 positive, 14 neutral, 5 negative (mean score -0.07). The most recurring theme was "chip".
+Between 2026-12-28 15:41 UTC and 2026-12-29 15:41 UTC, 25 unique articles from 3 publishers were reviewed. Headline tone measured by a rule-based baseline: 4 positive, 13 neutral, 8 negative (mean score -0.12). The most recurring theme was "economic".
 
 ## Key developments
 
-1. **Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds** - _CNBC; 2026-12-28 17:16 UTC; single-source, attributed_  
-   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  
-   Sources: [1](https://cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html)
-2. **The Tech That Was Fixed in 2026, and Tech That Still Needs Fixing** - _NYT; 2026-12-28 17:08 UTC; single-source, attributed_  
-   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  
-   Sources: [1](https://nytimes.com/2026/12/28/technology/personaltech/2026-tech-fixes.html)
-3. **We’re starting positions in what Jim Cramer calls two generational stocks** - _CNBC; 2026-12-28 16:39 UTC; single-source, attributed_  
-   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  
-   Sources: [1](https://cnbc.com/investingclub/2026/12/28/were-starting-positions-in-what-jim-cramer-calls-two-generational-stocks.html)
-4. **Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling** - _The Guardian; 2026-12-28 14:35 UTC; single-source, attributed_  
-   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  
-   Sources: [1](https://theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china)
-5. **Bayer to resume scheme giving UK patients early access to cancer drugs** - _The Guardian; 2026-12-28 14:22 UTC; single-source, attributed_  
+1. **London has had biggest exodus of residents among global capitals, says OECD** - _The Guardian; 2026-12-29 15:24 UTC; single-source, attributed_  
    Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  
-   Sources: [1](https://theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma)
-6. **Trump says he will let export control bill become law without his signature** - _CNBC; 2026-12-28 14:21 UTC; single-source, attributed_  
-   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  
-   Sources: [1](https://cnbc.com/2026/12/27/trump-chip-export-control-bill.html)
-7. **Was 2026 the year that bitcoin ran out of hype? | Nils Pratley** - _The Guardian; 2026-12-28 14:15 UTC; single-source, attributed_  
-   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  
-   Sources: [1](https://theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype)
-8. **Labour’s Darren Jones creates ‘apocalypse app’ to help people stockpile** - _The Guardian; 2026-12-28 13:41 UTC; single-source, attributed_  
+   Sources: [1](https://theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham)
+2. **Google says hackers stole code linked to Gemini AI models over Christmas** - _The Guardian; 2026-12-29 15:15 UTC; single-source, attributed_  
    Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  
-   Sources: [1](https://theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready)
+   Sources: [1](https://theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas)
+3. **Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety** - _NYT; 2026-12-29 15:03 UTC; single-source, attributed_  
+   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  
+   Sources: [1](https://nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html)
+4. **Europe needs cohesion and courage to tackle China’s economic threat and avoid further tilt to right | George Magnus** - _The Guardian; 2026-12-29 15:00 UTC; single-source, attributed_  
+   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  
+   Sources: [1](https://theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right)
+5. **Anthropic ends Claude data collection test from desktops after privacy backlash** - _CNBC; 2026-12-29 14:59 UTC; single-source, attributed_  
+   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  
+   Sources: [1](https://cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html)
+6. **Poundstretcher puts administrators on notice, with 3,000 jobs at risk** - _The Guardian; 2026-12-29 14:57 UTC; single-source, attributed_  
+   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  
+   Sources: [1](https://theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk)
+7. **Three petrochemical companies produce ‘staggering concentration of toxic pollution’** - _The Guardian; 2026-12-29 14:37 UTC; single-source, attributed_  
+   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  
+   Sources: [1](https://theguardian.com/environment/2026/dec/29/petrochemical-companies-toxic-pollution-ineos-dow-basf-analysis)
+8. **‘Attacked from all sides’: inside the pricing tactics that betray American consumers** - _The Guardian; 2026-12-29 14:00 UTC; single-source, attributed_  
+   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  
+   Sources: [1](https://theguardian.com/us-news/ng-interactive/2026/dec/29/american-consumers-squeezed)
 
 ## Emerging themes
 
-- **chip** - 7 articles, 4 publisher(s), avg sentiment -0.05
-- **government** - 5 articles, 1 publisher(s), avg sentiment -0.13
-- **nvidia** - 5 articles, 4 publisher(s), avg sentiment -0.12
-- **artificial intelligence** - 3 articles, 1 publisher(s), avg sentiment +0.14
-- **andy burnham** - 2 articles, 1 publisher(s), avg sentiment -0.72
-- **million** - 3 articles, 3 publisher(s), avg sentiment -0.23
+- **economic** - 6 articles, 1 publisher(s), avg sentiment -0.11
+- **artificial intelligence** - 3 articles, 2 publisher(s), avg sentiment -0.21
+- **technology** - 4 articles, 2 publisher(s), avg sentiment -0.16
+- **between** - 4 articles, 2 publisher(s), avg sentiment -0.17
+- **company** - 4 articles, 3 publisher(s), avg sentiment -0.16
+- **largest** - 4 articles, 2 publisher(s), avg sentiment -0.07
 
 ## Sentiment overview
 
-Engine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 3 / Neutral 14 / Negative 5; mean -0.07.
+Engine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 4 / Neutral 13 / Negative 8; mean -0.12.
 
 _Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations._
 
 ## Risks
 
-- The Guardian reported a negative-toned story: TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’ (https://theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts)
+- The Guardian reported a negative-toned story: In Ireland, we desperately need more homes. But we don’t need them dotted across the countryside | Cian Ginty (https://theguardian.com/commentisfree/2026/dec/29/ireland-build-rural-houses-housing-crisis-homes)
 - The Guardian reported a negative-toned story: London has had biggest exodus of residents among global capitals, says OECD (https://theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham)
-- The Guardian reported a negative-toned story: Was 2026 the year that bitcoin ran out of hype? | Nils Pratley (https://theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype)
+- The Guardian reported a negative-toned story: UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed (https://theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed)
 
 ## Uncertainties
 
@@ -67,16 +67,16 @@ Passed: True; revisions: 0; unsupported claims removed: 0.
 
 ## Source references
 
-- CNBC - [Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds](https://cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html) (2026-12-28 17:16 UTC; collected 2026-12-28 17:36 UTC)
-- NYT - [The Tech That Was Fixed in 2026, and Tech That Still Needs Fixing](https://nytimes.com/2026/12/28/technology/personaltech/2026-tech-fixes.html) (2026-12-28 17:08 UTC; collected 2026-12-28 17:36 UTC)
-- CNBC - [We’re starting positions in what Jim Cramer calls two generational stocks](https://cnbc.com/investingclub/2026/12/28/were-starting-positions-in-what-jim-cramer-calls-two-generational-stocks.html) (2026-12-28 16:39 UTC; collected 2026-12-28 17:36 UTC)
-- The Guardian - [Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling](https://theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china) (2026-12-28 14:35 UTC; collected 2026-12-28 17:36 UTC)
-- The Guardian - [Bayer to resume scheme giving UK patients early access to cancer drugs](https://theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma) (2026-12-28 14:22 UTC; collected 2026-12-28 17:36 UTC)
-- CNBC - [Trump says he will let export control bill become law without his signature](https://cnbc.com/2026/12/27/trump-chip-export-control-bill.html) (2026-12-28 14:21 UTC; collected 2026-12-28 17:36 UTC)
-- The Guardian - [Was 2026 the year that bitcoin ran out of hype? | Nils Pratley](https://theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype) (2026-12-28 14:15 UTC; collected 2026-12-28 17:36 UTC)
-- The Guardian - [Labour’s Darren Jones creates ‘apocalypse app’ to help people stockpile](https://theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready) (2026-12-28 13:41 UTC; collected 2026-12-28 17:36 UTC)
-- The Guardian - [Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling](https://theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china) (2026-12-28 14:35 UTC; collected 2026-12-28 17:36 UTC)
-- The Guardian - [Was 2026 the year that bitcoin ran out of hype? | Nils Pratley](https://theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype) (2026-12-28 14:15 UTC; collected 2026-12-28 17:36 UTC)
+- The Guardian - [London has had biggest exodus of residents among global capitals, says OECD](https://theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham) (2026-12-29 15:24 UTC; collected 2026-12-29 15:41 UTC)
+- The Guardian - [Google says hackers stole code linked to Gemini AI models over Christmas](https://theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas) (2026-12-29 15:15 UTC; collected 2026-12-29 15:41 UTC)
+- NYT - [Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety](https://nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html) (2026-12-29 15:03 UTC; collected 2026-12-29 15:41 UTC)
+- The Guardian - [Europe needs cohesion and courage to tackle China’s economic threat and avoid further tilt to right | George Magnus](https://theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right) (2026-12-29 15:00 UTC; collected 2026-12-29 15:41 UTC)
+- CNBC - [Anthropic ends Claude data collection test from desktops after privacy backlash](https://cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html) (2026-12-29 14:59 UTC; collected 2026-12-29 15:41 UTC)
+- The Guardian - [Poundstretcher puts administrators on notice, with 3,000 jobs at risk](https://theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk) (2026-12-29 14:57 UTC; collected 2026-12-29 15:41 UTC)
+- The Guardian - [Three petrochemical companies produce ‘staggering concentration of toxic pollution’](https://theguardian.com/environment/2026/dec/29/petrochemical-companies-toxic-pollution-ineos-dow-basf-analysis) (2026-12-29 14:37 UTC; collected 2026-12-29 15:41 UTC)
+- The Guardian - [‘Attacked from all sides’: inside the pricing tactics that betray American consumers](https://theguardian.com/us-news/ng-interactive/2026/dec/29/american-consumers-squeezed) (2026-12-29 14:00 UTC; collected 2026-12-29 15:41 UTC)
+- The Guardian - [London has had biggest exodus of residents among global capitals, says OECD](https://theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham) (2026-12-29 15:24 UTC; collected 2026-12-29 15:41 UTC)
+- The Guardian - [Europe needs cohesion and courage to tackle China’s economic threat and avoid further tilt to right | George Magnus](https://theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right) (2026-12-29 15:00 UTC; collected 2026-12-29 15:41 UTC)
 
 ---
 Headlines and links belong to their publishers; this report quotes only headlines and short extracts. Not investment advice.
