@@ -1,0 +1,479 @@
+{
+  "id": "1db12f0621c2",
+  "generated_at": "2026-12-30T14:56:52.333232Z",
+  "period_start": "2026-12-29T14:56:52.333232Z",
+  "period_end": "2026-12-30T14:56:52.333232Z",
+  "topics": [
+    "ai",
+    "economy",
+    "markets",
+    "technology"
+  ],
+  "mode": "deterministic_fallback",
+  "mode_label": "Deterministic fallback (no LLM): extractive summaries and template text",
+  "executive_summary": "Between 2026-12-29 14:56 UTC and 2026-12-30 14:56 UTC, 39 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 6 positive, 20 neutral, 13 negative (mean score -0.09). The most recurring theme was \"artificial intelligence\".",
+  "key_developments": [
+    {
+      "text": "Luxury group Kering CEO \u2018truly sorry\u2019 after saying top Gucci customers are milked like cows \u2013 business live",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
+      "published_at": "2026-12-30T14:48:38Z"
+    },
+    {
+      "text": "Australia\u2019s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-30T14:00:25Z"
+    },
+    {
+      "text": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-30T13:33:31Z"
+    },
+    {
+      "text": "Customers paid the price for smart gadget companies\u2019 growing pains in 2026",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026"
+      ],
+      "publishers": [
+        "Ars Technica"
+      ],
+      "important": true,
+      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
+      "published_at": "2026-12-30T13:00:27Z"
+    },
+    {
+      "text": "Labour must not abandon its 1.5m homes target. It needs to take the brakes off | Stuart Ingham",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/commentisfree/2026/dec/30/labour-homes-target-building-developers-social-housing-regulations"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May inform views on growth, inflation or policy; it is not an economic forecast.",
+      "published_at": "2026-12-30T13:00:21Z"
+    },
+    {
+      "text": "The Fed, A.I. and Other Big Questions for 2027",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-30T12:16:46Z"
+    },
+    {
+      "text": "\u2018Used the resources and cooked the planet\u2019: views on the UK\u2019s postwar generation",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/society/2026/dec/30/guardian-readers-uk-postwar-generation"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May influence investor sentiment; this briefing makes no price or return predictions.",
+      "published_at": "2026-12-30T12:10:13Z"
+    },
+    {
+      "text": "Gigs, AI and the hellish job hunt in today\u2019s San Francisco",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-30T12:00:20Z"
+    }
+  ],
+  "emerging_themes": [
+    {
+      "name": "artificial intelligence",
+      "article_count": 5,
+      "publishers": [
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing",
+        "https://nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html",
+        "https://nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+        "https://theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
+        "https://nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html"
+      ],
+      "avg_sentiment": -0.099,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "market",
+      "article_count": 7,
+      "publishers": [
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
+        "https://nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html",
+        "https://theguardian.com/society/2026/dec/30/guardian-readers-uk-postwar-generation",
+        "https://theguardian.com/business/2026/dec/30/uk-house-price-growth-flatlined-iran-war-borrowing-costs",
+        "https://cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html"
+      ],
+      "avg_sentiment": -0.031,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "social media",
+      "article_count": 4,
+      "publishers": [
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/media/2026/dec/30/gen-z-jobs-influencers-content-creators",
+        "https://theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
+        "https://theguardian.com/media/2026/dec/30/nostalgia-networks-hook-uk-social-media-users-disinformation-conspiracy-theories",
+        "https://theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan"
+      ],
+      "avg_sentiment": -0.095,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "according",
+      "article_count": 5,
+      "publishers": [
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/business/2026/dec/30/uk-house-price-growth-flatlined-iran-war-borrowing-costs",
+        "https://theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
+        "https://theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+        "https://theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
+        "https://theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham"
+      ],
+      "avg_sentiment": -0.301,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "anthropic",
+      "article_count": 5,
+      "publishers": [
+        "CNBC",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+        "https://theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
+        "https://cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+        "https://theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+        "https://cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html"
+      ],
+      "avg_sentiment": -0.175,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "like",
+      "article_count": 5,
+      "publishers": [
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
+        "https://theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco",
+        "https://theguardian.com/media/2026/dec/30/nostalgia-networks-hook-uk-social-media-users-disinformation-conspiracy-theories",
+        "https://theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis",
+        "https://theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war"
+      ],
+      "avg_sentiment": -0.076,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    }
+  ],
+  "sentiment": {
+    "engine": "lexicon-baseline-v1 (rule-based, VADER-inspired)",
+    "positive": 6,
+    "neutral": 20,
+    "negative": 13,
+    "mean_score": -0.092,
+    "disclaimer": "Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations."
+  },
+  "risks": [
+    "The Guardian reported a negative-toned story: AI will bring \u2018magical\u2019 medical advances in 2027 but humans run risk of losing control, says expert (https://theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman)",
+    "The Guardian reported a negative-toned story: If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott (https://theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis)",
+    "The Guardian reported a negative-toned story: London has had biggest exodus of residents among global capitals, says OECD (https://theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham)"
+  ],
+  "uncertainties": [
+    "Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.",
+    "Themes reflect recurring terms in this retrieval window only, not full market coverage."
+  ],
+  "sources": [
+    {
+      "id": "55d70ca7db2e550d",
+      "title": "Luxury group Kering CEO \u2018truly sorry\u2019 after saying top Gucci customers are milked like cows \u2013 business live",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
+      "summary": "Kering\u2019s shares hit 10-year low after CEO says highest-spending customers are \u2018crazies\u2019 Boss of Gucci owner says top customers are \u2018milked like cows\u2019 in leaked video In London, the stock market is ending the year on the front foot. The FTSE 100 index of blue-chip shares is up 29 points, or 0.26%, at 10,974 points this morning. A big part of the story is what the index doesn\u2019t have - namely any meaningful exposure to the technology giants that have dominated global markets. While investors contin",
+      "published_at": "2026-12-30T14:48:38Z",
+      "collected_at": "2026-12-30T14:56:52.333232Z",
+      "feed_name": "The Guardian / Economics",
+      "topics": [
+        "technology",
+        "markets"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "20afc3893c43fd2d",
+      "title": "Australia\u2019s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing",
+      "summary": "Attorney general Michelle Rowland tries to convince creative industry that Labor\u2019s plans will be \u2018AI the Australian way\u2019 Get our breaking news email , free app or daily news podcast Australia\u2019s arts sector has sounded the alarm in response to flagged changes to copyright ahead of a suite of artificial intelligence reforms in the new year. Addressing a group of creatives in mid-December, the attorney general, Michelle Rowland, held an invite-only virtual briefing outlining the government\u2019s approa",
+      "published_at": "2026-12-30T14:00:25Z",
+      "collected_at": "2026-12-30T14:56:52.333232Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "7d42b8514393e493",
+      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+      "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI\u2019s reliance on Nvidia for inference.",
+      "published_at": "2026-12-30T13:33:31Z",
+      "collected_at": "2026-12-30T14:56:52.333232Z",
+      "feed_name": "CNBC / Technology",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "8044d2051166e166",
+      "title": "Customers paid the price for smart gadget companies\u2019 growing pains in 2026",
+      "publisher": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026",
+      "summary": "Op-ed: A fridge should keep food cold, even without the latest software.",
+      "published_at": "2026-12-30T13:00:27Z",
+      "collected_at": "2026-12-30T14:56:52.333232Z",
+      "feed_name": "Ars Technica / Main",
+      "topics": [
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "c8b1c0eea4c218f2",
+      "title": "Labour must not abandon its 1.5m homes target. It needs to take the brakes off | Stuart Ingham",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/commentisfree/2026/dec/30/labour-homes-target-building-developers-social-housing-regulations",
+      "summary": "Building a home now costs \u00a376,000 more than it did in 2020. The government must work with developers, revive social housing and unpick fussy regulations Labour\u2019s 10-year plan is intended to create hope for the future. In many areas it has succeeded, but there is no mention of Keir Starmer\u2019s target to build 1.5m homes by the end of the parliament, or any housebuilding target at all. That\u2019s unfortunate, because housebuilding remains the best hope the country has for growth and to reduce the cost o",
+      "published_at": "2026-12-30T13:00:21Z",
+      "collected_at": "2026-12-30T14:56:52.333232Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "economy"
+      ],
+      "sentiment_score": 0.3818,
+      "sentiment_label": "positive",
+      "suspicious": false
+    },
+    {
+      "id": "e7ec98d65f52205c",
+      "title": "The Fed, A.I. and Other Big Questions for 2027",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html",
+      "summary": "How high will interest rates go? Will artificial intelligence upend the job market and digital security? Here\u2019s what DealBook will be watching.",
+      "published_at": "2026-12-30T12:16:46Z",
+      "collected_at": "2026-12-30T14:56:52.333232Z",
+      "feed_name": "NYT / Business",
+      "topics": [
+        "ai",
+        "markets",
+        "economy"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "caf07d08795221a4",
+      "title": "\u2018Used the resources and cooked the planet\u2019: views on the UK\u2019s postwar generation",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/society/2026/dec/30/guardian-readers-uk-postwar-generation",
+      "summary": "Polly Toynbee\u2019s column on her generation\u2019s good fortune and its legacy has provoked a wide range of responses To mark turning 80, the Guardian columnist Polly Toynbee highlighted how fortunate her generation has been . Born into Labour\u2019s welfare state, the postwar generation benefited from a new free NHS, experienced plentiful jobs, affordable housing and a booming property market. However, Toynbee argues that her generation has let down those coming after by failing to pass wealth on while voti",
+      "published_at": "2026-12-30T12:10:13Z",
+      "collected_at": "2026-12-30T14:56:52.333232Z",
+      "feed_name": "The Guardian / Economics",
+      "topics": [
+        "markets",
+        "economy"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "5328e160de7b621d",
+      "title": "Gigs, AI and the hellish job hunt in today\u2019s San Francisco",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco",
+      "summary": "The AI boom has completely changed life in San Francisco, especially for job seekers Recently, responding to a Craigslist ad, I picked up a job training a humanoid robot to complete physical tasks that previously only humans could do. Through the same job board, I signed up to have a robot do my makeup for $50, but was canceled on when a software update caused it to glitch. I passed on another listing to walk a robot dog because I didn\u2019t feel like commuting. This is what the job hunt in San Fran",
+      "published_at": "2026-12-30T12:00:20Z",
+      "collected_at": "2026-12-30T14:56:52.333232Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "55d70ca7db2e550d",
+      "title": "Luxury group Kering\u2019s shares fall after CEO says top customers are milked like cows \u2013 business live",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
+      "summary": "Kering\u2019s shares hit 10-year low after CEO says highest-spending customers are \u2018crazies\u2019 Boss of Gucci owner says top customers are \u2018milked like cows\u2019 in leaked video In London, the stock market is ending the year on the front foot. The FTSE 100 index of blue-chip shares is up 29 points, or 0.26%, at 10,974 points this morning. A big part of the story is what the index doesn\u2019t have - namely any meaningful exposure to the technology giants that have dominated global markets. While investors contin",
+      "published_at": "2026-12-30T13:52:53Z",
+      "collected_at": "2026-12-30T14:56:52.333232Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    },
+    {
+      "id": "5328e160de7b621d",
+      "title": "Gigs, AI and the hellish job hunt in today\u2019s San Francisco",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco",
+      "summary": "The AI boom has completely changed life in San Francisco, especially for job seekers Recently, responding to a Craigslist ad, I picked up a job training a humanoid robot to complete physical tasks that previously only humans could do. Through the same job board, I signed up to have a robot do my makeup for $50, but was canceled on when a software update caused it to glitch. I passed on another listing to walk a robot dog because I didn\u2019t feel like commuting. This is what the job hunt in San Fran",
+      "published_at": "2026-12-30T12:00:20Z",
+      "collected_at": "2026-12-30T14:56:52.333232Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    }
+  ],
+  "validation": {
+    "passed": true,
+    "checks": [
+      {
+        "claim": "Luxury group Kering CEO \u2018truly sorry\u2019 after saying top Gucci customers are milked like cows \u2013 business live",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates"
+        ]
+      },
+      {
+        "claim": "Australia\u2019s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing"
+        ]
+      },
+      {
+        "claim": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+        ]
+      },
+      {
+        "claim": "Customers paid the price for smart gadget companies\u2019 growing pains in 2026",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026"
+        ]
+      },
+      {
+        "claim": "Labour must not abandon its 1.5m homes target. It needs to take the brakes off | Stuart Ingham",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/commentisfree/2026/dec/30/labour-homes-target-building-developers-social-housing-regulations"
+        ]
+      },
+      {
+        "claim": "The Fed, A.I. and Other Big Questions for 2027",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html"
+        ]
+      },
+      {
+        "claim": "\u2018Used the resources and cooked the planet\u2019: views on the UK\u2019s postwar generation",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/society/2026/dec/30/guardian-readers-uk-postwar-generation"
+        ]
+      },
+      {
+        "claim": "Gigs, AI and the hellish job hunt in today\u2019s San Francisco",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco"
+        ]
+      }
+    ],
+    "flags": [],
+    "revisions": 0,
+    "unsupported_removed": 0
+  },
+  "markdown": "# Market Intelligence Briefing - 2026-12-30\n\n**Reporting period:** 2026-12-29 14:56 UTC to 2026-12-30 14:56 UTC  \n**Topics:** ai, economy, markets, technology  \n**Generation mode:** Deterministic fallback (no LLM): extractive summaries and template text\n\n## Executive summary\n\nBetween 2026-12-29 14:56 UTC and 2026-12-30 14:56 UTC, 39 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 6 positive, 20 neutral, 13 negative (mean score -0.09). The most recurring theme was \"artificial intelligence\".\n\n## Key developments\n\n1. **Luxury group Kering CEO \u2018truly sorry\u2019 after saying top Gucci customers are milked like cows \u2013 business live** - _The Guardian; 2026-12-30 14:48 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates)\n2. **Australia\u2019s arts sector sounds alarm on AI copyright plans after invite-only government briefing** - _The Guardian; 2026-12-30 14:00 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing)\n3. **Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says** - _CNBC; 2026-12-30 13:33 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html)\n4. **Customers paid the price for smart gadget companies\u2019 growing pains in 2026** - _Ars Technica; 2026-12-30 13:00 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026)\n5. **Labour must not abandon its 1.5m homes target. It needs to take the brakes off | Stuart Ingham** - _The Guardian; 2026-12-30 13:00 UTC; single-source, attributed_  \n   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  \n   Sources: [1](https://theguardian.com/commentisfree/2026/dec/30/labour-homes-target-building-developers-social-housing-regulations)\n6. **The Fed, A.I. and Other Big Questions for 2027** - _NYT; 2026-12-30 12:16 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html)\n7. **\u2018Used the resources and cooked the planet\u2019: views on the UK\u2019s postwar generation** - _The Guardian; 2026-12-30 12:10 UTC; single-source, attributed_  \n   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  \n   Sources: [1](https://theguardian.com/society/2026/dec/30/guardian-readers-uk-postwar-generation)\n8. **Gigs, AI and the hellish job hunt in today\u2019s San Francisco** - _The Guardian; 2026-12-30 12:00 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco)\n\n## Emerging themes\n\n- **artificial intelligence** - 5 articles, 2 publisher(s), avg sentiment -0.10\n- **market** - 7 articles, 3 publisher(s), avg sentiment -0.03\n- **social media** - 4 articles, 1 publisher(s), avg sentiment -0.10\n- **according** - 5 articles, 1 publisher(s), avg sentiment -0.30\n- **anthropic** - 5 articles, 2 publisher(s), avg sentiment -0.17\n- **like** - 5 articles, 1 publisher(s), avg sentiment -0.08\n\n## Sentiment overview\n\nEngine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 6 / Neutral 20 / Negative 13; mean -0.09.\n\n_Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations._\n\n## Risks\n\n- The Guardian reported a negative-toned story: AI will bring \u2018magical\u2019 medical advances in 2027 but humans run risk of losing control, says expert (https://theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman)\n- The Guardian reported a negative-toned story: If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott (https://theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis)\n- The Guardian reported a negative-toned story: London has had biggest exodus of residents among global capitals, says OECD (https://theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham)\n\n## Uncertainties\n\n- Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.\n- Themes reflect recurring terms in this retrieval window only, not full market coverage.\n\n## Verification summary\n\nPassed: True; revisions: 0; unsupported claims removed: 0.\n\n## Source references\n\n- The Guardian - [Luxury group Kering CEO \u2018truly sorry\u2019 after saying top Gucci customers are milked like cows \u2013 business live](https://theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates) (2026-12-30 14:48 UTC; collected 2026-12-30 14:56 UTC)\n- The Guardian - [Australia\u2019s arts sector sounds alarm on AI copyright plans after invite-only government briefing](https://theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing) (2026-12-30 14:00 UTC; collected 2026-12-30 14:56 UTC)\n- CNBC - [Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says](https://cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html) (2026-12-30 13:33 UTC; collected 2026-12-30 14:56 UTC)\n- Ars Technica - [Customers paid the price for smart gadget companies\u2019 growing pains in 2026](https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026) (2026-12-30 13:00 UTC; collected 2026-12-30 14:56 UTC)\n- The Guardian - [Labour must not abandon its 1.5m homes target. It needs to take the brakes off | Stuart Ingham](https://theguardian.com/commentisfree/2026/dec/30/labour-homes-target-building-developers-social-housing-regulations) (2026-12-30 13:00 UTC; collected 2026-12-30 14:56 UTC)\n- NYT - [The Fed, A.I. and Other Big Questions for 2027](https://nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html) (2026-12-30 12:16 UTC; collected 2026-12-30 14:56 UTC)\n- The Guardian - [\u2018Used the resources and cooked the planet\u2019: views on the UK\u2019s postwar generation](https://theguardian.com/society/2026/dec/30/guardian-readers-uk-postwar-generation) (2026-12-30 12:10 UTC; collected 2026-12-30 14:56 UTC)\n- The Guardian - [Gigs, AI and the hellish job hunt in today\u2019s San Francisco](https://theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco) (2026-12-30 12:00 UTC; collected 2026-12-30 14:56 UTC)\n- The Guardian - [Luxury group Kering\u2019s shares fall after CEO says top customers are milked like cows \u2013 business live](https://theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates) (2026-12-30 13:52 UTC; collected 2026-12-30 14:56 UTC)\n- The Guardian - [Gigs, AI and the hellish job hunt in today\u2019s San Francisco](https://theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco) (2026-12-30 12:00 UTC; collected 2026-12-30 14:56 UTC)\n\n---\nHeadlines and links belong to their publishers; this report quotes only headlines and short extracts. Not investment advice.",
+  "email_draft": "Subject: Daily Market Intelligence Briefing - 2026-12-30\n\n[DRAFT - NOT SENT. Review before sending.]\n\nHello,\n\nBetween 2026-12-29 14:56 UTC and 2026-12-30 14:56 UTC, 39 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 6 positive, 20 neutral, 13 negative (mean score -0.09). The most recurring theme was \"artificial intelligence\".\n\nKey developments:\n- Luxury group Kering CEO \u2018truly sorry\u2019 after saying top Gucci customers are milked like cows \u2013 business live (The Guardian) https://theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates\n- Australia\u2019s arts sector sounds alarm on AI copyright plans after invite-only government briefing (The Guardian) https://theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing\n- Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says (CNBC) https://cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html\n- Customers paid the price for smart gadget companies\u2019 growing pains in 2026 (Ars Technica) https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026\n- Labour must not abandon its 1.5m homes target. It needs to take the brakes off | Stuart Ingham (The Guardian) https://theguardian.com/commentisfree/2026/dec/30/labour-homes-target-building-developers-social-housing-regulations\n\nSentiment signals are analytical, not forecasts. Mode: Deterministic fallback (no LLM): extractive summaries and template text.\n\nRegards",
+  "is_sample": false
+}
