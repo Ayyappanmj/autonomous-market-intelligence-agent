@@ -1,0 +1,477 @@
+{
+  "id": "97d08500cd3f",
+  "generated_at": "2026-12-31T15:10:21.608877Z",
+  "period_start": "2026-12-30T15:10:21.608877Z",
+  "period_end": "2026-12-31T15:10:21.608877Z",
+  "topics": [
+    "ai",
+    "economy",
+    "markets",
+    "technology"
+  ],
+  "mode": "deterministic_fallback",
+  "mode_label": "Deterministic fallback (no LLM): extractive summaries and template text",
+  "executive_summary": "Between 2026-12-30 15:10 UTC and 2026-12-31 15:10 UTC, 34 unique articles from 6 publishers were reviewed. Headline tone measured by a rule-based baseline: 5 positive, 20 neutral, 9 negative (mean score -0.08). The most recurring theme was \"market\".",
+  "key_developments": [
+    {
+      "text": "FTSE 100 equals its best annual streak ever; oil price jumps 5% as Trump \u2018weighs fresh attacks on Iran\u2019 - business live",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May influence investor sentiment; this briefing makes no price or return predictions.",
+      "published_at": "2026-12-31T15:09:30Z"
+    },
+    {
+      "text": "Photography: An Obituary",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-31T14:00:23Z"
+    },
+    {
+      "text": "Amazon's \u201cindigenous breads,\u201d thought to be a fungus, were actually bread",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread"
+      ],
+      "publishers": [
+        "Ars Technica"
+      ],
+      "important": true,
+      "why_it_matters": "May affect technology-sector narratives and supply-chain expectations; impact is uncertain.",
+      "published_at": "2026-12-31T13:00:55Z"
+    },
+    {
+      "text": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May inform views on growth, inflation or policy; it is not an economic forecast.",
+      "published_at": "2026-12-31T12:00:50Z"
+    },
+    {
+      "text": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-31T12:00:50Z"
+    },
+    {
+      "text": "Google treated consent as a \u2018speed bump\u2019 in the AI race \u2013 a $1bn miscalculation",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/technology/2026/dec/31/google-ai-schools-consent"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2026-12-31T12:00:49Z"
+    },
+    {
+      "text": "US housing market is in a slump \u2013 and next year might not be much better",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/business/2026/dec/31/us-housing-market-slump"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May influence investor sentiment; this briefing makes no price or return predictions.",
+      "published_at": "2026-12-31T11:00:48Z"
+    },
+    {
+      "text": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May influence investor sentiment; this briefing makes no price or return predictions.",
+      "published_at": "2026-12-31T10:33:41Z"
+    }
+  ],
+  "emerging_themes": [
+    {
+      "name": "market",
+      "article_count": 10,
+      "publishers": [
+        "BBC",
+        "Federal Reserve",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
+        "https://theguardian.com/business/2026/dec/31/us-housing-market-slump",
+        "https://nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html",
+        "https://nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html",
+        "https://theguardian.com/business/2026/dec/31/canned-cocktail-tins-premixed-drinks-sales-leap-2026"
+      ],
+      "avg_sentiment": 0.005,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "trump",
+      "article_count": 6,
+      "publishers": [
+        "BBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
+        "https://nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
+        "https://nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html",
+        "https://theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+        "https://bbc.co.uk/news/articles/cr622xg3x9z9o?at_campaign=rss&at_medium=RSS"
+      ],
+      "avg_sentiment": -0.146,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "federal",
+      "article_count": 5,
+      "publishers": [
+        "Federal Reserve",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
+        "https://theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok",
+        "https://nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html",
+        "https://theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+        "https://federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+      ],
+      "avg_sentiment": -0.056,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "artificial intelligence",
+      "article_count": 3,
+      "publishers": [
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html",
+        "https://theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+        "https://nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+      ],
+      "avg_sentiment": 0.029,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "leaked video",
+      "article_count": 3,
+      "publishers": [
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/business/2026/dec/30/how-bad-business-will-gucci-boss-comments-be",
+        "https://theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+        "https://theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates"
+      ],
+      "avg_sentiment": 0.0,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "social media",
+      "article_count": 3,
+      "publishers": [
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok",
+        "https://cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+        "https://nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html"
+      ],
+      "avg_sentiment": 0.0,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    }
+  ],
+  "sentiment": {
+    "engine": "lexicon-baseline-v1 (rule-based, VADER-inspired)",
+    "positive": 5,
+    "neutral": 20,
+    "negative": 9,
+    "mean_score": -0.08,
+    "disclaimer": "Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations."
+  },
+  "risks": [
+    "CNBC reported a negative-toned story: Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion (https://cnbc.com/2026/12/31/crypto-hack-losses-2026.html)",
+    "The Guardian reported a negative-toned story: Trump signs bill banning Chinese car sales in US until at least 2042 (https://theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill)",
+    "CNBC reported a negative-toned story: Google says the Gemini hack was material. It hasn\u2019t said why (https://cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html)"
+  ],
+  "uncertainties": [
+    "Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.",
+    "Themes reflect recurring terms in this retrieval window only, not full market coverage."
+  ],
+  "sources": [
+    {
+      "id": "8744e4c219e84609",
+      "title": "FTSE 100 equals its best annual streak ever; oil price jumps 5% as Trump \u2018weighs fresh attacks on Iran\u2019 - business live",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
+      "summary": "London stock market achieves record-equalling sixth annual gain in a row, after rising 10.3% in 2026 Iran \u2018locked and loaded\u2019 after reports Trump is planning large-scale attack Today\u2019s jump means the price of Brent crude has gained around 46% so far this year. That would be its biggest annual rise since 2021, when it rose by 50%. Continue reading...",
+      "published_at": "2026-12-31T15:09:30Z",
+      "collected_at": "2026-12-31T15:10:21.608877Z",
+      "feed_name": "The Guardian / Economics",
+      "topics": [
+        "markets"
+      ],
+      "sentiment_score": 0.9186,
+      "sentiment_label": "positive",
+      "suspicious": false
+    },
+    {
+      "id": "111f94183364c031",
+      "title": "Photography: An Obituary",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html",
+      "summary": "Pictures produced by artificial intelligence may be stupid, trite, dubious. Do not treat them lightly, says Jason Farago: They are fueling the greatest rupture of our visual culture in 200 years.",
+      "published_at": "2026-12-31T14:00:23Z",
+      "collected_at": "2026-12-31T15:10:21.608877Z",
+      "feed_name": "NYT / Technology",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "171abd35feabd1c9",
+      "title": "Amazon's \u201cindigenous breads,\u201d thought to be a fungus, were actually bread",
+      "publisher": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread",
+      "summary": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
+      "published_at": "2026-12-31T13:00:55Z",
+      "collected_at": "2026-12-31T15:10:21.608877Z",
+      "feed_name": "Ars Technica / Main",
+      "topics": [
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "a3a64c876350ffdf",
+      "title": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
+      "summary": "Several airlines and industry groups said the proposed 10 percent tariff on aircraft from Brazil could disrupt operations and lead to higher fares.",
+      "published_at": "2026-12-31T12:00:50Z",
+      "collected_at": "2026-12-31T15:10:21.608877Z",
+      "feed_name": "NYT / Business",
+      "topics": [
+        "economy"
+      ],
+      "sentiment_score": -0.0736,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "ef0e66d0e79d96ec",
+      "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
+      "summary": "The former CEO of Patagonia clothing and her late husband, Doug, spent millions creating 16 national parks in the South American region. But the age of AI and the rise of the far-right is changing the landscape The snow-white peaks of the Andes look close enough to touch, but the little bush plane heads straight for them. \u201cHow many times did we think it was our last breath?\u201d says Rodrigo Noriega, the gaucho pilot with a beret and probably a broken foot. An hour ago, he limped to the tarmac, winc",
+      "published_at": "2026-12-31T12:00:50Z",
+      "collected_at": "2026-12-31T15:10:21.608877Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": 0.296,
+      "sentiment_label": "positive",
+      "suspicious": false
+    },
+    {
+      "id": "26cf138d18d00cd0",
+      "title": "Google treated consent as a \u2018speed bump\u2019 in the AI race \u2013 a $1bn miscalculation",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+      "summary": "In its hasty endeavor to lift Gemini out of the underdog position, the tech giant steamrollered users\u2019 consent At the close of 2024, Google executives were worried the company\u2019s AI assistant, Gemini, wasn\u2019t growing fast enough. But the tech giant had something few of its rivals in artificial intelligence had \u2013 a captive audience of tens of millions of children and students who already used Google\u2019s education apps. To juice Gemini\u2019s growth, Google decided it was time to \u201cgo big\u201d on AI for kids \u201ct",
+      "published_at": "2026-12-31T12:00:49Z",
+      "collected_at": "2026-12-31T15:10:21.608877Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [
+        "ai",
+        "technology",
+        "economy"
+      ],
+      "sentiment_score": 0.3818,
+      "sentiment_label": "positive",
+      "suspicious": false
+    },
+    {
+      "id": "69c6af3786979dd7",
+      "title": "US housing market is in a slump \u2013 and next year might not be much better",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/2026/dec/31/us-housing-market-slump",
+      "summary": "\u2018Toxic combination\u2019 of high mortgage rates, high house prices and weak sales have caused pain \u2013 will the new Congress act? It\u2019s been a rough year for the housing market. Next year isn\u2019t expected to be much better. The housing market was looking up at the beginning of 2026. Mortgage rates were falling, asking rents were going down, and home sales were projected to grow. Continue reading...",
+      "published_at": "2026-12-31T11:00:48Z",
+      "collected_at": "2026-12-31T15:10:21.608877Z",
+      "feed_name": "The Guardian / Economics",
+      "topics": [
+        "markets",
+        "economy"
+      ],
+      "sentiment_score": -0.5423,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "c23ccb7f2ba0466a",
+      "title": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html",
+      "summary": "The measure locks China, the world\u2019s largest auto exporter, out of the U.S. market until at least 2042.",
+      "published_at": "2026-12-31T10:33:41Z",
+      "collected_at": "2026-12-31T15:10:21.608877Z",
+      "feed_name": "NYT / Business",
+      "topics": [
+        "markets"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "8744e4c219e84609",
+      "title": "FTSE 100 equals its best annual streak ever; oil price jumps 5% as Trump \u2018weighs fresh attacks on Iran\u2019 - business live",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
+      "summary": "London stock market achieves record-equalling sixth annual gain in a row, after rising 10.3% in 2026 Iran \u2018locked and loaded\u2019 after reports Trump is planning large-scale attack Today\u2019s jump means the price of Brent crude has gained around 46% so far this year. That would be its biggest annual rise since 2021, when it rose by 50%. Continue reading...",
+      "published_at": "2026-12-31T14:35:32Z",
+      "collected_at": "2026-12-31T15:10:21.608877Z",
+      "feed_name": "The Guardian / Business",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    },
+    {
+      "id": "26cf138d18d00cd0",
+      "title": "Google treated consent as a \u2018speed bump\u2019 in the AI race \u2013 a $1bn miscalculation",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+      "summary": "In its hasty endeavor to lift Gemini out of the underdog position, the tech giant steamrollered users\u2019 consent At the close of 2024, Google executives were worried the company\u2019s AI assistant, Gemini, wasn\u2019t growing fast enough. But the tech giant had something few of its rivals in artificial intelligence had \u2013 a captive audience of tens of millions of children and students who already used Google\u2019s education apps. To juice Gemini\u2019s growth, Google decided it was time to \u201cgo big\u201d on AI for kids \u201ct",
+      "published_at": "2026-12-31T12:00:49Z",
+      "collected_at": "2026-12-31T15:10:21.608877Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    }
+  ],
+  "validation": {
+    "passed": true,
+    "checks": [
+      {
+        "claim": "FTSE 100 equals its best annual streak ever; oil price jumps 5% as Trump \u2018weighs fresh attacks on Iran\u2019 - business live",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates"
+        ]
+      },
+      {
+        "claim": "Photography: An Obituary",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html"
+        ]
+      },
+      {
+        "claim": "Amazon's \u201cindigenous breads,\u201d thought to be a fungus, were actually bread",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread"
+        ]
+      },
+      {
+        "claim": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html"
+        ]
+      },
+      {
+        "claim": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai"
+        ]
+      },
+      {
+        "claim": "Google treated consent as a \u2018speed bump\u2019 in the AI race \u2013 a $1bn miscalculation",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/technology/2026/dec/31/google-ai-schools-consent"
+        ]
+      },
+      {
+        "claim": "US housing market is in a slump \u2013 and next year might not be much better",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/business/2026/dec/31/us-housing-market-slump"
+        ]
+      },
+      {
+        "claim": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html"
+        ]
+      }
+    ],
+    "flags": [],
+    "revisions": 0,
+    "unsupported_removed": 0
+  },
+  "markdown": "# Market Intelligence Briefing - 2026-12-31\n\n**Reporting period:** 2026-12-30 15:10 UTC to 2026-12-31 15:10 UTC  \n**Topics:** ai, economy, markets, technology  \n**Generation mode:** Deterministic fallback (no LLM): extractive summaries and template text\n\n## Executive summary\n\nBetween 2026-12-30 15:10 UTC and 2026-12-31 15:10 UTC, 34 unique articles from 6 publishers were reviewed. Headline tone measured by a rule-based baseline: 5 positive, 20 neutral, 9 negative (mean score -0.08). The most recurring theme was \"market\".\n\n## Key developments\n\n1. **FTSE 100 equals its best annual streak ever; oil price jumps 5% as Trump \u2018weighs fresh attacks on Iran\u2019 - business live** - _The Guardian; 2026-12-31 15:09 UTC; single-source, attributed_  \n   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  \n   Sources: [1](https://theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates)\n2. **Photography: An Obituary** - _NYT; 2026-12-31 14:00 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html)\n3. **Amazon's \u201cindigenous breads,\u201d thought to be a fungus, were actually bread** - _Ars Technica; 2026-12-31 13:00 UTC; single-source, attributed_  \n   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  \n   Sources: [1](https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread)\n4. **U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets** - _NYT; 2026-12-31 12:00 UTC; single-source, attributed_  \n   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  \n   Sources: [1](https://nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html)\n5. **She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?** - _The Guardian; 2026-12-31 12:00 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai)\n6. **Google treated consent as a \u2018speed bump\u2019 in the AI race \u2013 a $1bn miscalculation** - _The Guardian; 2026-12-31 12:00 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://theguardian.com/technology/2026/dec/31/google-ai-schools-consent)\n7. **US housing market is in a slump \u2013 and next year might not be much better** - _The Guardian; 2026-12-31 11:00 UTC; single-source, attributed_  \n   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  \n   Sources: [1](https://theguardian.com/business/2026/dec/31/us-housing-market-slump)\n8. **Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years** - _NYT; 2026-12-31 10:33 UTC; single-source, attributed_  \n   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  \n   Sources: [1](https://nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html)\n\n## Emerging themes\n\n- **market** - 10 articles, 4 publisher(s), avg sentiment +0.01\n- **trump** - 6 articles, 3 publisher(s), avg sentiment -0.15\n- **federal** - 5 articles, 3 publisher(s), avg sentiment -0.06\n- **artificial intelligence** - 3 articles, 2 publisher(s), avg sentiment +0.03\n- **leaked video** - 3 articles, 1 publisher(s), avg sentiment +0.00\n- **social media** - 3 articles, 3 publisher(s), avg sentiment +0.00\n\n## Sentiment overview\n\nEngine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 5 / Neutral 20 / Negative 9; mean -0.08.\n\n_Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations._\n\n## Risks\n\n- CNBC reported a negative-toned story: Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion (https://cnbc.com/2026/12/31/crypto-hack-losses-2026.html)\n- The Guardian reported a negative-toned story: Trump signs bill banning Chinese car sales in US until at least 2042 (https://theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill)\n- CNBC reported a negative-toned story: Google says the Gemini hack was material. It hasn\u2019t said why (https://cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html)\n\n## Uncertainties\n\n- Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.\n- Themes reflect recurring terms in this retrieval window only, not full market coverage.\n\n## Verification summary\n\nPassed: True; revisions: 0; unsupported claims removed: 0.\n\n## Source references\n\n- The Guardian - [FTSE 100 equals its best annual streak ever; oil price jumps 5% as Trump \u2018weighs fresh attacks on Iran\u2019 - business live](https://theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates) (2026-12-31 15:09 UTC; collected 2026-12-31 15:10 UTC)\n- NYT - [Photography: An Obituary](https://nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html) (2026-12-31 14:00 UTC; collected 2026-12-31 15:10 UTC)\n- Ars Technica - [Amazon's \u201cindigenous breads,\u201d thought to be a fungus, were actually bread](https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread) (2026-12-31 13:00 UTC; collected 2026-12-31 15:10 UTC)\n- NYT - [U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets](https://nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html) (2026-12-31 12:00 UTC; collected 2026-12-31 15:10 UTC)\n- The Guardian - [She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?](https://theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai) (2026-12-31 12:00 UTC; collected 2026-12-31 15:10 UTC)\n- The Guardian - [Google treated consent as a \u2018speed bump\u2019 in the AI race \u2013 a $1bn miscalculation](https://theguardian.com/technology/2026/dec/31/google-ai-schools-consent) (2026-12-31 12:00 UTC; collected 2026-12-31 15:10 UTC)\n- The Guardian - [US housing market is in a slump \u2013 and next year might not be much better](https://theguardian.com/business/2026/dec/31/us-housing-market-slump) (2026-12-31 11:00 UTC; collected 2026-12-31 15:10 UTC)\n- NYT - [Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years](https://nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html) (2026-12-31 10:33 UTC; collected 2026-12-31 15:10 UTC)\n- The Guardian - [FTSE 100 equals its best annual streak ever; oil price jumps 5% as Trump \u2018weighs fresh attacks on Iran\u2019 - business live](https://theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates) (2026-12-31 14:35 UTC; collected 2026-12-31 15:10 UTC)\n- The Guardian - [Google treated consent as a \u2018speed bump\u2019 in the AI race \u2013 a $1bn miscalculation](https://theguardian.com/technology/2026/dec/31/google-ai-schools-consent) (2026-12-31 12:00 UTC; collected 2026-12-31 15:10 UTC)\n\n---\nHeadlines and links belong to their publishers; this report quotes only headlines and short extracts. Not investment advice.",
+  "email_draft": "Subject: Daily Market Intelligence Briefing - 2026-12-31\n\n[DRAFT - NOT SENT. Review before sending.]\n\nHello,\n\nBetween 2026-12-30 15:10 UTC and 2026-12-31 15:10 UTC, 34 unique articles from 6 publishers were reviewed. Headline tone measured by a rule-based baseline: 5 positive, 20 neutral, 9 negative (mean score -0.08). The most recurring theme was \"market\".\n\nKey developments:\n- FTSE 100 equals its best annual streak ever; oil price jumps 5% as Trump \u2018weighs fresh attacks on Iran\u2019 - business live (The Guardian) https://theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates\n- Photography: An Obituary (NYT) https://nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html\n- Amazon's \u201cindigenous breads,\u201d thought to be a fungus, were actually bread (Ars Technica) https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread\n- U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets (NYT) https://nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html\n- She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion? (The Guardian) https://theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai\n\nSentiment signals are analytical, not forecasts. Mode: Deterministic fallback (no LLM): extractive summaries and template text.\n\nRegards",
+  "is_sample": false
+}

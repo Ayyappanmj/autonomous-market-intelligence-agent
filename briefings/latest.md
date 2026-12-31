@@ -1,60 +1,60 @@
-# Market Intelligence Briefing - 2026-12-30
+# Market Intelligence Briefing - 2026-12-31
 
-**Reporting period:** 2026-12-29 14:56 UTC to 2026-12-30 14:56 UTC  
+**Reporting period:** 2026-12-30 15:10 UTC to 2026-12-31 15:10 UTC  
 **Topics:** ai, economy, markets, technology  
 **Generation mode:** Deterministic fallback (no LLM): extractive summaries and template text
 
 ## Executive summary
 
-Between 2026-12-29 14:56 UTC and 2026-12-30 14:56 UTC, 39 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 6 positive, 20 neutral, 13 negative (mean score -0.09). The most recurring theme was "artificial intelligence".
+Between 2026-12-30 15:10 UTC and 2026-12-31 15:10 UTC, 34 unique articles from 6 publishers were reviewed. Headline tone measured by a rule-based baseline: 5 positive, 20 neutral, 9 negative (mean score -0.08). The most recurring theme was "market".
 
 ## Key developments
 
-1. **Luxury group Kering CEO ‘truly sorry’ after saying top Gucci customers are milked like cows – business live** - _The Guardian; 2026-12-30 14:48 UTC; single-source, attributed_  
-   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  
-   Sources: [1](https://theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates)
-2. **Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing** - _The Guardian; 2026-12-30 14:00 UTC; single-source, attributed_  
-   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  
-   Sources: [1](https://theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing)
-3. **Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says** - _CNBC; 2026-12-30 13:33 UTC; single-source, attributed_  
-   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  
-   Sources: [1](https://cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html)
-4. **Customers paid the price for smart gadget companies’ growing pains in 2026** - _Ars Technica; 2026-12-30 13:00 UTC; single-source, attributed_  
-   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  
-   Sources: [1](https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026)
-5. **Labour must not abandon its 1.5m homes target. It needs to take the brakes off | Stuart Ingham** - _The Guardian; 2026-12-30 13:00 UTC; single-source, attributed_  
-   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  
-   Sources: [1](https://theguardian.com/commentisfree/2026/dec/30/labour-homes-target-building-developers-social-housing-regulations)
-6. **The Fed, A.I. and Other Big Questions for 2027** - _NYT; 2026-12-30 12:16 UTC; single-source, attributed_  
-   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  
-   Sources: [1](https://nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html)
-7. **‘Used the resources and cooked the planet’: views on the UK’s postwar generation** - _The Guardian; 2026-12-30 12:10 UTC; single-source, attributed_  
+1. **FTSE 100 equals its best annual streak ever; oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live** - _The Guardian; 2026-12-31 15:09 UTC; single-source, attributed_  
    Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  
-   Sources: [1](https://theguardian.com/society/2026/dec/30/guardian-readers-uk-postwar-generation)
-8. **Gigs, AI and the hellish job hunt in today’s San Francisco** - _The Guardian; 2026-12-30 12:00 UTC; single-source, attributed_  
+   Sources: [1](https://theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates)
+2. **Photography: An Obituary** - _NYT; 2026-12-31 14:00 UTC; single-source, attributed_  
    Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  
-   Sources: [1](https://theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco)
+   Sources: [1](https://nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html)
+3. **Amazon's “indigenous breads,” thought to be a fungus, were actually bread** - _Ars Technica; 2026-12-31 13:00 UTC; single-source, attributed_  
+   Why it may matter: May affect technology-sector narratives and supply-chain expectations; impact is uncertain.  
+   Sources: [1](https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread)
+4. **U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets** - _NYT; 2026-12-31 12:00 UTC; single-source, attributed_  
+   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  
+   Sources: [1](https://nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html)
+5. **She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?** - _The Guardian; 2026-12-31 12:00 UTC; single-source, attributed_  
+   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  
+   Sources: [1](https://theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai)
+6. **Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation** - _The Guardian; 2026-12-31 12:00 UTC; single-source, attributed_  
+   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  
+   Sources: [1](https://theguardian.com/technology/2026/dec/31/google-ai-schools-consent)
+7. **US housing market is in a slump – and next year might not be much better** - _The Guardian; 2026-12-31 11:00 UTC; single-source, attributed_  
+   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  
+   Sources: [1](https://theguardian.com/business/2026/dec/31/us-housing-market-slump)
+8. **Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years** - _NYT; 2026-12-31 10:33 UTC; single-source, attributed_  
+   Why it may matter: May influence investor sentiment; this briefing makes no price or return predictions.  
+   Sources: [1](https://nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html)
 
 ## Emerging themes
 
-- **artificial intelligence** - 5 articles, 2 publisher(s), avg sentiment -0.10
-- **market** - 7 articles, 3 publisher(s), avg sentiment -0.03
-- **social media** - 4 articles, 1 publisher(s), avg sentiment -0.10
-- **according** - 5 articles, 1 publisher(s), avg sentiment -0.30
-- **anthropic** - 5 articles, 2 publisher(s), avg sentiment -0.17
-- **like** - 5 articles, 1 publisher(s), avg sentiment -0.08
+- **market** - 10 articles, 4 publisher(s), avg sentiment +0.01
+- **trump** - 6 articles, 3 publisher(s), avg sentiment -0.15
+- **federal** - 5 articles, 3 publisher(s), avg sentiment -0.06
+- **artificial intelligence** - 3 articles, 2 publisher(s), avg sentiment +0.03
+- **leaked video** - 3 articles, 1 publisher(s), avg sentiment +0.00
+- **social media** - 3 articles, 3 publisher(s), avg sentiment +0.00
 
 ## Sentiment overview
 
-Engine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 6 / Neutral 20 / Negative 13; mean -0.09.
+Engine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 5 / Neutral 20 / Negative 9; mean -0.08.
 
 _Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations._
 
 ## Risks
 
-- The Guardian reported a negative-toned story: AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert (https://theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman)
-- The Guardian reported a negative-toned story: If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott (https://theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis)
-- The Guardian reported a negative-toned story: London has had biggest exodus of residents among global capitals, says OECD (https://theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham)
+- CNBC reported a negative-toned story: Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion (https://cnbc.com/2026/12/31/crypto-hack-losses-2026.html)
+- The Guardian reported a negative-toned story: Trump signs bill banning Chinese car sales in US until at least 2042 (https://theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill)
+- CNBC reported a negative-toned story: Google says the Gemini hack was material. It hasn’t said why (https://cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html)
 
 ## Uncertainties
 
@@ -67,16 +67,16 @@ Passed: True; revisions: 0; unsupported claims removed: 0.
 
 ## Source references
 
-- The Guardian - [Luxury group Kering CEO ‘truly sorry’ after saying top Gucci customers are milked like cows – business live](https://theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates) (2026-12-30 14:48 UTC; collected 2026-12-30 14:56 UTC)
-- The Guardian - [Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing](https://theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing) (2026-12-30 14:00 UTC; collected 2026-12-30 14:56 UTC)
-- CNBC - [Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says](https://cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html) (2026-12-30 13:33 UTC; collected 2026-12-30 14:56 UTC)
-- Ars Technica - [Customers paid the price for smart gadget companies’ growing pains in 2026](https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026) (2026-12-30 13:00 UTC; collected 2026-12-30 14:56 UTC)
-- The Guardian - [Labour must not abandon its 1.5m homes target. It needs to take the brakes off | Stuart Ingham](https://theguardian.com/commentisfree/2026/dec/30/labour-homes-target-building-developers-social-housing-regulations) (2026-12-30 13:00 UTC; collected 2026-12-30 14:56 UTC)
-- NYT - [The Fed, A.I. and Other Big Questions for 2027](https://nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html) (2026-12-30 12:16 UTC; collected 2026-12-30 14:56 UTC)
-- The Guardian - [‘Used the resources and cooked the planet’: views on the UK’s postwar generation](https://theguardian.com/society/2026/dec/30/guardian-readers-uk-postwar-generation) (2026-12-30 12:10 UTC; collected 2026-12-30 14:56 UTC)
-- The Guardian - [Gigs, AI and the hellish job hunt in today’s San Francisco](https://theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco) (2026-12-30 12:00 UTC; collected 2026-12-30 14:56 UTC)
-- The Guardian - [Luxury group Kering’s shares fall after CEO says top customers are milked like cows – business live](https://theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates) (2026-12-30 13:52 UTC; collected 2026-12-30 14:56 UTC)
-- The Guardian - [Gigs, AI and the hellish job hunt in today’s San Francisco](https://theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco) (2026-12-30 12:00 UTC; collected 2026-12-30 14:56 UTC)
+- The Guardian - [FTSE 100 equals its best annual streak ever; oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live](https://theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates) (2026-12-31 15:09 UTC; collected 2026-12-31 15:10 UTC)
+- NYT - [Photography: An Obituary](https://nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html) (2026-12-31 14:00 UTC; collected 2026-12-31 15:10 UTC)
+- Ars Technica - [Amazon's “indigenous breads,” thought to be a fungus, were actually bread](https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread) (2026-12-31 13:00 UTC; collected 2026-12-31 15:10 UTC)
+- NYT - [U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets](https://nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html) (2026-12-31 12:00 UTC; collected 2026-12-31 15:10 UTC)
+- The Guardian - [She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?](https://theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai) (2026-12-31 12:00 UTC; collected 2026-12-31 15:10 UTC)
+- The Guardian - [Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation](https://theguardian.com/technology/2026/dec/31/google-ai-schools-consent) (2026-12-31 12:00 UTC; collected 2026-12-31 15:10 UTC)
+- The Guardian - [US housing market is in a slump – and next year might not be much better](https://theguardian.com/business/2026/dec/31/us-housing-market-slump) (2026-12-31 11:00 UTC; collected 2026-12-31 15:10 UTC)
+- NYT - [Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years](https://nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html) (2026-12-31 10:33 UTC; collected 2026-12-31 15:10 UTC)
+- The Guardian - [FTSE 100 equals its best annual streak ever; oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live](https://theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates) (2026-12-31 14:35 UTC; collected 2026-12-31 15:10 UTC)
+- The Guardian - [Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation](https://theguardian.com/technology/2026/dec/31/google-ai-schools-consent) (2026-12-31 12:00 UTC; collected 2026-12-31 15:10 UTC)
 
 ---
 Headlines and links belong to their publishers; this report quotes only headlines and short extracts. Not investment advice.
