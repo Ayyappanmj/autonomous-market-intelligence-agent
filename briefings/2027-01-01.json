@@ -1,0 +1,458 @@
+{
+  "id": "d0018f2d6a87",
+  "generated_at": "2027-01-01T15:41:24.212427Z",
+  "period_start": "2026-12-31T15:41:24.212427Z",
+  "period_end": "2027-01-01T15:41:24.212427Z",
+  "topics": [
+    "ai",
+    "economy",
+    "markets",
+    "technology"
+  ],
+  "mode": "deterministic_fallback",
+  "mode_label": "Deterministic fallback (no LLM): extractive summaries and template text",
+  "executive_summary": "Between 2026-12-31 15:41 UTC and 2027-01-01 15:41 UTC, 26 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 7 positive, 10 neutral, 9 negative (mean score +0.01). The most recurring theme was \"war\".",
+  "key_developments": [
+    {
+      "text": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2027-01-01T15:16:44Z"
+    },
+    {
+      "text": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2027-01-01T14:11:33Z"
+    },
+    {
+      "text": "Black Box: The Chatbots | The Line | Episode 5",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/technology/video/2027/jan/01/black-box-the-chatbots-the-line-episode-5"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2027-01-01T14:00:22Z"
+    },
+    {
+      "text": "Physical AI\u2019s big year came with warning signs of a possible slowdown",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing"
+      ],
+      "publishers": [
+        "Ars Technica"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2027-01-01T12:00:59Z"
+    },
+    {
+      "text": "US school group that educates children using AI prepares to open London branch",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2027-01-01T12:00:19Z"
+    },
+    {
+      "text": "Secondhand electronics marketplaces boomed in 2026 as device prices soared",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics"
+      ],
+      "publishers": [
+        "The Guardian"
+      ],
+      "important": true,
+      "why_it_matters": "May inform views on growth, inflation or policy; it is not an economic forecast.",
+      "published_at": "2027-01-01T11:00:17Z"
+    },
+    {
+      "text": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+      ],
+      "publishers": [
+        "CNBC"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2027-01-01T11:00:01Z"
+    },
+    {
+      "text": "How AI is Changing Movies and TV, According to Christopher Nolan, the \u2018South Park\u2019 Creators and Others",
+      "kind": "source_attributed",
+      "source_urls": [
+        "https://nytimes.com/2027/01/01/movies/ai-movies-tv-film-hollywood-directors-executives.html"
+      ],
+      "publishers": [
+        "NYT"
+      ],
+      "important": true,
+      "why_it_matters": "May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.",
+      "published_at": "2027-01-01T10:00:41Z"
+    }
+  ],
+  "emerging_themes": [
+    {
+      "name": "war",
+      "article_count": 6,
+      "publishers": [
+        "Ars Technica",
+        "BBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
+        "https://bbc.co.uk/news/articles/cxr556j571y1o?at_campaign=rss&at_medium=RSS",
+        "https://nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
+        "https://theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+        "https://nytimes.com/2026/12/31/business/oil-prices-iran-war.html"
+      ],
+      "avg_sentiment": -0.17,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "companies",
+      "article_count": 5,
+      "publishers": [
+        "CNBC",
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics",
+        "https://cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+        "https://cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
+        "https://nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html",
+        "https://theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates"
+      ],
+      "avg_sentiment": 0.173,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "london",
+      "article_count": 5,
+      "publishers": [
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+        "https://theguardian.com/business/2027/jan/01/subsidiary-of-veterinary-group-unlawfully-collected-direct-debits-from-pet-owners-legal-filings-set-out",
+        "https://theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
+        "https://theguardian.com/politics/2026/dec/31/growth-in-every-postcode-demands-investment-outside-london-report",
+        "https://theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates"
+      ],
+      "avg_sentiment": 0.469,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "continue reading",
+      "article_count": 3,
+      "publishers": [
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/technology/video/2027/jan/01/black-box-the-chatbots-the-line-episode-5",
+        "https://theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
+        "https://theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates"
+      ],
+      "avg_sentiment": 0.518,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "interest rates",
+      "article_count": 3,
+      "publishers": [
+        "NYT",
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html",
+        "https://theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+        "https://theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates"
+      ],
+      "avg_sentiment": 0.201,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    },
+    {
+      "name": "britain",
+      "article_count": 4,
+      "publishers": [
+        "The Guardian"
+      ],
+      "evidence": [
+        "https://theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning",
+        "https://theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
+        "https://theguardian.com/politics/2026/dec/31/growth-in-every-postcode-demands-investment-outside-london-report",
+        "https://theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates"
+      ],
+      "avg_sentiment": 0.241,
+      "note": "Theme derived from recurring terms; an analytical signal, not a forecast."
+    }
+  ],
+  "sentiment": {
+    "engine": "lexicon-baseline-v1 (rule-based, VADER-inspired)",
+    "positive": 7,
+    "neutral": 10,
+    "negative": 9,
+    "mean_score": 0.014,
+    "disclaimer": "Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations."
+  },
+  "risks": [
+    "The Guardian reported a negative-toned story: Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war (https://theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts)",
+    "NYT reported a negative-toned story: Australia\u2019s Economy Is Faltering and Fears of Recession Are Growing (https://nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html)",
+    "Ars Technica reported a negative-toned story: Physical AI\u2019s big year came with warning signs of a possible slowdown (https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing)"
+  ],
+  "uncertainties": [
+    "Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.",
+    "Themes reflect recurring terms in this retrieval window only, not full market coverage."
+  ],
+  "sources": [
+    {
+      "id": "c63ca658a81e4d75",
+      "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
+      "summary": "At a private retreat this summer, Alexandr Wang had used unsparing terms and a slur in predicting that artificial intelligence would supplant human labor.",
+      "published_at": "2027-01-01T15:16:44Z",
+      "collected_at": "2027-01-01T15:41:24.212427Z",
+      "feed_name": "NYT / Business",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "58df5a5d4b8ee2fe",
+      "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+      "summary": "Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing China has proposed new rules to govern runaway AI systems, giving Beijing powers to destroy models that escape control or cause casualties in a move experts hope could encourage a US-China AI safety pact. The draft 81-article AI law includes measures to prevent extreme risks, including AI models escaping human control, manipulation of people, spreading biological and nucle",
+      "published_at": "2027-01-01T14:11:33Z",
+      "collected_at": "2027-01-01T15:41:24.212427Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": -0.25,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "bb1f19763a86e7ca",
+      "title": "Black Box: The Chatbots | The Line | Episode 5",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/video/2027/jan/01/black-box-the-chatbots-the-line-episode-5",
+      "summary": "Five stories that feel like five answers to one important question: in a world where AI chatbots can help us through a breakup, listen like a friend, be a life coach, draft a difficult text message and do our work, where do we draw the line? Continue reading...",
+      "published_at": "2027-01-01T14:00:22Z",
+      "collected_at": "2027-01-01T15:41:24.212427Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "5085c481458e89d5",
+      "title": "Physical AI\u2019s big year came with warning signs of a possible slowdown",
+      "publisher": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
+      "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+      "published_at": "2027-01-01T12:00:59Z",
+      "collected_at": "2027-01-01T15:41:24.212427Z",
+      "feed_name": "Ars Technica / Main",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": -0.6597,
+      "sentiment_label": "negative",
+      "suspicious": false
+    },
+    {
+      "id": "4456048ee5937f93",
+      "title": "US school group that educates children using AI prepares to open London branch",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+      "summary": "Alpha School in US dispenses with traditional teachers and uses screen-based learning with staff \u2018guides\u2019 A US private school group that replaces teachers with motivational \u201cguides\u201d and boasts of educating children at double speed using AI-powered apps is preparing to open a London branch in 2027. Alpha School, which relies on screen-based learning while charging US students up to \u00a355,000 a year, has been wining and dining groups of prospective parents at upmarket London restaurants, while embar",
+      "published_at": "2027-01-01T12:00:19Z",
+      "collected_at": "2027-01-01T15:41:24.212427Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "5a46041a1837b4ca",
+      "title": "Secondhand electronics marketplaces boomed in 2026 as device prices soared",
+      "publisher": "The Guardian",
+      "url": "https://theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics",
+      "summary": "Pressured by rising prices, consumers are driving double-digit growth for marketplaces that sell used smartphones As prices soared in 2026, consumers around the world increasingly chose cheaper secondhand smartphones, laptops and other electronics over brand new ones, many for the first time. As a result, marketplaces for refurbished or used electronics reported rapid, huge growth in 2026. And the trend is only expected to continue in 2027, according to industry analysts and the companies that o",
+      "published_at": "2027-01-01T11:00:17Z",
+      "collected_at": "2027-01-01T15:41:24.212427Z",
+      "feed_name": "The Guardian / Technology",
+      "topics": [
+        "economy"
+      ],
+      "sentiment_score": 0.6888,
+      "sentiment_label": "positive",
+      "suspicious": false
+    },
+    {
+      "id": "5fc7b2c054989ed0",
+      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "publisher": "CNBC",
+      "url": "https://cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
+      "published_at": "2027-01-01T11:00:01Z",
+      "collected_at": "2027-01-01T15:41:24.212427Z",
+      "feed_name": "CNBC / Technology",
+      "topics": [
+        "ai",
+        "technology"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "b5db9b58e81910d7",
+      "title": "How AI is Changing Movies and TV, According to Christopher Nolan, the \u2018South Park\u2019 Creators and Others",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2027/01/01/movies/ai-movies-tv-film-hollywood-directors-executives.html",
+      "summary": "We asked filmmakers, stars and executives, including Christopher Nolan, Matt Stone and Trey Parker, and Brit Marling, about the changes overtaking their industry.",
+      "published_at": "2027-01-01T10:00:41Z",
+      "collected_at": "2027-01-01T15:41:24.212427Z",
+      "feed_name": "NYT / Technology",
+      "topics": [
+        "ai"
+      ],
+      "sentiment_score": 0.0,
+      "sentiment_label": "neutral",
+      "suspicious": false
+    },
+    {
+      "id": "c63ca658a81e4d75",
+      "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
+      "publisher": "NYT",
+      "url": "https://nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
+      "summary": "At a private retreat this summer, Alexandr Wang had used unsparing terms and a slur in predicting that artificial intelligence would supplant human labor.",
+      "published_at": "2027-01-01T15:16:44Z",
+      "collected_at": "2027-01-01T15:41:24.212427Z",
+      "feed_name": "NYT / Technology",
+      "topics": [],
+      "sentiment_score": null,
+      "sentiment_label": null,
+      "suspicious": false
+    }
+  ],
+  "validation": {
+    "passed": true,
+    "checks": [
+      {
+        "claim": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html"
+        ]
+      },
+      {
+        "claim": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+        ]
+      },
+      {
+        "claim": "Black Box: The Chatbots | The Line | Episode 5",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/technology/video/2027/jan/01/black-box-the-chatbots-the-line-episode-5"
+        ]
+      },
+      {
+        "claim": "Physical AI\u2019s big year came with warning signs of a possible slowdown",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing"
+        ]
+      },
+      {
+        "claim": "US school group that educates children using AI prepares to open London branch",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london"
+        ]
+      },
+      {
+        "claim": "Secondhand electronics marketplaces boomed in 2026 as device prices soared",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics"
+        ]
+      },
+      {
+        "claim": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+        ]
+      },
+      {
+        "claim": "How AI is Changing Movies and TV, According to Christopher Nolan, the \u2018South Park\u2019 Creators and Others",
+        "status": "supported",
+        "detail": "attributed to a single publisher (uncorroborated)",
+        "source_urls": [
+          "https://nytimes.com/2027/01/01/movies/ai-movies-tv-film-hollywood-directors-executives.html"
+        ]
+      }
+    ],
+    "flags": [],
+    "revisions": 0,
+    "unsupported_removed": 0
+  },
+  "markdown": "# Market Intelligence Briefing - 2027-01-01\n\n**Reporting period:** 2026-12-31 15:41 UTC to 2027-01-01 15:41 UTC  \n**Topics:** ai, economy, markets, technology  \n**Generation mode:** Deterministic fallback (no LLM): extractive summaries and template text\n\n## Executive summary\n\nBetween 2026-12-31 15:41 UTC and 2027-01-01 15:41 UTC, 26 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 7 positive, 10 neutral, 9 negative (mean score +0.01). The most recurring theme was \"war\".\n\n## Key developments\n\n1. **Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers** - _NYT; 2027-01-01 15:16 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html)\n2. **China proposes law to curb runaway AI models, raising hope of US safety pact** - _The Guardian; 2027-01-01 14:11 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact)\n3. **Black Box: The Chatbots | The Line | Episode 5** - _The Guardian; 2027-01-01 14:00 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://theguardian.com/technology/video/2027/jan/01/black-box-the-chatbots-the-line-episode-5)\n4. **Physical AI\u2019s big year came with warning signs of a possible slowdown** - _Ars Technica; 2027-01-01 12:00 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing)\n5. **US school group that educates children using AI prepares to open London branch** - _The Guardian; 2027-01-01 12:00 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london)\n6. **Secondhand electronics marketplaces boomed in 2026 as device prices soared** - _The Guardian; 2027-01-01 11:00 UTC; single-source, attributed_  \n   Why it may matter: May inform views on growth, inflation or policy; it is not an economic forecast.  \n   Sources: [1](https://theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics)\n7. **OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1** - _CNBC; 2027-01-01 11:00 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html)\n8. **How AI is Changing Movies and TV, According to Christopher Nolan, the \u2018South Park\u2019 Creators and Others** - _NYT; 2027-01-01 10:00 UTC; single-source, attributed_  \n   Why it may matter: May signal shifting competitive or regulatory dynamics in AI; no market impact is asserted.  \n   Sources: [1](https://nytimes.com/2027/01/01/movies/ai-movies-tv-film-hollywood-directors-executives.html)\n\n## Emerging themes\n\n- **war** - 6 articles, 4 publisher(s), avg sentiment -0.17\n- **companies** - 5 articles, 3 publisher(s), avg sentiment +0.17\n- **london** - 5 articles, 1 publisher(s), avg sentiment +0.47\n- **continue reading** - 3 articles, 1 publisher(s), avg sentiment +0.52\n- **interest rates** - 3 articles, 2 publisher(s), avg sentiment +0.20\n- **britain** - 4 articles, 1 publisher(s), avg sentiment +0.24\n\n## Sentiment overview\n\nEngine: lexicon-baseline-v1 (rule-based, VADER-inspired). Positive 7 / Neutral 10 / Negative 9; mean +0.01.\n\n_Sentiment scores are analytical signals computed from headlines and summaries. They are not market forecasts or investment recommendations._\n\n## Risks\n\n- The Guardian reported a negative-toned story: Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war (https://theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts)\n- NYT reported a negative-toned story: Australia\u2019s Economy Is Faltering and Fears of Recession Are Growing (https://nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html)\n- Ars Technica reported a negative-toned story: Physical AI\u2019s big year came with warning signs of a possible slowdown (https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing)\n\n## Uncertainties\n\n- Headline/summary sentiment is a coarse baseline and can misread context, sarcasm or quotes.\n- Themes reflect recurring terms in this retrieval window only, not full market coverage.\n\n## Verification summary\n\nPassed: True; revisions: 0; unsupported claims removed: 0.\n\n## Source references\n\n- NYT - [Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers](https://nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html) (2027-01-01 15:16 UTC; collected 2027-01-01 15:41 UTC)\n- The Guardian - [China proposes law to curb runaway AI models, raising hope of US safety pact](https://theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact) (2027-01-01 14:11 UTC; collected 2027-01-01 15:41 UTC)\n- The Guardian - [Black Box: The Chatbots | The Line | Episode 5](https://theguardian.com/technology/video/2027/jan/01/black-box-the-chatbots-the-line-episode-5) (2027-01-01 14:00 UTC; collected 2027-01-01 15:41 UTC)\n- Ars Technica - [Physical AI\u2019s big year came with warning signs of a possible slowdown](https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing) (2027-01-01 12:00 UTC; collected 2027-01-01 15:41 UTC)\n- The Guardian - [US school group that educates children using AI prepares to open London branch](https://theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london) (2027-01-01 12:00 UTC; collected 2027-01-01 15:41 UTC)\n- The Guardian - [Secondhand electronics marketplaces boomed in 2026 as device prices soared](https://theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics) (2027-01-01 11:00 UTC; collected 2027-01-01 15:41 UTC)\n- CNBC - [OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1](https://cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html) (2027-01-01 11:00 UTC; collected 2027-01-01 15:41 UTC)\n- NYT - [How AI is Changing Movies and TV, According to Christopher Nolan, the \u2018South Park\u2019 Creators and Others](https://nytimes.com/2027/01/01/movies/ai-movies-tv-film-hollywood-directors-executives.html) (2027-01-01 10:00 UTC; collected 2027-01-01 15:41 UTC)\n- NYT - [Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers](https://nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html) (2027-01-01 15:16 UTC; collected 2027-01-01 15:41 UTC)\n\n---\nHeadlines and links belong to their publishers; this report quotes only headlines and short extracts. Not investment advice.",
+  "email_draft": "Subject: Daily Market Intelligence Briefing - 2027-01-01\n\n[DRAFT - NOT SENT. Review before sending.]\n\nHello,\n\nBetween 2026-12-31 15:41 UTC and 2027-01-01 15:41 UTC, 26 unique articles from 5 publishers were reviewed. Headline tone measured by a rule-based baseline: 7 positive, 10 neutral, 9 negative (mean score +0.01). The most recurring theme was \"war\".\n\nKey developments:\n- Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers (NYT) https://nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html\n- China proposes law to curb runaway AI models, raising hope of US safety pact (The Guardian) https://theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact\n- Black Box: The Chatbots | The Line | Episode 5 (The Guardian) https://theguardian.com/technology/video/2027/jan/01/black-box-the-chatbots-the-line-episode-5\n- Physical AI\u2019s big year came with warning signs of a possible slowdown (Ars Technica) https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing\n- US school group that educates children using AI prepares to open London branch (The Guardian) https://theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london\n\nSentiment signals are analytical, not forecasts. Mode: Deterministic fallback (no LLM): extractive summaries and template text.\n\nRegards",
+  "is_sample": false
+}
